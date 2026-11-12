@@ -1,0 +1,117 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "HomeVibes — Where Your Lifestyle Matches Home",
+    "version": "1.0.0",
+    "description": "AI-powered neighborhood lifestyle matcher and real estate intelligence advisor. Match, compare, and explore neighborhoods by commute time, rent/buy budget, walkability, market velocity, and daily lifestyle vibes."
+  },
+  "servers": [
+    {
+      "url": "https://www.homevibes.app"
+    }
+  ],
+  "paths": {
+    "/api/mcp": {
+      "get": {
+        "operationId": "queryHomeVibesAdvisor",
+        "summary": "Execute a HomeVibes neighborhood matching, comparison, market stats, or insights tool",
+        "description": "Calls one of the 5 read-only HomeVibes tools (match_neighborhoods, get_neighborhood, compare_neighborhoods, get_market_stats, search_insights) and returns neighborhood profiles and deep links to https://homevibes.app.",
+        "parameters": [
+          {
+            "name": "tool",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "match_neighborhoods",
+                "get_neighborhood",
+                "compare_neighborhoods",
+                "get_market_stats",
+                "search_insights"
+              ]
+            },
+            "description": "Which HomeVibes tool to run."
+          },
+          {
+            "name": "neighborhood",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "Neighborhood name or slug (for get_neighborhood or get_market_stats)."
+          },
+          {
+            "name": "neighborhoods",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "Comma-separated list of 2-3 neighborhood names/IDs to compare (for compare_neighborhoods, e.g. 'leslieville,roncesvalles')."
+          },
+          {
+            "name": "profile",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": ["student", "professional", "family", "senior"]
+            },
+            "description": "Life stage profile for match_neighborhoods."
+          },
+          {
+            "name": "commuteDestination",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "Commute destination (e.g. 'Union Station', 'Downtown', 'North York', 'Mississauga', 'Markham', or 'remote')."
+          },
+          {
+            "name": "transitMode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": ["transit", "driving", "walking"]
+            },
+            "description": "Commute mode for match_neighborhoods."
+          },
+          {
+            "name": "maxRentMonthly",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "number" },
+            "description": "Optional max monthly rent budget."
+          },
+          {
+            "name": "mustHaveAmenities",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "Comma-separated amenity keys (cafes_restaurants, gyms, malls_shopping, parks_nature, peace_quiet, family_friendly, libraries_civic, premium_groceries, budget_groceries, dog_parks)."
+          },
+          {
+            "name": "query",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "Search keywords for search_insights."
+          },
+          {
+            "name": "sortBy",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": ["sentimentScore", "priceSqFtAsc", "priceSqFtDesc", "rentAsc", "fastestSelling", "mostDevelopment"]
+            },
+            "description": "Sort order for get_market_stats."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "HomeVibes neighborhood matches, comparison, market stats, or insights with https://homevibes.app deep links."
+          }
+        }
+      }
+    }
+  }
+}

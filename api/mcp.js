@@ -191,6 +191,23 @@ module.exports = async function handler(req, res) {
   }
 
   if (req.method === 'GET') {
+    if (req.query && req.query.tool) {
+      try {
+        const { tool, ...queryArgs } = req.query;
+        if (typeof queryArgs.neighborhoods === 'string') {
+          queryArgs.neighborhoods = queryArgs.neighborhoods.split(',').map((s) => s.trim()).filter(Boolean);
+        }
+        if (typeof queryArgs.mustHaveAmenities === 'string') {
+          queryArgs.mustHaveAmenities = queryArgs.mustHaveAmenities.split(',').map((s) => s.trim()).filter(Boolean);
+        }
+        const data = executeTool(tool, queryArgs);
+        res.status(200).json(data);
+      } catch (err) {
+        res.status(400).json({ error: err.message });
+      }
+      return;
+    }
+
     const accept = String(req.headers.accept || '');
     // If a client opens a GET stream expecting SSE and not JSON, return a clean SSE endpoint event & close gracefully
     if (accept.includes('text/event-stream') && !accept.includes('application/json')) {
@@ -248,6 +265,16 @@ module.exports = async function handler(req, res) {
     }
     res.setHeader('Content-Type', 'application/json');
     res.status(200).json(responses);
+    return;
+  }
+
+  if (body && typeof body === 'object' && !Array.isArray(body) && !body.jsonrpc && body.tool) {
+    try {
+      const data = executeTool(body.tool, body.arguments || body);
+      res.status(200).json(data);
+    } catch (err) {
+      res.status(400).json({ error: err.message });
+    }
     return;
   }
 
