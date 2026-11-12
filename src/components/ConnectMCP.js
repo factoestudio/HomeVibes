@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import '../App.css';
 
-const MCP_ENDPOINT = 'https://homevibes.app/api/mcp';
+const MCP_ENDPOINT = 'https://www.homevibes.app/api/mcp';
 
 const DESKTOP_CONFIG_SNIPPET = `{
   "mcpServers": {
     "homevibes": {
-      "url": "https://homevibes.app/api/mcp"
+      "url": "https://www.homevibes.app/api/mcp"
     }
   }
 }`;

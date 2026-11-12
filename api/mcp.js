@@ -209,8 +209,8 @@ module.exports = async function handler(req, res) {
       transport: 'mcp-streamable-http',
       protocolVersions: SUPPORTED_PROTOCOLS,
       serverInfo: SERVER_INFO,
-      endpoint: 'https://homevibes.app/api/mcp',
-      connectPage: 'https://homevibes.app/connect',
+      endpoint: 'https://www.homevibes.app/api/mcp',
+      connectPage: 'https://www.homevibes.app/connect',
       tools: MCP_TOOLS.map((t) => ({
         name: t.name,
         title: t.title,
