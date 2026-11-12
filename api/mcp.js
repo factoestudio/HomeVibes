@@ -1,12 +1,12 @@
 const { MCP_TOOLS, executeTool } = require('./_lib/tools');
 
 const SERVER_INFO = {
-  name: 'homevibes-gta-neighborhood-advisor',
+  name: 'homevibes',
   version: '1.0.0',
-  title: 'HomeVibes — Toronto & GTA Neighborhood Vibe & Real Estate Advisor',
+  title: 'HomeVibes — Where Your Lifestyle Matches Home',
   websiteUrl: 'https://homevibes.app',
   description:
-    'Match, compare, and research 25+ Greater Toronto Area (GTA) neighborhoods by commute, budget, walkability, 2026 market intelligence, and lifestyle vibes.'
+    'AI-powered neighborhood lifestyle matcher and real estate intelligence advisor. Match, compare, and explore neighborhoods by commute, budget, walkability, market velocity, and daily lifestyle vibes.'
 };
 
 const SUPPORTED_PROTOCOLS = ['2025-06-18', '2025-03-26', '2024-11-05'];
@@ -56,7 +56,7 @@ function handleJsonRpcMessage(msg) {
           },
           serverInfo: SERVER_INFO,
           instructions:
-            'Use HomeVibes tools to match, compare, and explore Toronto & GTA neighborhoods by lifestyle, commute time, walkability, and 2026 real estate prices. Always include the returned https://homevibes.app deep links in your response so users can explore the interactive map and neighborhood profiles.'
+            'Use HomeVibes tools to match, compare, and explore neighborhoods by lifestyle, commute time, walkability, and real estate market intelligence. Always include the returned https://homevibes.app deep links in your response so users can explore the interactive map and full neighborhood vibe profiles.'
         }
       };
     }
@@ -141,19 +141,19 @@ function handleJsonRpcMessage(msg) {
         result: {
           prompts: [
             {
-              name: 'find-my-toronto-neighborhood',
-              title: 'Find My Ideal Toronto / GTA Neighborhood',
+              name: 'find-my-neighborhood-vibe',
+              title: 'Find Where Your Lifestyle Matches Home',
               description:
-                'Interactive lifestyle, commute, and budget matcher for the Greater Toronto Area.',
+                'Interactive lifestyle, commute, and budget neighborhood matcher powered by HomeVibes.',
               arguments: [
                 {
                   name: 'commuteDestination',
-                  description: 'Where you commute to (e.g. Downtown Toronto, North York, Mississauga, or remote)',
+                  description: 'Where you commute to (or "remote" if working from home)',
                   required: false
                 },
                 {
                   name: 'budget',
-                  description: 'Monthly rent or purchase budget in CAD',
+                  description: 'Monthly rent or home purchase budget',
                   required: false
                 }
               ]

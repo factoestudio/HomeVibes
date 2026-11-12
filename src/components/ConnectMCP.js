@@ -15,7 +15,7 @@ const TOOLS_LIST = [
   {
     name: 'match_neighborhoods',
     badge: 'Read-Only',
-    desc: 'Ranks 25+ Toronto & GTA neighborhoods by life stage, sigmoidal commute decay, cosine amenity similarity, and monthly rent/buy budget.'
+    desc: 'Ranks neighborhoods by life stage, sigmoidal commute decay, cosine amenity similarity, and monthly rent/buy budget.'
   },
   {
     name: 'get_neighborhood',
@@ -25,24 +25,24 @@ const TOOLS_LIST = [
   {
     name: 'compare_neighborhoods',
     badge: 'Read-Only',
-    desc: 'Compares 2–3 GTA neighborhoods head-to-head and crowns category winners for affordability, walkability, family fit, dining, and parks.'
+    desc: 'Compares 2–3 neighborhoods head-to-head and crowns category winners for affordability, walkability, family fit, dining, and parks.'
   },
   {
     name: 'get_market_stats',
     badge: 'Read-Only',
-    desc: 'Returns 2026 GTA micro-market intelligence: $/sq ft benchmarks, demand velocity (days on market), active development applications, and resident sentiment.'
+    desc: 'Returns micro-market intelligence: $/sq ft benchmarks, demand velocity (days on market), active development applications, and resident sentiment.'
   },
   {
     name: 'search_insights',
     badge: 'Read-Only',
-    desc: 'Searches 55+ HomeVibes urban data reports and 20 curated persona guides (Ontario Line, GO Expansion, school districts, and neighborhood spotlights).'
+    desc: 'Searches 55+ HomeVibes urban data reports and 20 curated persona guides (transit expansion, school districts, and neighborhood spotlights).'
   }
 ];
 
 const SAMPLE_PROMPTS = [
-  'Use HomeVibes to match me with the top 5 Toronto neighborhoods for a young professional commuting to Union Station under $2,500/mo rent with great coffee shops and parks.',
-  'Compare The Junction vs. Leslieville vs. Roncesvalles using HomeVibes — which has the best family suitability, walkability, and $/sq ft value in 2026?',
-  'Check HomeVibes 2026 market stats: which GTA micro-markets have the highest resident sentiment and fastest days-on-market right now?',
+  'Use HomeVibes to match me with the top 5 neighborhoods for a young professional commuting under 30 minutes under $2,500/mo rent with great coffee shops and parks.',
+  'Compare The Junction vs. Leslieville vs. Roncesvalles using HomeVibes — which has the best family suitability, walkability, and $/sq ft value?',
+  'Check HomeVibes market stats: which micro-markets have the highest resident sentiment and fastest days-on-market right now?',
   'Get the full HomeVibes neighborhood profile for Port Credit and search HomeVibes insights for waterfront transit trends.'
 ];
 
@@ -106,10 +106,10 @@ export default function ConnectMCP({ setView, navigateTo }) {
             Official MCP Connector • Authless &amp; Read-Only
           </span>
           <h1 className="legal-title" style={{ marginBottom: '0.5rem' }}>
-            Connect HomeVibes to Claude &amp; ChatGPT
+            HomeVibes — Where Your Lifestyle Matches Home
           </h1>
           <p style={{ color: '#94A3B8', fontSize: '1.02rem', lineHeight: 1.6 }}>
-            Bring HomeVibes&apos; GTA lifestyle matching engine, 2026 micro-market price benchmarks, and 55+ urban planning reports directly into Claude, ChatGPT, Cursor, or any Model Context Protocol (MCP) assistant.
+            Connect HomeVibes&apos; AI lifestyle matching engine, micro-market price benchmarks, and urban planning intelligence directly into Claude, ChatGPT, Cursor, or any Model Context Protocol (MCP) assistant.
           </p>
         </div>
 

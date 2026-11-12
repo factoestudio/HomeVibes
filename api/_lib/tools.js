@@ -713,9 +713,9 @@ const READ_ONLY_ANNOTATIONS = {
 const MCP_TOOLS = [
   {
     name: 'match_neighborhoods',
-    title: 'Match Toronto & GTA Neighborhoods by Lifestyle, Commute & Budget',
+    title: 'Match Neighborhoods by Lifestyle, Commute & Budget',
     description:
-      'Ranks Toronto and Greater Toronto Area (GTA) neighborhoods using HomeVibes v2 lifestyle matching algorithm (sigmoidal commute decay + cosine amenity similarity + life-stage suitability). Use when a user asks where to live in Toronto/GTA based on commute destination, budget, life stage, or vibe preferences.',
+      'Ranks neighborhoods using the HomeVibes v2 lifestyle matching algorithm (sigmoidal commute decay + cosine amenity similarity + life-stage suitability). Use when a user asks where to live based on commute destination, budget, life stage, or daily vibe preferences.',
     annotations: READ_ONLY_ANNOTATIONS,
     inputSchema: {
       type: 'object',
@@ -728,7 +728,7 @@ const MCP_TOOLS = [
         commuteDestination: {
           type: 'string',
           description:
-            'Work or study commute destination in the GTA (e.g., "Downtown Toronto", "Union Station", "North York", "Mississauga", "Square One", "Markham", "UofT", or "remote").'
+            'Work or study commute destination (e.g., "Downtown", "Union Station", "North York", "Mississauga", "Markham", or "remote").'
         },
         isRemote: {
           type: 'boolean',
@@ -745,15 +745,15 @@ const MCP_TOOLS = [
         },
         maxRentMonthly: {
           type: 'number',
-          description: 'Optional monthly rent budget in CAD (e.g., 2500).'
+          description: 'Optional monthly rent budget (e.g., 2500).'
         },
         maxBuyPrice: {
           type: 'number',
-          description: 'Optional home purchase budget in CAD (e.g., 950000).'
+          description: 'Optional home purchase budget (e.g., 950000).'
         },
         city: {
           type: 'string',
-          description: 'Optional municipality filter (e.g., "Toronto", "Mississauga", "Markham", "Oakville", "Vaughan").'
+          description: 'Optional city or municipality filter.'
         },
         mustHaveAmenities: {
           type: 'array',
@@ -781,9 +781,9 @@ const MCP_TOOLS = [
   },
   {
     name: 'get_neighborhood',
-    title: 'Get Toronto/GTA Neighborhood Vibe & Real Estate Profile',
+    title: 'Get Neighborhood Vibe & Real Estate Profile',
     description:
-      'Returns the complete HomeVibes profile for a specific Toronto or GTA neighborhood, including average rent, home buying price, $/sq ft, suitability scores, 10 amenity ratings, transit & walkability scores, commute times, local spots, pros/cons, and 2026 resident sentiment.',
+      'Returns the complete HomeVibes profile for a specific neighborhood, including average rent, home buying price, $/sq ft, suitability scores, 10 amenity ratings, transit & walkability scores, commute times, local spots, pros/cons, and resident sentiment.',
     annotations: READ_ONLY_ANNOTATIONS,
     inputSchema: {
       type: 'object',
@@ -799,9 +799,9 @@ const MCP_TOOLS = [
   },
   {
     name: 'compare_neighborhoods',
-    title: 'Compare 2–3 Toronto & GTA Neighborhoods Side-by-Side',
+    title: 'Compare 2–3 Neighborhoods Side-by-Side',
     description:
-      'Compares 2 or 3 Toronto/GTA neighborhoods head-to-head across rent, purchase prices, $/sq ft, walkability, transit, family suitability, dining, parks, pros/cons, and declares category winners.',
+      'Compares 2 or 3 neighborhoods head-to-head across rent, purchase prices, $/sq ft, walkability, transit, family suitability, dining, parks, pros/cons, and declares category winners.',
     annotations: READ_ONLY_ANNOTATIONS,
     inputSchema: {
       type: 'object',
@@ -819,9 +819,9 @@ const MCP_TOOLS = [
   },
   {
     name: 'get_market_stats',
-    title: 'Get 2026 GTA Real Estate Market Intelligence & Sentiment',
+    title: 'Get Real Estate Market Intelligence & Resident Sentiment',
     description:
-      'Retrieves 2026 GTA micro-market real estate metrics ($/sq ft buy benchmarks, average monthly rent, days-on-market demand velocity, active City of Toronto development applications, and AI-analyzed resident sentiment + concerns).',
+      'Retrieves micro-market real estate metrics ($/sq ft buy benchmarks, average monthly rent, days-on-market demand velocity, active development applications, and AI-analyzed resident sentiment + concerns).',
     annotations: READ_ONLY_ANNOTATIONS,
     inputSchema: {
       type: 'object',
@@ -829,7 +829,7 @@ const MCP_TOOLS = [
         neighborhood: {
           type: 'string',
           description:
-            'Optional neighborhood, city, or region filter (e.g., "Toronto West", "Markham", "the-junction", or "all").'
+            'Optional neighborhood, city, or region filter (or "all").'
         },
         sortBy: {
           type: 'string',
@@ -841,16 +841,16 @@ const MCP_TOOLS = [
   },
   {
     name: 'search_insights',
-    title: 'Search HomeVibes GTA Real Estate Articles & Neighborhood Guides',
+    title: 'Search HomeVibes Real Estate Articles & Neighborhood Guides',
     description:
-      'Searches 55+ HomeVibes Toronto/GTA urban data blog posts and 20 curated persona guides for market trends, transit corridors (Ontario Line, GO Expansion, Eglinton Crosstown), school districts, and neighborhood analysis.',
+      'Searches HomeVibes urban data blog posts and curated persona guides for market trends, transit corridors, school districts, and neighborhood vibe analysis.',
     annotations: READ_ONLY_ANNOTATIONS,
     inputSchema: {
       type: 'object',
       properties: {
         query: {
           type: 'string',
-          description: 'Search keywords, neighborhood name, or topic (e.g., "Ontario Line", "families", "condo", "Port Credit").'
+          description: 'Search keywords, neighborhood name, or lifestyle topic (e.g., "remote workers", "families", "transit", "condo").'
         },
         category: {
           type: 'string',
