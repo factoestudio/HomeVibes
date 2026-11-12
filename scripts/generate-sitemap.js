@@ -7,6 +7,7 @@ const domain = 'https://homevibes.app';
 const staticUrls = [
   { url: '/', priority: '1.0', changefreq: 'daily' },
   { url: '/insights', priority: '0.9', changefreq: 'daily' },
+  { url: '/connect', priority: '0.8', changefreq: 'weekly' },
   { url: '/privacy', priority: '0.3', changefreq: 'monthly' },
   { url: '/contact', priority: '0.5', changefreq: 'monthly' }
 ];

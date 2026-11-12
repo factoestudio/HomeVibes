@@ -1,0 +1,4158 @@
+{
+  "generatedAt": "2026-11-12T18:32:41.417Z",
+  "version": "1.0.0",
+  "source": "https://homevibes.app",
+  "neighborhoods": [
+    {
+      "id": "downtown-toronto",
+      "geojsonId": "077",
+      "name": "Downtown Toronto Core",
+      "city": "Toronto",
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "priceBracket": "$$$$ (High)",
+      "avgRent": "$2,600/mo",
+      "avgBuy": "$820,000",
+      "avgRentNum": 2600,
+      "avgBuyNum": 820000,
+      "student_suitability": 9,
+      "single_professional_suitability": 10,
+      "family_suitability": 4,
+      "senior_suitability": 4,
+      "description": "The bustling heart of Toronto. Home to the Financial District, Yonge-Dundas Square, and the Entertainment District. Perfect for those who thrive in high-energy environments, want a car-free lifestyle, and love walking to work or study.",
+      "tags": [
+        "Metropolitan",
+        "Lively",
+        "Car-Free",
+        "High-Rise"
+      ],
+      "amenities": {
+        "cafes_restaurants": 10,
+        "gyms": 9,
+        "malls_shopping": 10,
+        "parks_nature": 5,
+        "peace_quiet": 2,
+        "family_friendly": 4,
+        "libraries_civic": 9,
+        "premium_groceries": 10,
+        "budget_groceries": 6,
+        "dog_parks": 7
+      },
+      "transit": {
+        "walkability": 10,
+        "transit_quality": 10,
+        "highway_access": 4
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 5,
+          "driving": 10
+        },
+        "north-york": {
+          "transit": 25,
+          "driving": 25
+        },
+        "mississauga": {
+          "transit": 45,
+          "driving": 35
+        },
+        "markham": {
+          "transit": 50,
+          "driving": 40
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Downtown, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/downtown",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Downtown+Toronto",
+      "localSpots": [
+        "CN Tower",
+        "Eaton Centre",
+        "Yonge-Dundas Square",
+        "Nathan Phillips Square"
+      ],
+      "pros": [
+        "Ultimate convenience",
+        "No car required",
+        "World-class dining",
+        "Vibrant nightlife"
+      ],
+      "cons": [
+        "High cost of living",
+        "Noisy and crowded",
+        "Limited large green spaces"
+      ]
+    },
+    {
+      "id": "leslieville",
+      "geojsonId": "070",
+      "name": "Leslieville",
+      "city": "Toronto (East)",
+      "lat": 43.6625,
+      "lng": -79.34,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,350/mo",
+      "avgBuy": "$950,000",
+      "avgRentNum": 2350,
+      "avgBuyNum": 950000,
+      "student_suitability": 7,
+      "single_professional_suitability": 9,
+      "family_suitability": 8,
+      "senior_suitability": 6,
+      "description": "Once a historic industrial area, Leslieville has evolved into one of Toronto's coolest hipster hubs. Main street Queen St East is lined with cozy brunch spots, vintage furniture stores, and artisan bakeries, backed by quiet, tree-lined family streets.",
+      "tags": [
+        "Artistic",
+        "Trendy",
+        "Family-Friendly",
+        "Community-Vibe"
+      ],
+      "amenities": {
+        "cafes_restaurants": 9,
+        "gyms": 7,
+        "malls_shopping": 5,
+        "parks_nature": 8,
+        "peace_quiet": 6,
+        "family_friendly": 8,
+        "libraries_civic": 8,
+        "premium_groceries": 8,
+        "budget_groceries": 5,
+        "dog_parks": 9
+      },
+      "transit": {
+        "walkability": 9,
+        "transit_quality": 8,
+        "highway_access": 7
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 20,
+          "driving": 15
+        },
+        "north-york": {
+          "transit": 40,
+          "driving": 25
+        },
+        "mississauga": {
+          "transit": 55,
+          "driving": 40
+        },
+        "markham": {
+          "transit": 45,
+          "driving": 30
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Leslieville, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/leslieville",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Leslieville",
+      "localSpots": [
+        "Jimmie Simpson Park",
+        "Broadview Hotel",
+        "Cherry Beach",
+        "Queen Street East Brunch Strip"
+      ],
+      "pros": [
+        "Incredible community vibe",
+        "Beautiful parks & beach access",
+        "Top-tier cafes and brunches",
+        "Great schools"
+      ],
+      "cons": [
+        "Mainly older homes (requires reno)",
+        "Relies on streetcars (can be slow during rush hour)",
+        "Bidding wars on houses"
+      ]
+    },
+    {
+      "id": "willowdale",
+      "geojsonId": "051",
+      "name": "Willowdale",
+      "city": "North York",
+      "lat": 43.7682,
+      "lng": -79.4128,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,200/mo",
+      "avgBuy": "$790,000",
+      "avgRentNum": 2200,
+      "avgBuyNum": 790000,
+      "student_suitability": 8,
+      "single_professional_suitability": 8,
+      "family_suitability": 8,
+      "senior_suitability": 7,
+      "description": "Willowdale is a vibrant sub-center along Yonge Street in North York. High-density modern condos, bubble tea shops, and Korean/Chinese restaurants line the subway route, while quiet leafy residential streets sit just a block away.",
+      "tags": [
+        "Sub-Center",
+        "Diverse-Eats",
+        "Subway-Access",
+        "Convenient"
+      ],
+      "amenities": {
+        "cafes_restaurants": 9,
+        "gyms": 8,
+        "malls_shopping": 8,
+        "parks_nature": 7,
+        "peace_quiet": 7,
+        "family_friendly": 8,
+        "libraries_civic": 8,
+        "premium_groceries": 7,
+        "budget_groceries": 8,
+        "dog_parks": 6
+      },
+      "transit": {
+        "walkability": 8,
+        "transit_quality": 9,
+        "highway_access": 8
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 30,
+          "driving": 35
+        },
+        "north-york": {
+          "transit": 5,
+          "driving": 5
+        },
+        "mississauga": {
+          "transit": 60,
+          "driving": 40
+        },
+        "markham": {
+          "transit": 40,
+          "driving": 20
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Willowdale, North York, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/willowdale-west",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Willowdale",
+      "localSpots": [
+        "Mel Lastman Square",
+        "Douglas Snow Aquatic Centre",
+        "Empress Walk Mall",
+        "Yonge & Sheppard Centre"
+      ],
+      "pros": [
+        "Direct line 1 subway access",
+        "Outstanding multicultural food scene",
+        "Excellent community centers",
+        "Mixture of urban and suburban"
+      ],
+      "cons": [
+        "Yonge St traffic is heavy",
+        "Condo sizes can be compact",
+        "Subway delays occasionally affect commutes"
+      ]
+    },
+    {
+      "id": "port-credit",
+      "name": "Port Credit",
+      "city": "Mississauga",
+      "lat": 43.5516,
+      "lng": -79.5878,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,250/mo",
+      "avgBuy": "$880,000",
+      "avgRentNum": 2250,
+      "avgBuyNum": 880000,
+      "student_suitability": 6,
+      "single_professional_suitability": 8,
+      "family_suitability": 8,
+      "senior_suitability": 8,
+      "description": "Mississauga's 'Village on the Lake'. Port Credit features a scenic waterfront, a beautiful marina, and a walkable downtown core full of local shops, cafes, and restaurants. The local GO train station connects residents to downtown Toronto in under 30 minutes.",
+      "tags": [
+        "Waterfront",
+        "Walkable-Village",
+        "Scenic",
+        "GO-Transit"
+      ],
+      "amenities": {
+        "cafes_restaurants": 8,
+        "gyms": 6,
+        "malls_shopping": 6,
+        "parks_nature": 9,
+        "peace_quiet": 8,
+        "family_friendly": 8,
+        "libraries_civic": 7,
+        "premium_groceries": 8,
+        "budget_groceries": 6,
+        "dog_parks": 8
+      },
+      "transit": {
+        "walkability": 8,
+        "transit_quality": 7,
+        "highway_access": 8
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 30,
+          "driving": 30
+        },
+        "north-york": {
+          "transit": 60,
+          "driving": 40
+        },
+        "mississauga": {
+          "transit": 15,
+          "driving": 12
+        },
+        "markham": {
+          "transit": 75,
+          "driving": 45
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Port+Credit, Mississauga, ON",
+      "zoloLink": "https://www.zolo.ca/mississauga-real-estate/port-credit",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Port+Credit",
+      "localSpots": [
+        "Port Credit Marina",
+        "J.C. Saddington Park",
+        "Lakeshore Rd Retail Strip",
+        "Credit River Trails"
+      ],
+      "pros": [
+        "Beautiful lakefront views",
+        "Very walkable main street",
+        "Fast GO transit link to Toronto",
+        "Year-round festivals"
+      ],
+      "cons": [
+        "Expensive property values",
+        "Gets extremely busy with visitors on summer weekends",
+        "Flight path noise from Pearson"
+      ]
+    },
+    {
+      "id": "unionville",
+      "name": "Unionville",
+      "city": "Markham",
+      "lat": 43.8698,
+      "lng": -79.3126,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,100/mo",
+      "avgBuy": "$1,250,000",
+      "avgRentNum": 2100,
+      "avgBuyNum": 1250000,
+      "student_suitability": 5,
+      "single_professional_suitability": 6,
+      "family_suitability": 10,
+      "senior_suitability": 8,
+      "description": "Famous for its historic Main Street lined with 19th-century buildings, boutique shops, and local pubs. Unionville is highly renowned for its top-ranked public schools, pristine parks, and premium suburban lifestyle. It is a major base for tech workers in Markham.",
+      "tags": [
+        "Historic-Charm",
+        "Top-Schools",
+        "Suburban-Luxury",
+        "Quiet"
+      ],
+      "amenities": {
+        "cafes_restaurants": 7,
+        "gyms": 6,
+        "malls_shopping": 8,
+        "parks_nature": 8,
+        "peace_quiet": 9,
+        "family_friendly": 10,
+        "libraries_civic": 8,
+        "premium_groceries": 7,
+        "budget_groceries": 7,
+        "dog_parks": 8
+      },
+      "transit": {
+        "walkability": 6,
+        "transit_quality": 5,
+        "highway_access": 7
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 55,
+          "driving": 40
+        },
+        "north-york": {
+          "transit": 40,
+          "driving": 20
+        },
+        "mississauga": {
+          "transit": 75,
+          "driving": 45
+        },
+        "markham": {
+          "transit": 5,
+          "driving": 5
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Unionville, Markham, ON",
+      "zoloLink": "https://www.zolo.ca/markham-real-estate/unionville",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Unionville",
+      "localSpots": [
+        "Tooogood Pond Park",
+        "Historic Main Street",
+        "Varley Art Gallery",
+        "Markville Shopping Centre"
+      ],
+      "pros": [
+        "Top school district in Ontario",
+        "Extremely peaceful and safe",
+        "Picturesque parks and ponds",
+        "Close to Markham tech hubs"
+      ],
+      "cons": [
+        "Very auto-dependent",
+        "Higher pricing for single-family homes",
+        "Quieter nightlife after 9 PM"
+      ]
+    },
+    {
+      "id": "downtown-brampton",
+      "name": "Downtown Brampton",
+      "city": "Brampton",
+      "lat": 43.6853,
+      "lng": -79.7599,
+      "priceBracket": "$$ (Mid)",
+      "avgRent": "$1,850/mo",
+      "avgBuy": "$650,000",
+      "avgRentNum": 1850,
+      "avgBuyNum": 650000,
+      "student_suitability": 8,
+      "single_professional_suitability": 7,
+      "family_suitability": 8,
+      "senior_suitability": 7,
+      "description": "An active, historic town center with cultural landmarks like the Rose Theatre and Gage Park. The central transit terminal connects Brampton bus transit with the GO Train to Toronto. Offers a more budget-friendly price point for young professionals and families.",
+      "tags": [
+        "Historic",
+        "Diverse",
+        "Budget-Friendly",
+        "GO-Transit"
+      ],
+      "amenities": {
+        "cafes_restaurants": 6,
+        "gyms": 7,
+        "malls_shopping": 7,
+        "parks_nature": 7,
+        "peace_quiet": 8,
+        "family_friendly": 8,
+        "libraries_civic": 9,
+        "premium_groceries": 5,
+        "budget_groceries": 9,
+        "dog_parks": 6
+      },
+      "transit": {
+        "walkability": 7,
+        "transit_quality": 7,
+        "highway_access": 6
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 50,
+          "driving": 45
+        },
+        "north-york": {
+          "transit": 55,
+          "driving": 35
+        },
+        "mississauga": {
+          "transit": 35,
+          "driving": 25
+        },
+        "markham": {
+          "transit": 80,
+          "driving": 45
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Downtown, Brampton, ON",
+      "zoloLink": "https://www.zolo.ca/brampton-real-estate/downtown-brampton",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Downtown+Brampton",
+      "localSpots": [
+        "Gage Park",
+        "Rose Theatre",
+        "Brampton GO Station",
+        "Garden Square"
+      ],
+      "pros": [
+        "Relatively affordable housing",
+        "Excellent local bus network & GO",
+        "Beautiful heritage Gage Park",
+        "Vibrant community events"
+      ],
+      "cons": [
+        "Distant commute to eastern GTA hubs",
+        "High car insurance rates in the region",
+        "Pockets of heavy industrial zoning nearby"
+      ]
+    },
+    {
+      "id": "old-oakville",
+      "name": "Old Oakville",
+      "city": "Oakville",
+      "lat": 43.4437,
+      "lng": -79.6706,
+      "priceBracket": "$$$$ (High)",
+      "avgRent": "$2,700/mo",
+      "avgBuy": "$1,600,000",
+      "avgRentNum": 2700,
+      "avgBuyNum": 1600000,
+      "student_suitability": 4,
+      "single_professional_suitability": 6,
+      "family_suitability": 9,
+      "senior_suitability": 10,
+      "description": "An elegant, historical lakeside community situated on the shore of Lake Ontario. Features high-end boutiques, luxury dining, deep harbors, and tree-lined streets. Known for safety, pristine aesthetics, and top-performing private and public schools.",
+      "tags": [
+        "Prestigious",
+        "Waterfront",
+        "Historic",
+        "Quiet-Luxury"
+      ],
+      "amenities": {
+        "cafes_restaurants": 8,
+        "gyms": 6,
+        "malls_shopping": 5,
+        "parks_nature": 9,
+        "peace_quiet": 9,
+        "family_friendly": 9,
+        "libraries_civic": 8,
+        "premium_groceries": 9,
+        "budget_groceries": 4,
+        "dog_parks": 7
+      },
+      "transit": {
+        "walkability": 6,
+        "transit_quality": 6,
+        "highway_access": 7
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 45,
+          "driving": 40
+        },
+        "north-york": {
+          "transit": 65,
+          "driving": 45
+        },
+        "mississauga": {
+          "transit": 25,
+          "driving": 20
+        },
+        "markham": {
+          "transit": 85,
+          "driving": 55
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Old+Oakville, Oakville, ON",
+      "zoloLink": "https://www.zolo.ca/oakville-real-estate/old-oakville",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Old+Oakville",
+      "localSpots": [
+        "Oakville Harbour",
+        "Downtown Oakville Shopping District",
+        "Tannery Park",
+        "Gairloch Gardens"
+      ],
+      "pros": [
+        "Extremely safe and picturesque",
+        "Outstanding schools & community care",
+        "Charming historical downtown strip",
+        "Excellent yachting and harbor parks"
+      ],
+      "cons": [
+        "Very high barrier to entry (expensive)",
+        "Car is necessary for most daily errands",
+        "Quiet and subdued nightlife"
+      ]
+    },
+    {
+      "id": "scarborough-bluffs",
+      "geojsonId": "023",
+      "name": "Scarborough Bluffs",
+      "city": "Scarborough",
+      "lat": 43.7225,
+      "lng": -79.2312,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,150/mo",
+      "avgBuy": "$1,050,000",
+      "avgRentNum": 2150,
+      "avgBuyNum": 1050000,
+      "student_suitability": 5,
+      "single_professional_suitability": 6,
+      "family_suitability": 8,
+      "senior_suitability": 9,
+      "description": "Cliffcrest / Scarborough Bluffs offers one of the most stunning geographic features in the GTA. Standing atop 90-meter cliffs overlooking Lake Ontario, it is a quiet, suburban enclave rich in hiking trails, beaches, and parks. Access to Toronto is via Go Transit or bus.",
+      "tags": [
+        "Nature-Lover",
+        "Scenic-Cliffs",
+        "Suburban-Quiet",
+        "Waterfront"
+      ],
+      "amenities": {
+        "cafes_restaurants": 4,
+        "gyms": 5,
+        "malls_shopping": 4,
+        "parks_nature": 10,
+        "peace_quiet": 9,
+        "family_friendly": 8,
+        "libraries_civic": 6,
+        "premium_groceries": 5,
+        "budget_groceries": 7,
+        "dog_parks": 8
+      },
+      "transit": {
+        "walkability": 4,
+        "transit_quality": 5,
+        "highway_access": 7
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 35,
+          "driving": 25
+        },
+        "north-york": {
+          "transit": 45,
+          "driving": 30
+        },
+        "mississauga": {
+          "transit": 70,
+          "driving": 50
+        },
+        "markham": {
+          "transit": 35,
+          "driving": 25
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Cliffcrest, Scarborough, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/cliffcrest",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Cliffcrest",
+      "localSpots": [
+        "Bluffer's Park Marina",
+        "Scarborough Bluffs Park",
+        "Cudia Park",
+        "Cathedral Bluffs"
+      ],
+      "pros": [
+        "Spectacular cliffs and beach access",
+        "Quiet, large property lots",
+        "Suburban feel close to Toronto core",
+        "GO Train connects directly to Union"
+      ],
+      "cons": [
+        "Low walkability for groceries/dining",
+        "Buses are slow to connect to subway lines",
+        "Erosion concerns near bluff edges"
+      ]
+    },
+    {
+      "id": "ossington-trinity",
+      "geojsonId": "081",
+      "name": "Ossington & Trinity Bellwoods",
+      "city": "Toronto (West)",
+      "lat": 43.6472,
+      "lng": -79.4195,
+      "priceBracket": "$$$$ (High)",
+      "avgRent": "$2,650/mo",
+      "avgBuy": "$1,150,000",
+      "avgRentNum": 2650,
+      "avgBuyNum": 1150000,
+      "student_suitability": 8,
+      "single_professional_suitability": 10,
+      "family_suitability": 6,
+      "senior_suitability": 5,
+      "description": "Toronto's premier culture and nightlife strip. Lined with Michelin-recognized restaurants, artisanal coffee bars, vintage fashion boutiques, and the sprawling green oasis of Trinity Bellwoods Park.",
+      "tags": [
+        "Hipster-Chic",
+        "Park Culture",
+        "Vibrant Dining",
+        "Walkable"
+      ],
+      "amenities": {
+        "cafes_restaurants": 10,
+        "gyms": 9,
+        "malls_shopping": 8,
+        "parks_nature": 9,
+        "peace_quiet": 3,
+        "family_friendly": 6,
+        "libraries_civic": 7,
+        "premium_groceries": 9,
+        "budget_groceries": 6,
+        "dog_parks": 10
+      },
+      "transit": {
+        "walkability": 10,
+        "transit_quality": 9,
+        "highway_access": 5
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 12,
+          "driving": 10
+        },
+        "north-york": {
+          "transit": 35,
+          "driving": 25
+        },
+        "mississauga": {
+          "transit": 50,
+          "driving": 35
+        },
+        "markham": {
+          "transit": 50,
+          "driving": 35
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Trinity-Bellwoods, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/trinity-bellwoods",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Trinity+Bellwoods",
+      "localSpots": [
+        "Trinity Bellwoods Park",
+        "Ossington Strip",
+        "Bellwoods Brewery",
+        "Queen West Shops"
+      ],
+      "pros": [
+        "World-class dining & bars",
+        "Iconic park social scene",
+        "100/100 walkability",
+        "Independent retail"
+      ],
+      "cons": [
+        "Very expensive rent",
+        "Noisy weekend nights",
+        "Competitive parking"
+      ]
+    },
+    {
+      "id": "roncesvalles",
+      "geojsonId": "086",
+      "name": "Roncesvalles Village",
+      "city": "Toronto (West)",
+      "lat": 43.6486,
+      "lng": -79.4497,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,400/mo",
+      "avgBuy": "$1,280,000",
+      "avgRentNum": 2400,
+      "avgBuyNum": 1280000,
+      "student_suitability": 7,
+      "single_professional_suitability": 8,
+      "family_suitability": 9,
+      "senior_suitability": 8,
+      "description": "A warm, European-style village nestled right beside High Park. Tree-lined streets, independent bakeries, fruit markets, and cozy bistros create a close-knit neighbourhood feel within the city.",
+      "tags": [
+        "Village Vibe",
+        "High Park Access",
+        "Family-Friendly",
+        "European-Flavored"
+      ],
+      "amenities": {
+        "cafes_restaurants": 9,
+        "gyms": 7,
+        "malls_shopping": 7,
+        "parks_nature": 10,
+        "peace_quiet": 7,
+        "family_friendly": 9,
+        "libraries_civic": 8,
+        "premium_groceries": 8,
+        "budget_groceries": 7,
+        "dog_parks": 9
+      },
+      "transit": {
+        "walkability": 9,
+        "transit_quality": 8,
+        "highway_access": 7
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 25,
+          "driving": 20
+        },
+        "north-york": {
+          "transit": 45,
+          "driving": 30
+        },
+        "mississauga": {
+          "transit": 45,
+          "driving": 30
+        },
+        "markham": {
+          "transit": 55,
+          "driving": 40
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Roncesvalles, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/roncesvalles",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Roncesvalles",
+      "localSpots": [
+        "High Park",
+        "Roncesvalles Avenue Strip",
+        "Revue Cinema",
+        "Sorauren Park Farmers Market"
+      ],
+      "pros": [
+        "Steps from 400-acre High Park",
+        "Charming independent streetfront",
+        "Excellent family community",
+        "UP Express to Airport/Union"
+      ],
+      "cons": [
+        "Older housing stock",
+        "High detached home prices",
+        "Streetcar construction delays"
+      ]
+    },
+    {
+      "id": "yorkville",
+      "geojsonId": "074",
+      "name": "Bloor-Yorkville",
+      "city": "Toronto (Midtown)",
+      "lat": 43.6702,
+      "lng": -79.3897,
+      "priceBracket": "$$$$ (High)",
+      "avgRent": "$3,100/mo",
+      "avgBuy": "$1,450,000",
+      "avgRentNum": 3100,
+      "avgBuyNum": 1450000,
+      "student_suitability": 7,
+      "single_professional_suitability": 9,
+      "family_suitability": 5,
+      "senior_suitability": 9,
+      "description": "Canada's luxury capital. High-fashion Mink Mile boutiques, Michelin-starred dining, 5-star hotel residences, and dual-subway interchange access make Yorkville the pinnacle of urban elegance.",
+      "tags": [
+        "Ultra-Luxury",
+        "Haute Couture",
+        "Midtown Core",
+        "Subway Hub"
+      ],
+      "amenities": {
+        "cafes_restaurants": 10,
+        "gyms": 9,
+        "malls_shopping": 10,
+        "parks_nature": 6,
+        "peace_quiet": 5,
+        "family_friendly": 5,
+        "libraries_civic": 9,
+        "premium_groceries": 10,
+        "budget_groceries": 4,
+        "dog_parks": 7
+      },
+      "transit": {
+        "walkability": 10,
+        "transit_quality": 10,
+        "highway_access": 6
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 8,
+          "driving": 12
+        },
+        "north-york": {
+          "transit": 20,
+          "driving": 20
+        },
+        "mississauga": {
+          "transit": 45,
+          "driving": 35
+        },
+        "markham": {
+          "transit": 45,
+          "driving": 35
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Yorkville, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/yorkville",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Yorkville",
+      "localSpots": [
+        "Mink Mile",
+        "ROM (Royal Ontario Museum)",
+        "Yorkville Village Mall",
+        "Holt Renfrew"
+      ],
+      "pros": [
+        "Pinnacle of luxury amenities",
+        "Yonge-Bloor subway interchange",
+        "Museum & cultural hub",
+        "Concierge high-rises"
+      ],
+      "cons": [
+        "Premium price tag",
+        "Congested car traffic",
+        "Limited single-family yards"
+      ]
+    },
+    {
+      "id": "liberty-village",
+      "geojsonId": "082",
+      "name": "Liberty Village",
+      "city": "Toronto (West)",
+      "lat": 43.638,
+      "lng": -79.418,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,450/mo",
+      "avgBuy": "$720,000",
+      "avgRentNum": 2450,
+      "avgBuyNum": 720000,
+      "student_suitability": 8,
+      "single_professional_suitability": 10,
+      "family_suitability": 4,
+      "senior_suitability": 4,
+      "description": "A dense, high-energy tech and creative cluster built inside converted industrial brick-and-beam factories. Home to digital agencies, condo towers, dog parks, and bustling pub patios.",
+      "tags": [
+        "Tech Cluster",
+        "Condo Hub",
+        "Dog Lover Central",
+        "Young Professionals"
+      ],
+      "amenities": {
+        "cafes_restaurants": 9,
+        "gyms": 9,
+        "malls_shopping": 7,
+        "parks_nature": 5,
+        "peace_quiet": 3,
+        "family_friendly": 4,
+        "libraries_civic": 6,
+        "premium_groceries": 8,
+        "budget_groceries": 7,
+        "dog_parks": 10
+      },
+      "transit": {
+        "walkability": 9,
+        "transit_quality": 8,
+        "highway_access": 8
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 15,
+          "driving": 12
+        },
+        "north-york": {
+          "transit": 40,
+          "driving": 30
+        },
+        "mississauga": {
+          "transit": 40,
+          "driving": 30
+        },
+        "markham": {
+          "transit": 55,
+          "driving": 40
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Liberty+Village, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/liberty-village",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Liberty+Village",
+      "localSpots": [
+        "Exhibition GO Station",
+        "Liberty Market Building",
+        "Bill Johnston Dog Park",
+        "Lamport Stadium"
+      ],
+      "pros": [
+        "Hyper-concentrated amenities",
+        "Extremely pet-friendly",
+        "GO Train connects to Union in 7 mins",
+        "Vibrant young professional vibe"
+      ],
+      "cons": [
+        "Single entrance traffic bottlenecks",
+        "Elevator wait times in tall towers",
+        "Lack of green space for children"
+      ]
+    },
+    {
+      "id": "the-beaches",
+      "geojsonId": "063",
+      "name": "The Beaches",
+      "city": "Toronto (East)",
+      "lat": 43.671,
+      "lng": -79.294,
+      "priceBracket": "$$$$ (High)",
+      "avgRent": "$2,500/mo",
+      "avgBuy": "$1,380,000",
+      "avgRentNum": 2500,
+      "avgBuyNum": 1380000,
+      "student_suitability": 6,
+      "single_professional_suitability": 7,
+      "family_suitability": 10,
+      "senior_suitability": 9,
+      "description": "A relaxed seaside community with a 3km sandy beach, wooden boardwalk, volleyball courts, and independent shops along Queen Street East. Feels like a perpetual summer resort town.",
+      "tags": [
+        "Boardwalk",
+        "Beachfront",
+        "Resort Feel",
+        "Family Safe"
+      ],
+      "amenities": {
+        "cafes_restaurants": 8,
+        "gyms": 6,
+        "malls_shopping": 6,
+        "parks_nature": 10,
+        "peace_quiet": 8,
+        "family_friendly": 10,
+        "libraries_civic": 8,
+        "premium_groceries": 7,
+        "budget_groceries": 6,
+        "dog_parks": 9
+      },
+      "transit": {
+        "walkability": 8,
+        "transit_quality": 7,
+        "highway_access": 6
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 30,
+          "driving": 25
+        },
+        "north-york": {
+          "transit": 50,
+          "driving": 35
+        },
+        "mississauga": {
+          "transit": 65,
+          "driving": 45
+        },
+        "markham": {
+          "transit": 45,
+          "driving": 30
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=The+Beaches, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/the-beaches",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=The+Beaches",
+      "localSpots": [
+        "Kew Beach Boardwalk",
+        "Balmy Beach Club",
+        "Glen Stewart Ravine",
+        "Kew Gardens"
+      ],
+      "pros": [
+        "Stunning lakefront & boardwalk",
+        "Top family environment",
+        "Active outdoor lifestyle",
+        "Charming main street"
+      ],
+      "cons": [
+        "Very expensive housing",
+        "Crowded on summer weekends",
+        "Downtown transit commute via streetcar takes 35+ mins"
+      ]
+    },
+    {
+      "id": "mimico-waterfront",
+      "geojsonId": "017",
+      "name": "Humber Bay Shores & Mimico",
+      "city": "Etobicoke",
+      "lat": 43.618,
+      "lng": -79.482,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,300/mo",
+      "avgBuy": "$750,000",
+      "avgRentNum": 2300,
+      "avgBuyNum": 750000,
+      "student_suitability": 7,
+      "single_professional_suitability": 9,
+      "family_suitability": 7,
+      "senior_suitability": 8,
+      "description": "A modern waterfront condo skyline on Lake Ontario featuring panoramic Toronto skyline views, waterfront bike trails, Mimico GO Station access, and marina parks.",
+      "tags": [
+        "Skyline Views",
+        "Lakefront Trail",
+        "GO Transit",
+        "Modern Condos"
+      ],
+      "amenities": {
+        "cafes_restaurants": 8,
+        "gyms": 8,
+        "malls_shopping": 6,
+        "parks_nature": 9,
+        "peace_quiet": 7,
+        "family_friendly": 7,
+        "libraries_civic": 7,
+        "premium_groceries": 8,
+        "budget_groceries": 6,
+        "dog_parks": 9
+      },
+      "transit": {
+        "walkability": 7,
+        "transit_quality": 8,
+        "highway_access": 9
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 20,
+          "driving": 15
+        },
+        "north-york": {
+          "transit": 45,
+          "driving": 30
+        },
+        "mississauga": {
+          "transit": 25,
+          "driving": 15
+        },
+        "markham": {
+          "transit": 60,
+          "driving": 40
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Mimico, Etobicoke, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/mimico",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Mimico",
+      "localSpots": [
+        "Humber Bay Park East & West",
+        "Mimico Waterfront Park",
+        "Humber Bay Arch Bridge",
+        "Grand Avenue Park"
+      ],
+      "pros": [
+        "Unmatched Toronto skyline views",
+        "Direct GO train to Union in 15 mins",
+        "Waterfront trail at your door",
+        "Easy highway access"
+      ],
+      "cons": [
+        "Gardiner Expressway noise",
+        "Heavy morning drive commute",
+        "Condo density growing fast"
+      ]
+    },
+    {
+      "id": "square-one",
+      "name": "Square One City Centre",
+      "city": "Mississauga",
+      "lat": 43.593,
+      "lng": -79.642,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,300/mo",
+      "avgBuy": "$680,000",
+      "avgRentNum": 2300,
+      "avgBuyNum": 680000,
+      "student_suitability": 9,
+      "single_professional_suitability": 9,
+      "family_suitability": 7,
+      "senior_suitability": 6,
+      "description": "Mississauga's bustling downtown core anchored by Ontario's largest shopping destination, Celebration Square festivals, the new Hazel McCallion LRT line, and soaring high-rises.",
+      "tags": [
+        "Downtown Hub",
+        "Mega Mall",
+        "LRT Transit",
+        "Entertainment"
+      ],
+      "amenities": {
+        "cafes_restaurants": 9,
+        "gyms": 9,
+        "malls_shopping": 10,
+        "parks_nature": 6,
+        "peace_quiet": 5,
+        "family_friendly": 7,
+        "libraries_civic": 9,
+        "premium_groceries": 8,
+        "budget_groceries": 8,
+        "dog_parks": 7
+      },
+      "transit": {
+        "walkability": 8,
+        "transit_quality": 8,
+        "highway_access": 9
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 40,
+          "driving": 30
+        },
+        "north-york": {
+          "transit": 55,
+          "driving": 35
+        },
+        "mississauga": {
+          "transit": 5,
+          "driving": 5
+        },
+        "markham": {
+          "transit": 65,
+          "driving": 40
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=City+Centre, Mississauga, ON",
+      "zoloLink": "https://www.zolo.ca/mississauga-real-estate/city-centre",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Square+One",
+      "localSpots": [
+        "Square One Shopping Centre",
+        "Celebration Square",
+        "Living Arts Centre",
+        "Central Library"
+      ],
+      "pros": [
+        "Ultimate shopping & dining convenience",
+        "Celebration Square events",
+        "Hazel McCallion LRT connectivity",
+        "Modern condo choices"
+      ],
+      "cons": [
+        "Busy urban traffic",
+        "Less detached home options",
+        "High condo density"
+      ]
+    },
+    {
+      "id": "streetsville",
+      "name": "Streetsville",
+      "city": "Mississauga",
+      "lat": 43.5828,
+      "lng": -79.7128,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,100/mo",
+      "avgBuy": "$920,000",
+      "avgRentNum": 2100,
+      "avgBuyNum": 920000,
+      "student_suitability": 6,
+      "single_professional_suitability": 7,
+      "family_suitability": 9,
+      "senior_suitability": 9,
+      "description": "Known as 'The Village in the City'. Historic stone buildings, local bakeries, Credit River trails, and its own GO Station give Streetsville a distinct small-town identity inside Mississauga.",
+      "tags": [
+        "Historic Village",
+        "Credit River",
+        "GO Train",
+        "Community Pride"
+      ],
+      "amenities": {
+        "cafes_restaurants": 7,
+        "gyms": 6,
+        "malls_shopping": 6,
+        "parks_nature": 8,
+        "peace_quiet": 8,
+        "family_friendly": 9,
+        "libraries_civic": 7,
+        "premium_groceries": 7,
+        "budget_groceries": 7,
+        "dog_parks": 7
+      },
+      "transit": {
+        "walkability": 7,
+        "transit_quality": 7,
+        "highway_access": 8
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 45,
+          "driving": 35
+        },
+        "north-york": {
+          "transit": 60,
+          "driving": 40
+        },
+        "mississauga": {
+          "transit": 12,
+          "driving": 10
+        },
+        "markham": {
+          "transit": 70,
+          "driving": 45
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Streetsville, Mississauga, ON",
+      "zoloLink": "https://www.zolo.ca/mississauga-real-estate/streetsville",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Streetsville",
+      "localSpots": [
+        "Streetsville Village Square",
+        "Credit River Park",
+        "Streetsville GO Station",
+        "Bread Market"
+      ],
+      "pros": [
+        "Charming historic village center",
+        "Direct GO transit to Toronto",
+        "Scenic Credit River parks",
+        "Strong community events"
+      ],
+      "cons": [
+        "Fewer high-rise budget condos",
+        "Highway 401 rush hour traffic",
+        "Quieter night scene"
+      ]
+    },
+    {
+      "id": "vaughan-vmc",
+      "name": "Vaughan Metropolitan Centre (VMC)",
+      "city": "Vaughan",
+      "lat": 43.795,
+      "lng": -79.526,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,250/mo",
+      "avgBuy": "$710,000",
+      "avgRentNum": 2250,
+      "avgBuyNum": 710000,
+      "student_suitability": 9,
+      "single_professional_suitability": 9,
+      "family_suitability": 6,
+      "senior_suitability": 5,
+      "description": "York Region's newest downtown. The northern terminus of Line 1 subway provides direct rapid transit to York University and Downtown Toronto, surrounded by shiny new condo towers.",
+      "tags": [
+        "Subway Terminal",
+        "New High-Rises",
+        "York University Transit",
+        "Rapid Growth"
+      ],
+      "amenities": {
+        "cafes_restaurants": 7,
+        "gyms": 8,
+        "malls_shopping": 8,
+        "parks_nature": 5,
+        "peace_quiet": 5,
+        "family_friendly": 6,
+        "libraries_civic": 7,
+        "premium_groceries": 7,
+        "budget_groceries": 8,
+        "dog_parks": 6
+      },
+      "transit": {
+        "walkability": 7,
+        "transit_quality": 9,
+        "highway_access": 9
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 38,
+          "driving": 40
+        },
+        "north-york": {
+          "transit": 15,
+          "driving": 15
+        },
+        "mississauga": {
+          "transit": 60,
+          "driving": 30
+        },
+        "markham": {
+          "transit": 45,
+          "driving": 25
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Vaughan+Metropolitan+Centre, Vaughan, ON",
+      "zoloLink": "https://www.zolo.ca/vaughan-real-estate/vaughan-corporate-centre",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=VMC",
+      "localSpots": [
+        "VMC Subway Station",
+        "Edgeley Pond & Park",
+        "KPMG Tower",
+        "Vaughan Mills Mall nearby"
+      ],
+      "pros": [
+        "Direct Line 1 subway access",
+        "Ideal for York University students",
+        "Brand new infrastructure",
+        "Easy Highway 400/407 access"
+      ],
+      "cons": [
+        "Under active construction",
+        "Pedestrian wind corridors",
+        "Fewer historic parks"
+      ]
+    },
+    {
+      "id": "cornell",
+      "name": "Cornell Village",
+      "city": "Markham",
+      "lat": 43.882,
+      "lng": -79.231,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,050/mo",
+      "avgBuy": "$1,080,000",
+      "avgRentNum": 2050,
+      "avgBuyNum": 1080000,
+      "student_suitability": 5,
+      "single_professional_suitability": 6,
+      "family_suitability": 10,
+      "senior_suitability": 8,
+      "description": "A master-planned New Urbanism community designed around walkable neighborhood parks, front porches, Markham Stouffville Hospital, and top-tier elementary schools.",
+      "tags": [
+        "Master-Planned",
+        "Front-Porch Vibe",
+        "Hospital Proximity",
+        "Family Paradise"
+      ],
+      "amenities": {
+        "cafes_restaurants": 6,
+        "gyms": 7,
+        "malls_shopping": 7,
+        "parks_nature": 9,
+        "peace_quiet": 9,
+        "family_friendly": 10,
+        "libraries_civic": 8,
+        "premium_groceries": 7,
+        "budget_groceries": 7,
+        "dog_parks": 8
+      },
+      "transit": {
+        "walkability": 6,
+        "transit_quality": 6,
+        "highway_access": 8
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 60,
+          "driving": 40
+        },
+        "north-york": {
+          "transit": 45,
+          "driving": 25
+        },
+        "mississauga": {
+          "transit": 80,
+          "driving": 50
+        },
+        "markham": {
+          "transit": 10,
+          "driving": 8
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Cornell, Markham, ON",
+      "zoloLink": "https://www.zolo.ca/markham-real-estate/cornell",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Cornell+Markham",
+      "localSpots": [
+        "Cornell Community Centre",
+        "Markham Stouffville Hospital",
+        "Cornell Dog Park",
+        "Rouge National Urban Park"
+      ],
+      "pros": [
+        "Top-tier family safety",
+        "State-of-the-art community centre",
+        "Close to Rouge National Park",
+        "Excellent schools"
+      ],
+      "cons": [
+        "Further east from Toronto core",
+        "Car-dependent for major mall shopping",
+        "Quieter nightlife"
+      ]
+    },
+    {
+      "id": "bronte-harbour",
+      "name": "Bronte Harbour",
+      "city": "Oakville",
+      "lat": 43.396,
+      "lng": -79.715,
+      "priceBracket": "$$$$ (High)",
+      "avgRent": "$2,600/mo",
+      "avgBuy": "$1,420,000",
+      "avgRentNum": 2600,
+      "avgBuyNum": 1420000,
+      "student_suitability": 4,
+      "single_professional_suitability": 6,
+      "family_suitability": 8,
+      "senior_suitability": 10,
+      "description": "A tranquil harbour village on the western edge of Oakville. Features a picturesque yacht marina, boardwalk lighthouse, boardwalk seafood restaurants, and quiet coastal energy.",
+      "tags": [
+        "Yacht Marina",
+        "Coastal Vibe",
+        "Quiet Waterfront",
+        "Scenic Parklands"
+      ],
+      "amenities": {
+        "cafes_restaurants": 8,
+        "gyms": 6,
+        "malls_shopping": 6,
+        "parks_nature": 10,
+        "peace_quiet": 9,
+        "family_friendly": 8,
+        "libraries_civic": 7,
+        "premium_groceries": 8,
+        "budget_groceries": 5,
+        "dog_parks": 8
+      },
+      "transit": {
+        "walkability": 6,
+        "transit_quality": 6,
+        "highway_access": 7
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 50,
+          "driving": 40
+        },
+        "north-york": {
+          "transit": 70,
+          "driving": 50
+        },
+        "mississauga": {
+          "transit": 30,
+          "driving": 20
+        },
+        "markham": {
+          "transit": 90,
+          "driving": 60
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Bronte, Oakville, ON",
+      "zoloLink": "https://www.zolo.ca/oakville-real-estate/bronte-west",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Bronte",
+      "localSpots": [
+        "Bronte Harbour Marina",
+        "Bronte Beach Park",
+        "Lighthouse Pier",
+        "Outer Harbour Boardwalk"
+      ],
+      "pros": [
+        "Scenic yacht harbor & boardwalk",
+        "Extremely serene atmosphere",
+        "Excellent waterfront dining",
+        "Great for downsizers & families"
+      ],
+      "cons": [
+        "High property prices",
+        "Requires car for daily errands",
+        "Subdued winter season"
+      ]
+    },
+    {
+      "id": "richmond-hill-heritage",
+      "name": "Heritage Richmond Hill",
+      "city": "Richmond Hill",
+      "lat": 43.876,
+      "lng": -79.437,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,150/mo",
+      "avgBuy": "$1,180,000",
+      "avgRentNum": 2150,
+      "avgBuyNum": 1180000,
+      "student_suitability": 6,
+      "single_professional_suitability": 7,
+      "family_suitability": 9,
+      "senior_suitability": 8,
+      "description": "Anchored by historic Yonge Street, the David Dunlap Observatory parklands, and premier high school rankings. A balanced mix of heritage homes and modern condo developments.",
+      "tags": [
+        "Heritage Corridor",
+        "Top-Ranked Schools",
+        "Observatory Park",
+        "Suburban Comfort"
+      ],
+      "amenities": {
+        "cafes_restaurants": 8,
+        "gyms": 7,
+        "malls_shopping": 8,
+        "parks_nature": 8,
+        "peace_quiet": 8,
+        "family_friendly": 9,
+        "libraries_civic": 8,
+        "premium_groceries": 8,
+        "budget_groceries": 7,
+        "dog_parks": 7
+      },
+      "transit": {
+        "walkability": 7,
+        "transit_quality": 7,
+        "highway_access": 8
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 45,
+          "driving": 35
+        },
+        "north-york": {
+          "transit": 20,
+          "driving": 15
+        },
+        "mississauga": {
+          "transit": 65,
+          "driving": 45
+        },
+        "markham": {
+          "transit": 20,
+          "driving": 15
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Richmond+Hill, ON",
+      "zoloLink": "https://www.zolo.ca/richmond-hill-real-estate/north-richmond-hill",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Richmond+Hill",
+      "localSpots": [
+        "David Dunlap Observatory",
+        "Mill Pond Park",
+        "Richmond Hill Centre for Performing Arts",
+        "Yonge St Strip"
+      ],
+      "pros": [
+        "Top school district",
+        "Beautiful Mill Pond parkland",
+        "Convenient Yonge VIVA bus rapidway",
+        "Family safe"
+      ],
+      "cons": [
+        "Yonge St traffic slowdowns",
+        "Suburban density increasing",
+        "Higher detached prices"
+      ]
+    },
+    {
+      "id": "high-park",
+      "geojsonId": "088",
+      "name": "High Park & Swansea",
+      "city": "Toronto (West)",
+      "lat": 43.6538,
+      "lng": -79.4665,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,450/mo",
+      "avgBuy": "$1,210,000",
+      "avgRentNum": 2450,
+      "avgBuyNum": 1210000,
+      "student_suitability": 7,
+      "single_professional_suitability": 8,
+      "family_suitability": 10,
+      "senior_suitability": 9,
+      "description": "Anchored by Toronto's 400-acre crown jewel park, High Park and Swansea feature quiet winding streets, Grenadier Pond, cherry blossoms, and rapid Line 2 subway connections.",
+      "tags": [
+        "Massive Parkland",
+        "Subway Line 2",
+        "Family-Friendly",
+        "Nature Retreat"
+      ],
+      "amenities": {
+        "cafes_restaurants": 8,
+        "gyms": 7,
+        "malls_shopping": 6,
+        "parks_nature": 10,
+        "peace_quiet": 8,
+        "family_friendly": 10,
+        "libraries_civic": 8,
+        "premium_groceries": 8,
+        "budget_groceries": 7,
+        "dog_parks": 9
+      },
+      "transit": {
+        "walkability": 8,
+        "transit_quality": 9,
+        "highway_access": 7
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 20,
+          "driving": 18
+        },
+        "north-york": {
+          "transit": 38,
+          "driving": 25
+        },
+        "mississauga": {
+          "transit": 45,
+          "driving": 28
+        },
+        "markham": {
+          "transit": 55,
+          "driving": 38
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=High+Park, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/high-park-north",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=High+Park",
+      "localSpots": [
+        "High Park Zoo",
+        "Grenadier Pond",
+        "Bloor West Village Shops",
+        "High Park Subway Station"
+      ],
+      "pros": [
+        "Direct access to 400-acre park",
+        "Line 2 subway convenience",
+        "Top-rated family schools",
+        "Bloor West retail corridor"
+      ],
+      "cons": [
+        "High demand drives pricing up",
+        "Street parking can be restricted",
+        "Subway noise near track cuts"
+      ]
+    },
+    {
+      "id": "king-west",
+      "geojsonId": "079",
+      "name": "King West & Fashion District",
+      "city": "Toronto (Core)",
+      "lat": 43.6445,
+      "lng": -79.3995,
+      "priceBracket": "$$$$ (High)",
+      "avgRent": "$2,650/mo",
+      "avgBuy": "$850,000",
+      "avgRentNum": 2650,
+      "avgBuyNum": 850000,
+      "student_suitability": 8,
+      "single_professional_suitability": 10,
+      "family_suitability": 3,
+      "senior_suitability": 3,
+      "description": "Toronto's premier hospitality and nightlife district. Soft lofts, rooftop pools, cocktail lounges, and tech company headquarters make King West the heartbeat of downtown urban luxury.",
+      "tags": [
+        "Nightlife Hub",
+        "Soft Lofts",
+        "Tech Agencies",
+        "Trendy Patios"
+      ],
+      "amenities": {
+        "cafes_restaurants": 10,
+        "gyms": 10,
+        "malls_shopping": 8,
+        "parks_nature": 4,
+        "peace_quiet": 2,
+        "family_friendly": 3,
+        "libraries_civic": 7,
+        "premium_groceries": 9,
+        "budget_groceries": 6,
+        "dog_parks": 8
+      },
+      "transit": {
+        "walkability": 10,
+        "transit_quality": 9,
+        "highway_access": 6
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 8,
+          "driving": 10
+        },
+        "north-york": {
+          "transit": 30,
+          "driving": 25
+        },
+        "mississauga": {
+          "transit": 40,
+          "driving": 30
+        },
+        "markham": {
+          "transit": 50,
+          "driving": 38
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=King+West, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/king-west",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=King+West",
+      "localSpots": [
+        "Victoria Memorial Square",
+        "Waterworks Food Hall",
+        "Lavelle Rooftop",
+        "TIFF Bell Lightbox"
+      ],
+      "pros": [
+        "World-class dining & nightlife",
+        "Walk to Financial & Tech hubs",
+        "Boutique soft-loft architecture",
+        "100/100 walk score"
+      ],
+      "cons": [
+        "High weekend noise levels",
+        "Limited green space",
+        "Premium rent & condo fees"
+      ]
+    },
+    {
+      "id": "cityplace",
+      "geojsonId": "078",
+      "name": "CityPlace & Harbourfront",
+      "city": "Toronto (Core)",
+      "lat": 43.639,
+      "lng": -79.395,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,350/mo",
+      "avgBuy": "$695,000",
+      "avgRentNum": 2350,
+      "avgBuyNum": 695000,
+      "student_suitability": 9,
+      "single_professional_suitability": 9,
+      "family_suitability": 5,
+      "senior_suitability": 5,
+      "description": "A high-density modern skyscraper cluster located right between the Financial District, Rogers Centre, and Lake Ontario. Highly popular among young professionals, students, and first-time condo buyers.",
+      "tags": [
+        "High-Rise Dense",
+        "Lakefront Proximity",
+        "Rogers Centre",
+        "Young Demographics"
+      ],
+      "amenities": {
+        "cafes_restaurants": 8,
+        "gyms": 9,
+        "malls_shopping": 7,
+        "parks_nature": 6,
+        "peace_quiet": 3,
+        "family_friendly": 5,
+        "libraries_civic": 9,
+        "premium_groceries": 8,
+        "budget_groceries": 7,
+        "dog_parks": 8
+      },
+      "transit": {
+        "walkability": 9,
+        "transit_quality": 9,
+        "highway_access": 8
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 10,
+          "driving": 10
+        },
+        "north-york": {
+          "transit": 30,
+          "driving": 25
+        },
+        "mississauga": {
+          "transit": 40,
+          "driving": 28
+        },
+        "markham": {
+          "transit": 50,
+          "driving": 35
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=CityPlace, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/cityplace",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=CityPlace",
+      "localSpots": [
+        "Canoe Landing Park",
+        "Fort York Historic Site",
+        "Stackt Market",
+        "Bentway Skate Trail"
+      ],
+      "pros": [
+        "Walking distance to Financial Core",
+        "Superb community centre & library",
+        "Accessible condo entry price",
+        "Proximity to waterfront"
+      ],
+      "cons": [
+        "Dense tower traffic",
+        "Elevator wait times",
+        "High turnover of renters"
+      ]
+    },
+    {
+      "id": "the-danforth",
+      "geojsonId": "066",
+      "name": "Greektown & The Danforth",
+      "city": "Toronto (East)",
+      "lat": 43.678,
+      "lng": -79.348,
+      "priceBracket": "$$$ (Mid-High)",
+      "avgRent": "$2,300/mo",
+      "avgBuy": "$1,150,000",
+      "avgRentNum": 2300,
+      "avgBuyNum": 1150000,
+      "student_suitability": 7,
+      "single_professional_suitability": 8,
+      "family_suitability": 9,
+      "senior_suitability": 8,
+      "description": "Famous for Greektown dining, Mediterranean bakeries, annual Taste of the Danforth, and continuous Line 2 subway access. Winding side streets offer character brick homes and top family amenities.",
+      "tags": [
+        "Greektown Culture",
+        "Line 2 Subway",
+        "Family Neighborhood",
+        "Patio Dining"
+      ],
+      "amenities": {
+        "cafes_restaurants": 9,
+        "gyms": 7,
+        "malls_shopping": 7,
+        "parks_nature": 8,
+        "peace_quiet": 7,
+        "family_friendly": 9,
+        "libraries_civic": 8,
+        "premium_groceries": 8,
+        "budget_groceries": 8,
+        "dog_parks": 8
+      },
+      "transit": {
+        "walkability": 9,
+        "transit_quality": 10,
+        "highway_access": 7
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 15,
+          "driving": 18
+        },
+        "north-york": {
+          "transit": 30,
+          "driving": 22
+        },
+        "mississauga": {
+          "transit": 55,
+          "driving": 40
+        },
+        "markham": {
+          "transit": 40,
+          "driving": 25
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Danforth, Toronto, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/danforth",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=The+Danforth",
+      "localSpots": [
+        "Danforth Music Hall",
+        "Withrow Park",
+        "Chester Subway Station",
+        "Greek Bakery Strip"
+      ],
+      "pros": [
+        "Direct subway connection to core",
+        "Warm multicultural community",
+        "Withrow Park Farmers Market",
+        "Great schools"
+      ],
+      "cons": [
+        "Competitive residential bidding",
+        "Older plumbing in historic semis",
+        "Danforth street parking fills fast"
+      ]
+    },
+    {
+      "id": "etobicoke-centre",
+      "geojsonId": "014",
+      "name": "Etobicoke Centre & Six Points",
+      "city": "Etobicoke",
+      "lat": 43.646,
+      "lng": -79.536,
+      "priceBracket": "$$ (Mid)",
+      "avgRent": "$2,150/mo",
+      "avgBuy": "$780,000",
+      "avgRentNum": 2150,
+      "avgBuyNum": 780000,
+      "student_suitability": 7,
+      "single_professional_suitability": 8,
+      "family_suitability": 8,
+      "senior_suitability": 8,
+      "description": "Etobicoke's central transit node around Kipling Station and Islington. Features newly reconfigured Six Points plazas, MiWay transit connections, GO train hub, and solid mid-rise housing.",
+      "tags": [
+        "Kipling GO Hub",
+        "Subway Terminal",
+        "Value Price",
+        "Rapid Growth"
+      ],
+      "amenities": {
+        "cafes_restaurants": 7,
+        "gyms": 8,
+        "malls_shopping": 7,
+        "parks_nature": 7,
+        "peace_quiet": 7,
+        "family_friendly": 8,
+        "libraries_civic": 8,
+        "premium_groceries": 7,
+        "budget_groceries": 8,
+        "dog_parks": 7
+      },
+      "transit": {
+        "walkability": 7,
+        "transit_quality": 9,
+        "highway_access": 9
+      },
+      "commutes": {
+        "downtown": {
+          "transit": 25,
+          "driving": 22
+        },
+        "north-york": {
+          "transit": 35,
+          "driving": 25
+        },
+        "mississauga": {
+          "transit": 20,
+          "driving": 15
+        },
+        "markham": {
+          "transit": 60,
+          "driving": 40
+        }
+      },
+      "realtorLink": "https://www.realtor.ca/real-estate-listings?address=Islington-City+Centre+West, Etobicoke, ON",
+      "zoloLink": "https://www.zolo.ca/toronto-real-estate/islington-city-centre-west",
+      "houseSigmaLink": "https://www.housesigma.com/bpptx/map?search=Etobicoke+Centre",
+      "localSpots": [
+        "Kipling Transit Hub",
+        "Montgomery's Inn",
+        "Tom Riley Park",
+        "Dundas Street West Shops"
+      ],
+      "pros": [
+        "Unbeatable transit hub (Subway + GO + MiWay)",
+        "Fair pricing compared to Toronto core",
+        "Easy Highway 427/QEW access",
+        "Growing commercial amenities"
+      ],
+      "cons": [
+        "Ongoing construction around Dundas/Bloor",
+        "Less historic main street vibe",
+        "Busy roadway intersections"
+      ]
+    }
+  ],
+  "marketIntelligence": {
+    "meta": {
+      "generatedAt": "2026-08-04T20:13:50.832Z",
+      "sprint": 2,
+      "scope": "Full GTA (20 Micro-Markets across Toronto, Peel, York, Halton, Durham)",
+      "version": "2.0.0",
+      "sources": [
+        {
+          "name": "City of Toronto Open Data — Development Applications",
+          "resourceId": "8907d8ed-c515-4ce9-b674-9f8c6eefcf0d",
+          "url": "https://open.toronto.ca/dataset/development-applications/"
+        },
+        {
+          "name": "CREA / HouseSigma — Price Benchmarks",
+          "url": "https://creastats.crea.ca",
+          "note": "June 2026 public release"
+        },
+        {
+          "name": "StatCan Housing Starts Table 46-10-0066",
+          "url": "https://www150.statcan.gc.ca/n1/tbl/csv/46100066-eng.zip"
+        },
+        {
+          "name": "Llama3 Local (Ollama)",
+          "model": "llama3:latest",
+          "purpose": "Sentiment scoring & description summarization"
+        },
+        {
+          "name": "Web Search Sentiment",
+          "purpose": "Source text for Llama3 scoring"
+        },
+        {
+          "name": "Web Search + Llama3 Sentiment",
+          "model": "llama3:latest",
+          "mergedAt": "2026-08-04T20:10:51.079Z",
+          "neighborhoods": 5
+        }
+      ],
+      "sentimentMergedAt": "2026-08-04T20:13:50.832Z"
+    },
+    "neighborhoods": [
+      {
+        "id": "the-junction",
+        "name": "The Junction & Dupont West",
+        "city": "Toronto",
+        "region": "Toronto West",
+        "priceSqFtBuy": 1065,
+        "avgRentMonthly": 2450,
+        "demandVelocityDays": 11,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 85,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "The Junction and Dupont West offer a highly valued community atmosphere with independent retail, excellent food along Geary Avenue, and proximity to High Park. Residents praise the quick 17-minute UP Express commute to Union Station, though gentrification construction and narrow street parking remain common pain points.",
+        "topThemes": [
+          "Contained community character",
+          "UP Express & subway connectivity",
+          "Geary Avenue food & arts strip"
+        ],
+        "concerns": [
+          "Parking shortages on narrow side streets",
+          "Ongoing gentrification & construction noise"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "leslieville",
+        "name": "Leslieville & South Riverdale",
+        "city": "Toronto",
+        "region": "Toronto East",
+        "priceSqFtBuy": 1100,
+        "avgRentMonthly": 2480,
+        "demandVelocityDays": 9,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 1,
+        "devApplicationsTop3": [
+          {
+            "appNumber": "22 210125 STE 14 OZ",
+            "type": "OZ",
+            "street": "929 QUEEN ST",
+            "dateSubmitted": "2022-09-27",
+            "status": "Under Review",
+            "description": "OPA and Rezoning for a  10-storey mixed-use building (including mezzanine) having a non-residential gross floor area of 213.5 square metres, and a residential gross floor area of 5,485.4 square metres",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=PV1GWskBQ29iOXIWd5ZOJw%3D%3D",
+            "wardName": "Toronto-Danforth",
+            "aiSummary": "Here's a summary in one sentence:\n\nA 10-storey mixed-use development with a mezzanine level is proposed for Toronto, featuring 143 residential units above 213 sqm of non-residential space (no key changes mentioned)."
+          }
+        ],
+        "sentimentScore": 83,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "Leslieville and South Riverdale maintain strong appeal for young families and professionals due to vibrant commercial strips, top school catchments (Withrow Ave), and access to Riverdale Park East. While semi-detached homes remain resilient, residents cite streetcar transit delays and visible urban challenges near major intersections as drawbacks.",
+        "topThemes": [
+          "Village-like community atmosphere",
+          "Proximity to Riverdale Park East",
+          "Strong public school catchments"
+        ],
+        "concerns": [
+          "Queen & King streetcar transit delays",
+          "Street parking constraints during winter"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "king-west",
+        "name": "King West & Liberty Village",
+        "city": "Toronto",
+        "region": "Toronto Core",
+        "priceSqFtBuy": 1120,
+        "avgRentMonthly": 2700,
+        "demandVelocityDays": 8,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 2,
+        "devApplicationsTop3": [
+          {
+            "appNumber": "19 261546 STE 10 SA",
+            "type": "SA",
+            "street": "30 BAY ST",
+            "dateSubmitted": "2019-12-16",
+            "status": "Under Review",
+            "description": "Site plan application for a proposed 57-storey non-residential building.",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=BaCUwfHA7yHoHcuHsE1how%3D%3D",
+            "wardName": "Spadina-Fort York",
+            "aiSummary": "Here is a summary of the development application:\n\nA site plan application has been submitted to build a 57-storey non-residential building with an unknown number of units (as it's not residential) in Toronto, with no key changes mentioned."
+          },
+          {
+            "appNumber": "19 261546 STE 10 SA",
+            "type": "SA",
+            "street": "60 HARBOUR ST",
+            "dateSubmitted": "2019-12-16",
+            "status": "Under Review",
+            "description": "Site plan application for a proposed 57-storey non-residential building.",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=BaCUwfHA7yHoHcuHsE1how%3D%3D",
+            "wardName": "Spadina-Fort York",
+            "aiSummary": "Here is a summary of the Toronto development application:\n\nThe applicant proposes a 57-storey non-residential building with no residential units, which represents a significant change in building type and height from what was previously approved on the site."
+          }
+        ],
+        "sentimentScore": 75,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "King West and Liberty Village remain major hubs for young professionals seeking high walkability, self-contained amenities, and nightlife. However, heavy reliance on overcrowded 504 King streetcars and severe vehicular traffic during event days in Liberty Village lead to frequent resident complaints.",
+        "topThemes": [
+          "Unmatched urban walkability",
+          "Vibrant nightlife and dining scene",
+          "Self-contained urban village amenities"
+        ],
+        "concerns": [
+          "504 King streetcar overcrowding",
+          "Liberty Village traffic gridlock & dog waste management"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "yonge-eglinton",
+        "name": "Yonge & Eglinton Midtown",
+        "city": "Toronto",
+        "region": "Toronto Midtown",
+        "priceSqFtBuy": 1050,
+        "avgRentMonthly": 2600,
+        "demandVelocityDays": 13,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 1,
+        "devApplicationsTop3": [
+          {
+            "appNumber": "21 235313 STE 12 SA",
+            "type": "SA",
+            "street": "45 BALLIOL ST",
+            "dateSubmitted": "2021-11-08",
+            "status": "Under Review",
+            "description": "Site Plan approval application for a 40-storey residential building having a gross floor area of 34,000 square metres, and containing 477 residential dwelling units.",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=Lv%2FNot1YNFAqIKZcCqcvFQ%3D%3D",
+            "wardName": "Toronto-St. Paul's",
+            "aiSummary": "Here is a summary of the Toronto development application in one clear sentence:\n\nA 40-storey residential building with 477 units and a gross floor area of 34,000 sqm is proposed for site plan approval, featuring key changes to the original plans."
+          }
+        ],
+        "sentimentScore": 74,
+        "sentimentLabel": "Neutral",
+        "sentimentSummary": "Yonge and Eglinton offers stellar transit access with Line 1 and the Eglinton Crosstown, paired with high density retail and dining options. Recent sentiment reflects frustration with persistent condo construction, intersection traffic gridlock, and compact layouts in newer high-rise builds.",
+        "topThemes": [
+          "Line 1 & Eglinton Crosstown transit hub",
+          "Abundant grocery and cinema amenities",
+          "High urban walkability"
+        ],
+        "concerns": [
+          "Persistent construction noise & dust",
+          "Main intersection traffic gridlock",
+          "Small condo unit floor plans"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "the-beaches",
+        "name": "The Beaches & Upper Beaches",
+        "city": "Toronto",
+        "region": "Toronto East",
+        "priceSqFtBuy": 980,
+        "avgRentMonthly": 2550,
+        "demandVelocityDays": 15,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 82,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "The Beaches provides a distinct resort-like waterfront lifestyle with lakefront boardwalks and a dog-friendly culture, while the Upper Beaches offers a more affordable alternative with direct Danforth GO access. Residents note that summer tourist traffic and seasonal business turnover on Queen Street are recurring challenges.",
+        "topThemes": [
+          "Lakefront boardwalk & beach lifestyle",
+          "Upper Beaches GO train convenience",
+          "Family-oriented community feel"
+        ],
+        "concerns": [
+          "Summer traffic congestion on Queen Street",
+          "Transit isolation in core Beaches",
+          "High home entry prices"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "waterfront-financial",
+        "name": "Waterfront & Financial District",
+        "city": "Toronto",
+        "region": "Toronto Core",
+        "priceSqFtBuy": 1180,
+        "avgRentMonthly": 2850,
+        "demandVelocityDays": 10,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 2,
+        "devApplicationsTop3": [
+          {
+            "appNumber": "19 261546 STE 10 SA",
+            "type": "SA",
+            "street": "30 BAY ST",
+            "dateSubmitted": "2019-12-16",
+            "status": "Under Review",
+            "description": "Site plan application for a proposed 57-storey non-residential building.",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=BaCUwfHA7yHoHcuHsE1how%3D%3D",
+            "wardName": "Spadina-Fort York",
+            "aiSummary": "Here is a summary of the Toronto development application in one clear sentence for a real estate analyst:\n\nThe City of Toronto has received an application to construct a 57-storey non-residential building, containing no residential units, which represents a significant change from typical high-rise developments in the area."
+          },
+          {
+            "appNumber": "19 261546 STE 10 SA",
+            "type": "SA",
+            "street": "60 HARBOUR ST",
+            "dateSubmitted": "2019-12-16",
+            "status": "Under Review",
+            "description": "Site plan application for a proposed 57-storey non-residential building.",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=BaCUwfHA7yHoHcuHsE1how%3D%3D",
+            "wardName": "Spadina-Fort York",
+            "aiSummary": "Here is a summary of the Toronto development application in one clear sentence:\n\nA site plan application has been submitted to construct a 57-storey non-residential building with no residential units, representing a significant change from typical high-rise developments in the area."
+          }
+        ],
+        "sentimentScore": 68,
+        "sentimentLabel": "Neutral",
+        "sentimentSummary": "The Waterfront and Financial District excel in PATH connectivity and proximity to corporate offices and harbour boardwalks. However, resident discussions highlight an oversupplied condo market, a quiet 'ghost town' feel outside business hours, and concerns surrounding short-term rental activity in certain towers.",
+        "topThemes": [
+          "Direct PATH network & Union Station access",
+          "Scenic lakefront boardwalks",
+          "High walkability to corporate core"
+        ],
+        "concerns": [
+          "High condo inventory supply pressure",
+          "Quiet atmosphere after business hours",
+          "Short-term rental (Airbnb) disruptions"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "yorkville-annex",
+        "name": "Yorkville & The Annex",
+        "city": "Toronto",
+        "region": "Toronto Core",
+        "priceSqFtBuy": 1350,
+        "avgRentMonthly": 3200,
+        "demandVelocityDays": 14,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 86,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "Yorkville stands as Toronto's premier luxury hub with high-end dining and concierge condo living, while The Annex brings academic energy, tree-lined streets, and historic architecture. The area benefits from dual subway line access at Bloor-Yonge and St. George, offset only by high cost-of-living thresholds.",
+        "topThemes": [
+          "Premier luxury retail & dining (Yorkville)",
+          "Academic charm & heritage architecture (Annex)",
+          "Dual subway line connectivity"
+        ],
+        "concerns": [
+          "High cost of living and rental rates",
+          "Seasonal student turnover in Annex rentals"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "roncesvalles-highpark",
+        "name": "Roncesvalles & High Park",
+        "city": "Toronto",
+        "region": "Toronto West",
+        "priceSqFtBuy": 1080,
+        "avgRentMonthly": 2500,
+        "demandVelocityDays": 12,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 88,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "Roncesvalles and High Park rank among Toronto's highest-rated family neighbourhoods, celebrated for small-town community feel, High Park green space, and independent commercial charm along Roncesvalles Avenue. Difficult street parking during peak festival seasons and streetcar delays are the main noted issues.",
+        "topThemes": [
+          "Direct access to High Park green space",
+          "Charming independent commercial strip",
+          "Strong family-friendly neighborhood bond"
+        ],
+        "concerns": [
+          "Competitive street parking",
+          "Streetcar commute variability to downtown core"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "danforth-greektown",
+        "name": "Danforth & Greektown",
+        "city": "Toronto",
+        "region": "Toronto East",
+        "priceSqFtBuy": 990,
+        "avgRentMonthly": 2400,
+        "demandVelocityDays": 11,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 1,
+        "devApplicationsTop3": [
+          {
+            "appNumber": "22 210125 STE 14 OZ",
+            "type": "OZ",
+            "street": "929 QUEEN ST",
+            "dateSubmitted": "2022-09-27",
+            "status": "Under Review",
+            "description": "OPA and Rezoning for a  10-storey mixed-use building (including mezzanine) having a non-residential gross floor area of 213.5 square metres, and a residential gross floor area of 5,485.4 square metres",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=PV1GWskBQ29iOXIWd5ZOJw%3D%3D",
+            "wardName": "Toronto-Danforth",
+            "aiSummary": "Here is a summary of the development application in one clear sentence for a real estate analyst:\n\nA 10-storey mixed-use building with a mezzanine level will be constructed in Toronto, featuring 213.5 sqm of non-residential space and 5,485.4 sqm of residential units, representing a significant change from the existing zoning regulations."
+          }
+        ],
+        "sentimentScore": 84,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "Danforth and Greektown offer fantastic connectivity along TTC Line 2, combined with a vibrant culinary scene and strong sense of community safety. Resale semi-detached homes maintain steady demand, though buyers note high price thresholds above $1.1M.",
+        "topThemes": [
+          "Seamless Line 2 subway connectivity",
+          "Vibrant dining & patio culture",
+          "Safe, family-friendly neighbourhood feel"
+        ],
+        "concerns": [
+          "High entry price threshold for detached homes",
+          "Street traffic on Danforth Avenue"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "north-york-centre",
+        "name": "North York Centre",
+        "city": "Toronto",
+        "region": "Toronto North",
+        "priceSqFtBuy": 950,
+        "avgRentMonthly": 2350,
+        "demandVelocityDays": 12,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 1,
+        "devApplicationsTop3": [
+          {
+            "appNumber": "24 143845 NNY 18 SA",
+            "type": "SA",
+            "street": "4696 YONGE ST",
+            "dateSubmitted": "2024-05-03",
+            "status": "Under Review",
+            "description": "The proposed development would remove the gas bar and commercial service station and replace these uses with a 40-storey mixed use building with 35,311.1 square metres of residential gross floor area ",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=8jLCATWwyU3QKzqppP5Lhg%3D%3D",
+            "wardName": "Willowdale",
+            "aiSummary": "A 40-storey mixed-use building is proposed for Toronto, featuring 35,311 sqm of residential space, replacing an existing gas bar and commercial service station."
+          }
+        ],
+        "sentimentScore": 73,
+        "sentimentLabel": "Neutral",
+        "sentimentSummary": "North York Centre provides a practical, clean, and safe urban environment along Yonge Street with direct Line 1 subway access and an outstanding multicultural dining scene. Community discussions note a softening condo market and a preference for established resale units over small new pre-con layouts.",
+        "topThemes": [
+          "Line 1 subway corridor convenience",
+          "Diverse multicultural dining scene",
+          "High neighbourhood safety and cleanliness"
+        ],
+        "concerns": [
+          "Suburban atmosphere lacking downtown excitement",
+          "Highway 401 traffic congestion",
+          "Condo inventory supply overhang"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "scarborough-town",
+        "name": "Scarborough City Centre",
+        "city": "Toronto",
+        "region": "Toronto East",
+        "priceSqFtBuy": 780,
+        "avgRentMonthly": 2100,
+        "demandVelocityDays": 16,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 12,
+        "devApplicationsTop3": [
+          {
+            "appNumber": "23 172335 ESC 21 OZ",
+            "type": "OZ",
+            "street": "32 CRAIGTON DR",
+            "dateSubmitted": "2023-07-10",
+            "status": "Under Review",
+            "description": "Zoning By-law Amendment application to permit a mixed-use development with building heights that range from eight (8) to 31 storeys, new and re-aligned public streets, and 3,432 sq. m. of public parkl",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=mE%2B8r69uIaAVfWIoMBpYSg%3D%3D",
+            "wardName": "Scarborough Centre",
+            "aiSummary": "Here is a summary of the Toronto development application in one clear sentence for a real estate analyst:\n\nA zoning by-law amendment is being sought to permit a mixed-use development comprising 8-31 storey buildings with approximately 500 units, featuring new and re-aligned public streets, as well as 3,432 square meters of public park space."
+          },
+          {
+            "appNumber": "23 172335 ESC 21 OZ",
+            "type": "OZ",
+            "street": "40 CRAIGTON DR",
+            "dateSubmitted": "2023-07-10",
+            "status": "Under Review",
+            "description": "Zoning By-law Amendment application to permit a mixed-use development with building heights that range from eight (8) to 31 storeys, new and re-aligned public streets, and 3,432 sq. m. of public parkl",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=mE%2B8r69uIaAVfWIoMBpYSg%3D%3D",
+            "wardName": "Scarborough Centre",
+            "aiSummary": "Here is a summarized version of the Toronto development application in one clear sentence:\n\nThe applicant seeks to amend the zoning by-law to permit an 8-31 storey mixed-use development with approximately 550 units, featuring new and re-aligned public streets and 3,432 sq. m. of public parkland.\n\n(Note: I calculated the approximate number of units based on a typical unit size of 80-100 square meters per floor, assuming 8 floors at 8 stories and 23 floors at 31 stories.)"
+          },
+          {
+            "appNumber": "23 172335 ESC 21 OZ",
+            "type": "OZ",
+            "street": "1 RANNOCK ST",
+            "dateSubmitted": "2023-07-10",
+            "status": "Under Review",
+            "description": "Zoning By-law Amendment application to permit a mixed-use development with building heights that range from eight (8) to 31 storeys, new and re-aligned public streets, and 3,432 sq. m. of public parkl",
+            "url": "http://app.toronto.ca/AIC/index.do?folderRsn=mE%2B8r69uIaAVfWIoMBpYSg%3D%3D",
+            "wardName": "Scarborough Centre",
+            "aiSummary": "Here's a summary of the Toronto development application in one clear sentence for a real estate analyst:\n\nA mixed-use development is proposed with building heights ranging from 8 to 31 storeys, comprising approximately [insert number] residential units, and featuring key changes including new and re-aligned public streets and 3,432 sq. m. of public park space."
+          }
+        ],
+        "sentimentScore": 65,
+        "sentimentLabel": "Neutral",
+        "sentimentSummary": "Scarborough City Centre serves as an affordable urban hub anchored by STC Mall, YMCA, and civic amenities. Current discussions reflect caution over the post-RT transit transition, car dependency for wider errands, and an overall softening real estate market.",
+        "topThemes": [
+          "Affordable starter condo entry point",
+          "Centralized retail & civic amenities",
+          "Multicultural community atmosphere"
+        ],
+        "concerns": [
+          "Transit uncertainty following RT closure",
+          "Car dependency outside the central mall hub",
+          "Slow property value appreciation"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "etobicoke-centre",
+        "name": "Etobicoke Centre / Six Points",
+        "city": "Toronto",
+        "region": "Toronto West",
+        "priceSqFtBuy": 880,
+        "avgRentMonthly": 2250,
+        "demandVelocityDays": 14,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 78,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "Etobicoke Centre is undergoing a major urban transformation around Bloor-Kipling with the construction of the new Etobicoke Civic Centre and expanded parks. Residents value the unmatched transit connectivity of Kipling Station (Subway + GO Train), while managing ongoing construction disruptions.",
+        "topThemes": [
+          "Kipling Station regional transit hub",
+          "New Etobicoke Civic Centre investment",
+          "High future growth potential"
+        ],
+        "concerns": [
+          "Active construction zone fatigue",
+          "Traffic congestion during master-plan transition"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/toronto",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "mississauga-city-centre",
+        "name": "Mississauga City Centre / Square One",
+        "city": "Mississauga",
+        "region": "Peel Region",
+        "priceSqFtBuy": 790,
+        "avgRentMonthly": 2300,
+        "demandVelocityDays": 15,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 71,
+        "sentimentLabel": "Neutral",
+        "sentimentSummary": "Mississauga City Centre offers dense condo living with direct access to Square One Shopping Centre, Celebration Square, and the upcoming Hurontario LRT. Residents highlight convenience while pointing out elevator queues in high-rise towers, street traffic noise, and a softening condo rental market.",
+        "topThemes": [
+          "Abundant retail & entertainment at Square One",
+          "Hurontario LRT transit investment",
+          "Modern condo building amenities"
+        ],
+        "concerns": [
+          "Elevator wait times in mega-towers",
+          "Suburban gridlock and wind-tunnel effects",
+          "Weak cash-flow yields for condo investors"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/mississauga",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "port-credit",
+        "name": "Port Credit Waterfront",
+        "city": "Mississauga",
+        "region": "Peel Region",
+        "priceSqFtBuy": 960,
+        "avgRentMonthly": 2600,
+        "demandVelocityDays": 12,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 86,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "Port Credit is widely regarded as Mississauga's premier waterfront community, featuring scenic boardwalks, a vibrant marina, Lakeshore Road boutiques, and a 25-minute GO Train commute to Union Station. High home prices and summer Lakeshore traffic congestion are the primary resident trade-offs.",
+        "topThemes": [
+          "Scenic Lake Ontario waterfront & marina",
+          "Vibrant village commercial walkability",
+          "Express GO Train commute to Toronto"
+        ],
+        "concerns": [
+          "High real estate price premium",
+          "Lakeshore Road traffic & motorcycle noise"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/mississauga",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "streetsville",
+        "name": "Streetsville",
+        "city": "Mississauga",
+        "region": "Peel Region",
+        "priceSqFtBuy": 820,
+        "avgRentMonthly": 2350,
+        "demandVelocityDays": 17,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 83,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "Streetsville maintains a charming 'Bread and Honey' historic village atmosphere with independent shops along Queen Street, access to Culham Trail, and top-rated schools. Properties hold value exceptionally well, though car dependency outside the village center and long childcare waitlists are common concerns.",
+        "topThemes": [
+          "Historic small-town village feel",
+          "Community events & Culham Trail access",
+          "Resilient real estate market value"
+        ],
+        "concerns": [
+          "Car dependency outside Queen St core",
+          "Narrow street traffic bottlenecks",
+          "Long daycare waitlists"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/mississauga",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "brampton-downtown",
+        "name": "Downtown Brampton & Mount Pleasant",
+        "city": "Brampton",
+        "region": "Peel Region",
+        "priceSqFtBuy": 680,
+        "avgRentMonthly": 2050,
+        "demandVelocityDays": 18,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 58,
+        "sentimentLabel": "Neutral",
+        "sentimentSummary": "Downtown Brampton offers convenience via the Brampton GO station, historic Gage Park, and local community events. However, sentiment reflects a noticeable housing market correction from 2022 peaks, high auto insurance rates, and resident desire for more diverse urban dining and nightlife options.",
+        "topThemes": [
+          "Direct GO Transit connectivity to Toronto",
+          "Historic Gage Park & community markets",
+          "Affordable GTA housing entry point"
+        ],
+        "concerns": [
+          "Significant real estate price correction from peak",
+          "Lack of urban dining and nightlife options",
+          "High local auto insurance rates"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/Brampton",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "markham-unionville",
+        "name": "Unionville & Markham Centre",
+        "city": "Markham",
+        "region": "York Region",
+        "priceSqFtBuy": 890,
+        "avgRentMonthly": 2450,
+        "demandVelocityDays": 13,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 81,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "Unionville and Markham Centre combine historic Main Street charm and Toogood Pond trails with modern high-density condo living near the Pan Am Centre. The area is praised for world-class Asian dining and top public schools, while Highway 7 traffic and high entry home prices remain key concerns.",
+        "topThemes": [
+          "Historic Main Street Unionville & Toogood Pond",
+          "World-class Asian culinary destination",
+          "Top-tier public school catchments"
+        ],
+        "concerns": [
+          "Highway 7 & Kennedy Road traffic congestion",
+          "High real estate entry cost ($1.5M+ for detached)",
+          "Debates surrounding high-rise tower density"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/Markham",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "vaughan-metropolitan",
+        "name": "VMC - Vaughan Metropolitan Centre",
+        "city": "Vaughan",
+        "region": "York Region",
+        "priceSqFtBuy": 870,
+        "avgRentMonthly": 2400,
+        "demandVelocityDays": 14,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 67,
+        "sentimentLabel": "Neutral",
+        "sentimentSummary": "Vaughan Metropolitan Centre provides direct Line 1 TTC subway service into Toronto, rapid access to Highways 400/407, and modern condo amenities. Resident discussions caution about heavy condo supply overhang, an ongoing construction environment, and a shortage of parks and street-level community warmth.",
+        "topThemes": [
+          "Direct Line 1 TTC subway terminus",
+          "Proximity to 400/407 highway corridors",
+          "New condo infrastructure & YMCA"
+        ],
+        "concerns": [
+          "High-density construction zone atmosphere",
+          "Elevator wait times & visitor parking constraints",
+          "Lack of green parks and street-level community feel"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/Vaughan",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "oakville-downtown",
+        "name": "Downtown Oakville & Kerr Village",
+        "city": "Oakville",
+        "region": "Halton Region",
+        "priceSqFtBuy": 1020,
+        "avgRentMonthly": 2800,
+        "demandVelocityDays": 14,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 87,
+        "sentimentLabel": "Positive",
+        "sentimentSummary": "Downtown Oakville and Kerr Village present a balance of waterfront harbour prestige and an eclectic, walkable dining scene. Residents praise express GO Train service to Toronto and mature tree-lined streets, while noting high luxury price tags in Old Oakville and QEW highway traffic.",
+        "topThemes": [
+          "Waterfront harbour & heritage prestige (Downtown Oakville)",
+          "Eclectic, walkable main street dining (Kerr Village)",
+          "Lakeshore West express GO Train commute"
+        ],
+        "concerns": [
+          "High luxury real estate price barrier",
+          "QEW highway commuting traffic",
+          "Quiet nightlife after 9 PM"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/oakville",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      },
+      {
+        "id": "pickering-town",
+        "name": "Pickering City Centre",
+        "city": "Pickering",
+        "region": "Durham Region",
+        "priceSqFtBuy": 720,
+        "avgRentMonthly": 2150,
+        "demandVelocityDays": 16,
+        "source": "HouseSigma / CREA June 2026",
+        "devApplicationsActive": 0,
+        "devApplicationsTop3": [],
+        "sentimentScore": 72,
+        "sentimentLabel": "Neutral",
+        "sentimentSummary": "Pickering City Centre is undergoing a major 55-acre master-planned transformation around Pickering Town Centre with new high-rises and City Centre Park. Residents value the fast 30-minute GO train commute to Union Station and lakefront trail access, while navigating active construction disruption and rising municipal taxes.",
+        "topThemes": [
+          "55-acre master-planned urban transformation",
+          "30-minute express GO Train to Union Station",
+          "Proximity to waterfront parks and trails"
+        ],
+        "concerns": [
+          "Active construction disruption & road closures",
+          "Car dependency outside the immediate core",
+          "Property tax increases"
+        ],
+        "sentimentCitations": [
+          {
+            "platform": "Reddit/r/pickering",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Reddit/r/torontorealestate",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Local real estate forums",
+            "date": "2026-08-04"
+          },
+          {
+            "platform": "Neighbourhood resident discussions",
+            "date": "2026-08-04"
+          }
+        ],
+        "deltaVsPreviousWeek": null
+      }
+    ]
+  },
+  "blogPosts": [
+    {
+      "id": 56,
+      "slug": "gta-downsizing-guide-empty-nesters-luxury-villages-2026",
+      "title": "The 2026 GTA Downsizing Playbook: Top 4 Walkable Enclaves for Empty Nesters Trading Suburban Upkeep for Lock-and-Leave Luxury",
+      "date": "October 20, 2026",
+      "category": "Lifestyle Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "Cashing out a $2.5M suburban family home doesn’t mean settling for a tiny glass box. We explore the top 4 walkable GTA village enclaves where downsizers find single-level luxury, lakefront promenades, and true lock-and-leave freedom.",
+      "snippet": "The 2026 GTA Downsizing Playbook: Top 4 Walkable Enclaves for Empty Nesters Trading Suburban Upkeep for Lock-and-Leave Luxury Target Persona & Micro-Cluster Empty nesters, mature professionals, and retirees selling high-equity 4-to-5 bedroom suburban detached homes $2M–$3.5M seeking single-level luxury, vibrant pedestrian culture, and effortless \"lock-and-leave\" travel freedom. --- The Suburban Maintenance Trap vs. The 500-Square-Foot Myth Every autumn across the Greater Toronto Area, tens of th"
+    },
+    {
+      "id": 55,
+      "slug": "riverdale-vs-high-park-toronto-family-showdown-2026",
+      "title": "Riverdale vs. High Park: The 2026 Toronto Family Crown Showdown — Which Premier Green Enclave Wins for Schools, Vibe & ROI?",
+      "date": "October 7, 2026",
+      "category": "Neighborhood Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "Toronto’s eternal East vs. West debate: Riverdale’s sunset skyline and Danforth energy, or High Park’s 400-acre wilderness and European village charm? We break down school catchments, transit upgrades, and 2026 freehold valuations for move-up families.",
+      "snippet": "Riverdale vs. High Park: The 2026 Toronto Family Crown Showdown Target Persona & Micro-Cluster Move-up professional families, creative executives, and urban parents trading central condos or starter semis for long-term freehold character homes with premier public school catchments and massive park acreage. --- The Eternal Green Oasis Dilemma: East vs. West When Toronto families begin searching for a long-term \"forever home\" in the $1.6M to $2.8M freehold bracket, the conversation almost always b"
+    },
+    {
+      "id": 54,
+      "slug": "cabbagetown-victorian-micro-market-vibe-guide-2026",
+      "title": "Inside Cabbagetown: Toronto’s Secret Victorian Garden Sanctuary & Micro-Market Vibe Guide (2026 Edition)",
+      "date": "October 5, 2026",
+      "category": "Vibe Analysis",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "Stepping off Parliament Street into Cabbagetown feels like uncovering a preserved 19th-century secret garden. We explore North America’s largest Victorian enclave—from Riverdale Farm’s pastures to heritage bay-and-gables and 2026 freehold valuations.",
+      "snippet": "Inside Cabbagetown: Toronto's Secret Victorian Garden Sanctuary & Micro-Market Vibe Guide Target Persona & Micro-Cluster Creative directors, medical & academic professionals from U of T and the Hospital District, heritage architecture purists, and urban families seeking a true village sanctuary minutes from the Financial Core. --- The Secret Garden in the Heart of the City Turn east off Parliament Street onto Carlton, Metcalfe, or Sackville on a golden October afternoon, and the modern city simp"
+    },
+    {
+      "id": 53,
+      "slug": "true-cost-45-minute-commute-gta-real-estate-teardown-2026",
+      "title": "The True Cost of a 45-Minute Commute: Why Cheaper Suburban Freeholds Often Cost More (2026 Financial Teardown)",
+      "date": "September 23, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "The \"Drive Until You Qualify\" mantra promises suburban homeownership at a discount. But when you factor in $2,100/mo in mandatory two-car overhead, 375 lost hours per year, and 407 tolls, that $250k savings quickly evaporates. We run the numbers.",
+      "snippet": "The True Cost of a 45-Minute Commute: Why Cheaper Suburban Freeholds Often Cost More 2026 Financial Teardown Target Persona & Micro-Cluster First-time freehold buyers, move-up families, and hybrid professionals debating whether to trade inner-ring convenience for extra square footage in outer-ring GTA exurbs. --- The Allure of the \"Drive Until You Qualify\" Playbook For decades, the standard piece of advice handed to frustrated GTA homebuyers priced out of central Toronto has been remarkably simp"
+    },
+    {
+      "id": 52,
+      "slug": "park-lawn-go-mr-christie-humber-bay-shores-catalyst-2026",
+      "title": "The Park Lawn GO & 28-Acre Mr. Christie Catalyst: Why Humber Bay Shores & Mimico Are Poised for a 2026 Equity Rerating",
+      "date": "September 22, 2026",
+      "category": "Transit & Infrastructure",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "Humber Bay Shores has always offered stunning waterfront skylines with one major flaw: transit gridlock. With the approved Park Lawn GO Station and the 28-acre Mr. Christie master plan breaking ground, we analyze why this South Etobicoke pocket is primed for a major valuation reset.",
+      "snippet": "The Park Lawn GO & 28-Acre Mr. Christie Catalyst: Why Humber Bay Shores & Mimico Are Poised for a 2026 Equity Rerating Target Persona & Micro-Cluster Downtown corporate commuters, first-time condo buyers priced out of the Financial Core, and value-oriented equity investors seeking waterfront lifestyle with an imminent 12-minute rapid transit upgrade. --- The Humber Bay Paradox: World-Class Views, Bottlenecked Commutes For the past decade, Humber Bay Shores along South Etobicoke's waterfront has "
+    },
+    {
+      "id": 51,
+      "slug": "dog-lovers-guide-gta-housing-neighborhoods-2026",
+      "title": "The Dog-Lover's Guide to GTA Housing: Top 4 Neighborhoods Where Canines & Commuters Thrive (2026 Edition)",
+      "date": "September 19, 2026",
+      "category": "Lifestyle Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "When choosing a home in the GTA, granite countertops take a back seat to off-leash ravines, dog-friendly cafe patios, and quick transit. We break down the top 4 neighborhoods where dogs and working commuters both thrive.",
+      "snippet": "The Dog-Lover's Guide to GTA Housing: Top 4 Neighborhoods Where Canines & Commuters Thrive Target Persona & Micro-Cluster Dog owners, active couples, young families, and hybrid professionals who prioritize daily outdoor recreation, off-leash park access, and pet-friendly streetscapes alongside effortless commuter transit. --- The Ultimate Real Estate Priority Test: Where Pups Come First Ask any devoted dog owner searching for a home in the Greater Toronto Area what tops their wish list, and you "
+    },
+    {
+      "id": 50,
+      "slug": "streetsville-vs-unionville-gta-heritage-village-showdown-2026",
+      "title": "Streetsville vs. Unionville: The 2026 GTA Heritage Village Showdown — Which Historic Enclave Wins for Charm, Schools & ROI?",
+      "date": "September 9, 2026",
+      "category": "Neighborhood Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An authentic head-to-head comparison of the GTA’s two most beloved 19th-century downtowns—Streetsville in Mississauga and Unionville in Markham. We break down the real daily vibe, GO transit realities, school rankings, and 2026 pricing benchmarks.",
+      "snippet": "Streetsville vs. Unionville: The 2026 GTA Heritage Village Showdown Target Persona & Micro-Cluster Move-up buyers, young professional families trading urban condos for character homes, and hybrid executives torn between Peel Region's Credit River corridor and York Region's historic tech belt. --- The Suburban Village Dilemma When buyers decide they have outgrown city condos but refuse to settle into sterile, cookie-cutter subdivisions, the search almost always converges on two legendary historic"
+    },
+    {
+      "id": 47,
+      "slug": "toronto-west-harbour-revitalization-2026",
+      "title": "Toronto West Harbour Revitalization 2026: New Urban Waterfront Blueprint",
+      "date": "September 4, 2026",
+      "category": "Neighborhood Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An in‑depth look at the West Harbour master‑plan transforming Toronto’s lakeside district with mixed‑use towers, climate‑adaptive parks, and a 30‑year transit vision.",
+      "snippet": "Toronto West Harbour Revitalization 2026 Target Persona & Micro‑Cluster Urban investors, high‑net‑worth families, and climate‑focused developers seeking premium lakeside real‑estate. --- Vision Overview The West Harbour district is being redeveloped into a 1,200‑acre mixed‑use waterfront community featuring: - 18,000 residential units including 4,000 luxury condos - 5,000 k㎡ of climate‑adaptive green space - New GO Transit Lakeshore East spur 15 min to Union Price Benchmark 2026 - Luxury condos:"
+    },
+    {
+      "id": 49,
+      "slug": "downtown-hamilton-mixed-use-development-2026",
+      "title": "Downtown Hamilton Mixed‑Use Development 2026: Revitalizing the Steel City",
+      "date": "September 4, 2026",
+      "category": "Urban Development",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "Analysis of the $1.2 B mixed‑use project reshaping Hamilton’s core with residential towers, office space, and cultural venues, plus new LRT link.",
+      "snippet": "Downtown Hamilton Mixed‑Use Development 2026 Target Persona & Micro‑Cluster Mid‑scale investors, renters, and civic planners attracted to the revitalized downtown core. --- Project Highlights - 1,800 residential units incl. 500 affordable - 300,000 sq ft office space - New public plaza and Arts Centre - LRT extension connecting to GO Hub 5 min Price Benchmark 2026 - Condos: $820 / sq ft - Rental units: $1,750 / month 2‑bed Investment Rating ⭐⭐⭐⭐ – Balanced risk with urban growth momentum."
+    },
+    {
+      "id": 46,
+      "slug": "mississauga-lakeview-village-vs-brightwater-port-credit-waterfront-2026",
+      "title": "Mississauga Lakeview Village vs. Brightwater: The 2026 Lake Ontario Master-Plan Waterfront Showdown",
+      "date": "September 3, 2026",
+      "category": "Neighborhood Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A comprehensive comparative analysis of Peel Region’s two flagship waterfront master-planned communities—the 177-acre Lakeview Village and 72-acre Brightwater Port Credit—evaluating price per square foot projections, transit access, and 5-year capital appreciation runways.",
+      "snippet": "Mississauga Lakeview Village vs. Brightwater: The 2026 Lake Ontario Master-Plan Waterfront Showdown Target Persona & Micro-Cluster Waterfront Luxury Buyers, Downsizing Executives, Move-Up Families, and Long-Term Capital Growth Investors comparing Peel Region's two most ambitious waterfront mega-developments. --- The Transformation of Mississauga’s Gold Coast In late 2026, the southern shoreline of Mississauga is undergoing an unprecedented architectural and ecological renaissance. Spearheaded by"
+    },
+    {
+      "id": 45,
+      "slug": "eglinton-east-lrt-scarborough-transit-frontier-2026-audit",
+      "title": "The Eglinton East LRT (EELRT) Property Frontier: 3 Scarborough Communities Positioned for Early-Mover Equity (2026 Audit)",
+      "date": "September 3, 2026",
+      "category": "Transit & Infrastructure",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An exhaustive transit and urban master-plan audit of the planned 18km Eglinton East LRT corridor, evaluating Kennedy Station, University of Toronto Scarborough (UTSC), and Malvern Town Centre for affordable housing entry points and long-term equity growth.",
+      "snippet": "The Eglinton East LRT EELRT Property Frontier: 3 Scarborough Communities Positioned for Early-Mover Equity 2026 Audit Target Persona & Micro-Cluster First-Time Homebuyers, Student Housing Investors, East-End Families, and Long-Horizon Landlords targeting Toronto's most affordable rapid transit expansion corridor. --- The 18-Kilometer East Scarborough Transit Artery The Eglinton East LRT EELRT is eastern Toronto's most critical transit priority for the late 2020s. Spanning 18 kilometers with 27 s"
+    },
+    {
+      "id": 44,
+      "slug": "toronto-laneway-garden-suite-economics-2026-guide",
+      "title": "Toronto Laneway & Garden Suite Economics (2026 Edition): Building Secondary Suites for $4,500/mo Cash-Flow in West End Neighborhoods",
+      "date": "September 3, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A comprehensive financial and development guide to building legal laneway and garden suites under Toronto’s Changing Lanes bylaws, detailing construction costs, CMHC financing structures, and cash-flow returns across The Junction, Leslieville, and Bloor West Village.",
+      "snippet": "Toronto Laneway & Garden Suite Economics 2026 Edition : Building Secondary Suites for $4,500/mo Cash-Flow in West End Neighborhoods Target Persona & Micro-Cluster Freehold Homeowners, Value-Add Real Estate Investors, Multi-Generational Families, and Wealth Builders seeking to unlock 6-figure net equity and $4,000+ monthly cash flow from underutilized backyard parcels. --- Unlocking Toronto's Backyard Goldmine Under the City of Toronto’s mature Changing Lanes Laneway Suites and Garden Suites byla"
+    },
+    {
+      "id": 43,
+      "slug": "port-lands-villiers-island-waterfront-mega-district-2026",
+      "title": "The 2026 Port Lands & Villiers Island Transformation: Inside Toronto's $1.3B Waterfront Mega-District (Investor Playbook)",
+      "date": "September 2, 2026",
+      "category": "Neighborhood Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An exhaustive urban design and investment audit of the $1.35B Port Lands flood protection completion and Villiers Island rezoning, analyzing waterfront density allowances, future East Bayfront LRT links, and price per square foot appreciation models vs. Canary District.",
+      "snippet": "The 2026 Port Lands & Villiers Island Transformation: Inside Toronto's $1.3B Waterfront Mega-District Investor Playbook Target Persona & Micro-Cluster Forward-Looking Real Estate Investors, Urban Design Enthusiasts, Waterfront Luxury Buyers, and Tech Founders seeking first-mover advantage in North America's largest master-planned waterfront revitalization. --- Toronto's Next Century: The Island That Flood Protection Built In late 2026, the monumental $1.35 billion Port Lands Flood Protection Pro"
+    },
+    {
+      "id": 42,
+      "slug": "durham-region-transit-revolution-pickering-whitby-waterfront-yields-2026",
+      "title": "Durham Region's 2026 Transit Revolution: Why Pickering & Whitby Waterfront Enclaves Are Outpacing West GTA for Rental Yields",
+      "date": "September 2, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A comprehensive East GTA market audit analyzing Pickering City Centre, Nautical Village, and Whitby Harbourfront, evaluating Lakeshore East 15-minute GO frequency, 6.2%+ gross rental yields, and freehold price advantages vs. Mississauga and Oakville.",
+      "snippet": "Durham Region's 2026 Transit Revolution: Why Pickering & Whitby Waterfront Enclaves Are Outpacing West GTA for Rental Yields Target Persona & Micro-Cluster Cash-Flow Real Estate Investors, First-Time Freehold Buyers, Commuter Families, and Landlords seeking high net rental yields with rapid 30-minute express rail connectivity into Toronto Union Station. --- The East GTA Value Arbitrage in 2026 While the West GTA Oakville, Burlington, Port Credit has historically commanded peak real estate valuat"
+    },
+    {
+      "id": 41,
+      "slug": "brampton-innovation-district-queen-street-brt-catalyst-2026",
+      "title": "Brampton Innovation District & Queen Street BRT: The 2026 Property Catalyst for First-Time Buyers & Multi-Unit Conversions",
+      "date": "September 2, 2026",
+      "category": "Transit & Infrastructure",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An urban infrastructure and multi-unit investment teardown of Downtown Brampton, analyzing the Queen Street Bus Rapid Transit (BRT) rollout, TMU School of Medicine opening, and high-cash-flow legal triplex conversion playbooks.",
+      "snippet": "Brampton Innovation District & Queen Street BRT: The 2026 Property Catalyst for First-Time Buyers & Multi-Unit Conversions Target Persona & Micro-Cluster First-Time Homebuyers, Small-Scale Multi-Family Developers, Student Housing Landlords, and Move-Up Families looking for accessible freehold prices and robust cash-flow opportunities in Peel Region. --- The Academic & Transit Metamorphosis of Downtown Brampton Downtown Brampton in late 2026 is undergoing one of the most comprehensive urban turna"
+    },
+    {
+      "id": 40,
+      "slug": "golden-horseshoe-tech-migration-burlington-hamilton-waterloo-2026",
+      "title": "The 2026 Golden Horseshoe Tech Hub Migration: Why Burlington, Hamilton & Waterloo Are Capturing Toronto Remote Executives",
+      "date": "September 1, 2026",
+      "category": "Lifestyle & Tech",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An in-depth relocation and equity analysis tracking the migration of Toronto tech workers and executives into Burlington Waterfront, Hamilton Dundas/Kirkendall, and Waterloo Innovation Corridor, evaluating GO Transit electrification, property value arbitrage, and lifestyle scores.",
+      "snippet": "The 2026 Golden Horseshoe Tech Hub Migration: Why Burlington, Hamilton & Waterloo Are Capturing Toronto Remote Executives Target Persona & Micro-Cluster Senior Tech Engineers, Product Directors, FinTech Founders, Hybrid Commuters, and Move-Up Families trading $1.8M cramped Toronto semi-detached homes for spacious freehold estates, top-tier recreation, and waterfront lifestyle along the Western Golden Horseshoe. --- The Tech Decentralization Wave of 2026 As flexible hybrid models 2 days in-office"
+    },
+    {
+      "id": 39,
+      "slug": "scarborough-centre-line-2-subway-extension-mtsa-audit-2026",
+      "title": "Scarborough Centre & Line 2 Subway Extension: 3 Station Precincts Unlocking Massive MTSA Rezoning (2026 Audit)",
+      "date": "September 1, 2026",
+      "category": "Transit & Infrastructure",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An exhaustive transit infrastructure and master-plan audit of the 7.8km Line 2 Bloor-Danforth East Subway Extension, examining Lawrence East, Scarborough Centre, and Sheppard East / McCowan for high-density rezoning, rental demand, and investment upside.",
+      "snippet": "Scarborough Centre & Line 2 Subway Extension: 3 Station Precincts Unlocking Massive MTSA Rezoning 2026 Audit Target Persona & Micro-Cluster Value-Focused Investors, First-Time Buyers, East-End Families, and Institutional Developers capitalizing on Toronto's single largest outer-borough rapid transit investment. --- The 7.8-Kilometer Heavy-Rail Subway Expansion Tunnel boring and station shaft construction along the Line 2 East Subway Extension Scarborough Subway Extension are progressing at full "
+    },
+    {
+      "id": 38,
+      "slug": "midtown-toronto-rental-teardown-yonge-eglinton-vs-st-clair-2026",
+      "title": "Midtown Toronto Rental Teardown: Yonge & Eglinton vs. St. Clair & Davisville for Yields, Vacancy & Tenant Demand (2026 Edition)",
+      "date": "September 1, 2026",
+      "category": "Rental Market",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A comprehensive rental market audit of Midtown Toronto following Line 5 Eglinton Crosstown commissioning, comparing cap rates, tenant demographics, and cash-flow sustainability across Yonge & Eglinton, Davisville Village, and St. Clair West.",
+      "snippet": "Midtown Toronto Rental Teardown: Yonge & Eglinton vs. St. Clair & Davisville for Yields, Vacancy & Tenant Demand 2026 Edition Target Persona & Micro-Cluster Condominium Landlords, Multi-Unit Investors, Corporate Relocation Specialists, and Young Professionals comparing Midtown Toronto's premier subway-connected rental clusters. --- Midtown's High-Density Transit Maturation With the Eglinton Crosstown LRT Line 5 operational and fully integrated with TTC Subway Line 1, Midtown Toronto has solidifi"
+    },
+    {
+      "id": 37,
+      "slug": "vaughan-metropolitan-centre-vmc-2026-audit-transit-yields",
+      "title": "Vaughan Metropolitan Centre (VMC) 2026 Audit: York Region's High-Density Transit Core Reaching Critical Mass",
+      "date": "August 30, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An exhaustive market and urban density audit of Vaughan Metropolitan Centre (VMC), analyzing Line 1 subway access, SmartVMC commercial expansion, rental yield compression, and price-per-square-foot comparisons with Downtown Toronto.",
+      "snippet": "Vaughan Metropolitan Centre VMC 2026 Audit: York Region's High-Density Transit Core Reaching Critical Mass Target Persona & Micro-Cluster First-Time Homebuyers, Tech Professionals, York Region Commuters, and Institutional Investors seeking high-density transit connectivity without downtown Toronto pricing friction. --- York Region's First True Downtown In late 2026, Vaughan Metropolitan Centre VMC has officially crossed the threshold from an ambitious master-planned construction zone into York R"
+    },
+    {
+      "id": 36,
+      "slug": "yonge-north-subway-extension-ynse-richmond-hill-markham-catalyst-2026",
+      "title": "The Yonge North Subway Extension (YNSE) Property Catalyst: Richmond Hill & Markham Station Precincts to Watch Before 2030",
+      "date": "August 30, 2026",
+      "category": "Transit & Infrastructure",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A comprehensive transit-oriented development audit of the 8km Yonge North Subway Extension (Line 1), evaluating high-density MTSA upzoning at Clark, Royal Orchard, and High Tech stations with projected 5-year capital appreciation runway.",
+      "snippet": "The Yonge North Subway Extension YNSE Property Catalyst: Richmond Hill & Markham Station Precincts to Watch Before 2030 Target Persona & Micro-Cluster Long-Term Growth Investors, Multi-Generational Families, York Region Homeowners, and Pre-Con Buyers seeking transit-oriented equity appreciation along Yonge Street connecting Finch Station to Richmond Hill Centre. --- The 8-Kilometer Subway Breakthrough in York Region The Yonge North Subway Extension YNSE is York Region's single most impactful inf"
+    },
+    {
+      "id": 35,
+      "slug": "waterfront-west-lrt-parkdale-rail-corridor-regeneration-2026",
+      "title": "Waterfront West LRT & Parkdale Rail Corridor: The Next High-Yield Lakefront Regeneration (2026 Analysis)",
+      "date": "August 30, 2026",
+      "category": "Neighborhood Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An urban planning and property valuation audit of the Waterfront West transit corridor and Parkdale rail junction, assessing Ontario Place revitalization spillover, heritage loft appreciation, and lakeside rental demand.",
+      "snippet": "Waterfront West LRT & Parkdale Rail Corridor: The Next High-Yield Lakefront Regeneration 2026 Analysis Target Persona & Micro-Cluster Urban Trendsetters, Creative Industry Founders, East-West Hybrid Commuters, and Boutique Property Investors seeking character heritage assets alongside massive multi-billion-dollar lakefront revitalization. --- The Lakefront Regeneration Frontier While Toronto's East Waterfront and Port Lands have dominated urban headlines, the West Waterfront corridor spanning Pa"
+    },
+    {
+      "id": 34,
+      "slug": "toronto-pre-con-vs-move-in-ready-assignment-sales-2026",
+      "title": "Toronto Pre-Con vs. Move-In Ready: The 2026 ROI Teardown of Assignment Sales, Developer Incentives & Cash-Flow Yields",
+      "date": "August 29, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An exhaustive financial and market analysis comparing GTA pre-construction assignments with move-in ready condominium resales, breaking down 6-figure assignment discounts, builder rate buy-downs, and positive cash-flow strategies following Bank of Canada policy shifts.",
+      "snippet": "Toronto Pre-Con vs. Move-In Ready: The 2026 ROI Teardown of Assignment Sales, Developer Incentives & Cash-Flow Yields Target Persona & Micro-Cluster Real Estate Investors, Savvy First-Time Buyers, Downsizing Professionals, and Portfolio Managers navigating Toronto's shifting condominium landscape in late 2026. --- The Great Condo Recalibration of 2026 The Greater Toronto Area condominium sector in 2026 is experiencing its most significant structural shift in over a decade. After years of specula"
+    },
+    {
+      "id": 33,
+      "slug": "2026-suburban-migration-playbook-halton-peel-towns",
+      "title": "The 2026 Suburban Migration Playbook: Top 4 Halton & Peel Towns Outperforming Toronto Core for Value, Schools & Green Space",
+      "date": "August 29, 2026",
+      "category": "Family Living",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A comprehensive suburban relocation playbook evaluating Downtown Oakville, Streetsville Mississauga, Downtown Milton, and Aldershot Burlington across Fraser Institute school scores, GO Transit commute times, and freehold property valuations.",
+      "snippet": "The 2026 Suburban Migration Playbook: Top 4 Halton & Peel Towns Outperforming Toronto Core for Value, Schools & Green Space Target Persona & Micro-Cluster Growing Families, Move-Up Buyers, Hybrid Commuters, and Remote Executives trading congested core Toronto condos for freehold space, top-tier schools, and vibrant village streetscapes in Halton and Peel regions. --- The New Golden Standard for GTA Family Living As hybrid work schedules stabilize across corporate Toronto in 2026, the definition "
+    },
+    {
+      "id": 32,
+      "slug": "ontario-line-east-corridor-audit-pape-leslieville-corktown-2026",
+      "title": "Ontario Line East Corridor Audit: 3 East York & Leslieville Station Precincts Primed for Maximum Capital Growth (2026 Analysis)",
+      "date": "August 29, 2026",
+      "category": "Transit & Infrastructure",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A detailed transit and urban planning audit of the Ontario Line East subway corridor, examining the Pape Interchange, Riverside/Leslieville Station, and Corktown Hub for rezoning density, rental yields, and high-growth investment runway before 2030 opening.",
+      "snippet": "Ontario Line East Corridor Audit: 3 East York & Leslieville Station Precincts Primed for Maximum Capital Growth 2026 Analysis Target Persona & Micro-Cluster Transit-Oriented Investors, First-Time Urban Buyers, East-End Families, and Tech Commuters targeting rapid subway appreciation along the 15.6km Ontario Line connecting Exhibition Place to the Ontario Science Centre through Downtown Toronto. --- The East-End Transit Paradigm Shift By late 2026, heavy excavation and tunneling for the Ontario L"
+    },
+    {
+      "id": 31,
+      "slug": "hazel-mccallion-lrt-corridor-audit-mississauga-brampton-2026",
+      "title": "Hazel McCallion LRT Corridor Audit: 3 Mississauga & Brampton Station Hubs Set for Significant Real Estate Lift Before 2027 Commissioning",
+      "date": "August 28, 2026",
+      "category": "Transit & Infrastructure",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A comprehensive transit and real estate audit of the 18km Hazel McCallion Hurontario LRT line, identifying 3 high-leverage station precincts in Mississauga and Brampton with superior rental yields and capital growth runway before full passenger service begins.",
+      "snippet": "Hazel McCallion LRT Corridor Audit: 3 Mississauga & Brampton Station Hubs Set for Significant Real Estate Lift Before 2027 Commissioning Target Persona & Micro-Cluster Real Estate Investors, First-Time Suburban Buyers, Peel Region Commuters, and Tech Professionals seeking transit-oriented equity appreciation along Hurontario Street connecting Port Credit, Square One, and Downtown Brampton. --- The 18-Kilometer Transit Revolution in Peel Region As track laying, catenary installation, and station "
+    },
+    {
+      "id": 30,
+      "slug": "top-5-family-gta-neighborhoods-top-schools-under-1-2m-2026",
+      "title": "Top 5 Family-First GTA Neighborhoods with 9+ Rated Schools & Freehold Homes Under $1.2M (2026 Guide)",
+      "date": "August 26, 2026",
+      "category": "Family Living",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An essential data-driven guide for GTA parents identifying 5 family-friendly micro-markets offering top-tier Fraser Institute school rankings (9.0+), expansive parks, safe tree-lined cul-de-sacs, and freehold townhomes or semi-detached properties under $1.2M.",
+      "snippet": "Top 5 Family-First GTA Neighborhoods with 9+ Rated Schools & Freehold Homes Under $1.2M 2026 Guide Target Persona & Micro-Cluster Growing Families, Relocating Parents, and Education-First Homebuyers looking for high-scoring public/catholic schools Fraser Institute 8.8–9.6 , safe residential streets, youth community sports facilities, and manageable commute access into Toronto employment hubs. --- The Great Family Home Search in 2026 For young families in the Greater Toronto Area, finding the hol"
+    },
+    {
+      "id": 29,
+      "slug": "port-credit-vs-downtown-oakville-waterfront-showdown-2026",
+      "title": "Port Credit vs. Downtown Oakville: The Ultimate GTA West Waterfront Showdown (2026 Edition)",
+      "date": "August 25, 2026",
+      "category": "Neighborhood Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An exhaustive head-to-head comparison between Mississauga's vibrant Port Credit waterfront and Halton's prestigious Downtown Oakville, analyzing GO transit times, dining vibes, school rankings, and price-per-square-foot benchmarks.",
+      "snippet": "Port Credit vs. Downtown Oakville: The Ultimate GTA West Waterfront Showdown 2026 Edition Target Persona & Micro-Cluster Affluent Move-Up Buyers, Established Families, Downsizing Executives, and Lakefront Lifestyle Seekers comparing premier South Mississauga against Old Oakville's historic heritage core along Lake Ontario. --- The Lake Ontario Rivalry When home searchers seek lakeside living paired with direct GO Train express service into Toronto’s Financial Core, the decision inevitably narrow"
+    },
+    {
+      "id": 28,
+      "slug": "secret-micro-districts-dupont-west-loft-corridor-2026",
+      "title": "Secret Micro-Districts of Dupont West: The Underground Food, Art & Loft Corridor Realtors Overlook (2026 Guide)",
+      "date": "August 24, 2026",
+      "category": "Lifestyle Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An insider lifestyle and real estate guide exploring Dupont West's thriving industrial-to-arts corridor, secret micro-bakeries, indie galleries, and hard loft conversions between Lansdowne and Dundas West.",
+      "snippet": "Secret Micro-Districts of Dupont West: The Underground Food, Art & Loft Corridor Realtors Overlook 2026 Guide Target Persona & Micro-Cluster Creative Directors, Tech Founders, Artisanal Food Enthusiasts, and Loft Lovers seeking authentic industrial character, off-the-beaten-path culinary gems, and cycling connectivity along the West Toronto Railpath. --- Beyond the Mainstream: The Dupont West Renaissance While mainstream property searchers focus heavily on Queen West and King West, Toronto’s mos"
+    },
+    {
+      "id": 27,
+      "slug": "is-condo-living-dead-gta-2026-data-teardown",
+      "title": "Is Condo Living Dead in the GTA? A 2026 Data Teardown of Resale Prices vs. Suburban Townhome Yields",
+      "date": "August 22, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A data-driven real estate myth-busting analysis comparing 2026 GTA condo resale prices, maintenance fees, and cap rates against suburban townhomes in Peel, York, and Halton regions.",
+      "snippet": "Is Condo Living Dead in the GTA? A 2026 Data Teardown of Resale Prices vs. Suburban Townhome Yields Target Persona & Micro-Cluster First-Time Condo Buyers, Real Estate Investors, Urban Renters, and Suburban Upsizers comparing high-rise condo fees against suburban freehold & condo townhome ownership across Toronto, Mississauga, Markham, and Oakville. --- Myth vs. Reality: The 2026 Condo Market Teardown Headlines across the Greater Toronto Area in late summer 2026 proclaim a \"Condo Market Slump\" d"
+    },
+    {
+      "id": 26,
+      "slug": "ontario-line-subway-audit-toronto-neighborhood-upgrades-2026",
+      "title": "Ontario Line Subway Audit: 4 Toronto Neighborhoods Set for Massive Real Estate Upgrades Before 2028 Opening",
+      "date": "August 21, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An infrastructure market research audit analyzing the top 4 Toronto transit precincts poised for long-term equity appreciation driven by the 15.6km Ontario Line Subway stations.",
+      "snippet": "Ontario Line Subway Audit: 4 Toronto Neighborhoods Set for Massive Real Estate Upgrades Before 2028 Opening Target Persona & Micro-Cluster Transit-Oriented Investors, Urban Professionals, Long-Term Homeowners, and Commercial Retail Buyers across Corktown, Leslieville, East Harbour, Moss Park, and King-Bathurst. --- The Infrastructure Multiplier Effect Major transit infrastructure projects are the single strongest driver of long-term real estate equity appreciation in North America. In our August"
+    },
+    {
+      "id": 25,
+      "slug": "top-5-hidden-gta-neighborhoods-remote-workers-under-800k-2026",
+      "title": "Top 5 Hidden GTA Neighborhoods for Remote Workers Under $800k (With 30-Minute GO Transit Access)",
+      "date": "August 20, 2026",
+      "category": "Lifestyle Guides",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A curated 2026 lifestyle guide ranking the top 5 Greater Toronto Area micro-markets under $800,000 for hybrid remote professionals seeking spacious home offices, indie cafe culture, and sub-30 minute GO Train connections.",
+      "snippet": "Top 5 Hidden GTA Neighborhoods for Remote Workers Under $800k With 30-Minute GO Transit Access Target Persona & Micro-Cluster Hybrid Remote Tech & Financial Executives, Freelance Creatives, and First-Time Buyers seeking max square footage, high-speed fiber internet infrastructure, indie coffee shops, and friction-free transit into Downtown Toronto. --- The Remote Work Housing Shift in 2026 As hybrid work models solidify in 2026, GTA buyers are prioritizing home office square footage, green trail"
+    },
+    {
+      "id": 24,
+      "slug": "leslieville-vs-junction-toronto-showdown-2026",
+      "title": "Leslieville vs. The Junction: Which Toronto East or West Enclave Offers Better ROI & Vibe for Young Families in 2026?",
+      "date": "August 18, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "A head-to-head 2026 real estate battle comparing Toronto East's Leslieville (Sentiment 83/100) against Toronto West's The Junction (Sentiment 85/100) across price-per-sqft, transit access, school catchments, and lifestyle vibe.",
+      "snippet": "Leslieville vs. The Junction: Which Toronto East or West Enclave Offers Better ROI & Vibe for Young Families in 2026? Target Persona & Micro-Cluster First-Time Homebuyers, Growing Families, Move-Up Buyers, and Creative Tech Professionals deciding between Queen St East Leslieville/Riverdale and Dundas St West The Junction/Dupont West . --- The Head-to-Head Breakdown For Toronto home searchers, the eternal debate is Toronto East vs. Toronto West . Two neighborhood heavyweights represent the pinnac"
+    },
+    {
+      "id": 23,
+      "slug": "downtown-oakville-kerr-village-luxury-waterfront-2026",
+      "title": "Downtown Oakville & Kerr Village: 2026 Market Analysis of GTA's #1 Rated Luxury Waterfront Enclave",
+      "date": "August 17, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An in-depth market intelligence report on Downtown Oakville & Kerr Village achieving an elite 87/100 sentiment score in August 2026, driven by Sixteen Mile Creek harbor prestige, Lakeshore West GO express commuting, and artisanal dining corridors.",
+      "snippet": "Downtown Oakville & Kerr Village: 2026 Market Analysis of GTA's 1 Rated Luxury Waterfront Enclave Target Persona & Micro-Cluster High-Net-Worth Executives, Luxury Downsizers, Hybrid Commuters, and Culinary Enthusiasts across Old Oakville, Towne Square, Sixteen Mile Creek Harbor, and Kerr Street. --- The Vibe / Impact In our August 17, 2026 Greater Toronto Area Real Estate & Sentiment Harvest, Downtown Oakville & Kerr Village captured the single highest community sentiment rating in the entire GT"
+    },
+    {
+      "id": 22,
+      "slug": "unionville-markham-centre-market-schools-2026",
+      "title": "Unionville & Markham Centre: 2026 Market Intelligence & School Catchment Deep Dive",
+      "date": "August 15, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An in-depth analysis of Unionville & Markham Centre achieving an 81/100 sentiment score in August 2026, driven by historic Main Street charm, top-tier public school catchments, and Markham Centre urban growth.",
+      "snippet": "Unionville & Markham Centre: 2026 Market Intelligence & School Catchment Deep Dive Target Persona & Micro-Cluster Suburban Luxury Buyers, Multi-Generational Families, High-Performing Tech Professionals, and Education-Driven Buyers across Main St Unionville, Highway 7, Kennedy Rd, and Markham Centre. --- The Vibe / Impact In our August 15, 2026 GTA Real Estate & Sentiment Harvest, Unionville & Markham Centre emerged as York Region's top-performing suburban enclave with an impressive 81/100 commun"
+    },
+    {
+      "id": 21,
+      "slug": "port-credit-waterfront-lakeside-village-2026",
+      "title": "Port Credit Waterfront: 2026 Market Analysis of Mississauga's #1 Lakeside Village & Express Transit Enclave",
+      "date": "August 14, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An in-depth market intelligence report on Port Credit Waterfront achieving an 86/100 sentiment score in late summer 2026, driven by Brightwater master-plan developments, marina living, and a 25-minute GO Train commute to Downtown Toronto.",
+      "snippet": "Port Credit Waterfront: 2026 Market Analysis of Mississauga's 1 Lakeside Village & Express Transit Enclave Target Persona & Micro-Cluster Waterfront Enthusiasts, High-Net-Worth Executives, Downsizers, and Hybrid Toronto Commuters seeking luxury lakeside living along Lakeshore Rd East & West, Huron Park, and the Brightwater waterfront master plan. --- The Vibe / Impact In our August 14, 2026 GTA Real Estate & Sentiment Harvest, Port Credit Waterfront claimed the top spot in Peel Region with an ou"
+    },
+    {
+      "id": 20,
+      "slug": "etobicoke-centre-six-points-civic-hub-2026",
+      "title": "Etobicoke Centre & Six Points: 2026 Master-Planned Transit Hub & Civic Renaissance Analysis",
+      "date": "August 13, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An in-depth market analysis of Etobicoke Centre and Six Points achieving a 78/100 sentiment score in late summer 2026, driven by the new Etobicoke Civic Centre and Kipling Station multi-modal transit hub.",
+      "snippet": "Etobicoke Centre & Six Points: 2026 Master-Planned Transit Hub & Civic Renaissance Analysis Target Persona & Micro-Cluster First-Time Homebuyers, Civic Infrastructure Investors, Hybrid Transit Commuters, and Urban Professionals across Bloor St West, Dundas St West, and Kipling Ave corridors. --- The Vibe / Impact In our August 13, 2026 Greater Toronto Area Market Intelligence harvest, Etobicoke Centre & Six Points scored a strong 78/100 overall community sentiment rating , standing out as Toront"
+    },
+    {
+      "id": 19,
+      "slug": "junction-dupont-west-artisan-transit-2026",
+      "title": "The Junction & Dupont West: Toronto's #1 Ranked West-End Cultural Enclave for Artisan Living & Rapid Transit (2026 Analysis)",
+      "date": "August 11, 2026",
+      "category": "Vibe Analysis",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An in-depth analysis of why The Junction & Dupont West scored an 85/100 sentiment rating in our August 2026 GTA market intelligence harvest, featuring 17-minute UP Express transit and Geary Avenue arts culture.",
+      "snippet": "The Junction & Dupont West: Toronto's 1 Ranked West-End Cultural Enclave for Artisan Living & Rapid Transit 2026 Analysis Target Persona & Micro-Cluster Creative Directors, Industrial Designers, Tech Entrepreneurs, Coffee Roasters, and Urban Families across Dundas St West, Junction Road, and Geary Avenue corridors. --- The Vibe / Impact In our August 2026 Greater Toronto Area Market Intelligence harvest, The Junction & Dupont West captured an outstanding 85/100 overall community sentiment score "
+    },
+    {
+      "id": 18,
+      "slug": "downtown-oakville-kerr-village-waterfront-luxury-2026",
+      "title": "Downtown Oakville & Kerr Village: Halton's #1 Ranked Enclave for Waterfront Prestige & Boutique Living (2026 Analysis)",
+      "date": "August 10, 2026",
+      "category": "Vibe Analysis",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An in-depth analysis of why Downtown Oakville and Kerr Village achieved an 87/100 sentiment score in our 2026 GTA intelligence harvest, standing as Halton Region's premier luxury waterfront enclave.",
+      "snippet": "Downtown Oakville & Kerr Village: Halton's 1 Ranked Enclave for Waterfront Prestige & Boutique Living 2026 Analysis Target Persona & Micro-Cluster C-Suite Executives, Luxury Downsizers, Nautical & Boating Enthusiasts, and Boutique Culinary Connoisseurs across Lakeshore Rd East, Sixteen Mile Creek Harbour, and Kerr Village corridors. --- The Vibe / Impact In our August 2026 Greater Toronto Area Market Intelligence harvest, Downtown Oakville & Kerr Village captured the 1 overall community sentimen"
+    },
+    {
+      "id": 17,
+      "slug": "roncesvalles-high-park-heritage-family-2026",
+      "title": "Roncesvalles & High Park: Toronto's #1 Ranked Enclave for Eco-Luxury & Family Living (2026 Analysis)",
+      "date": "August 7, 2026",
+      "category": "Vibe Analysis",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "Discover why Roncesvalles and High Park achieved the highest community sentiment score (88/100) in our 2026 GTA intelligence harvest, blending Polish heritage, green space, and eco-luxury family living.",
+      "snippet": "Roncesvalles & High Park: Toronto's 1 Ranked Enclave for Eco-Luxury & Family Living 2026 Analysis Target Persona & Micro-Cluster Eco-Conscious Families, Creative Media Directors, Tech Founders, and Active Outdoor Enthusiasts across Roncesvalles Ave, High Park Blvd, and Sorauren Park corridors. --- The Vibe / Impact In our late-summer 2026 Greater Toronto Area Market Intelligence harvest, Roncesvalles & High Park captured the 1 overall community sentiment score across all 20 GTA micro-markets at "
+    },
+    {
+      "id": 16,
+      "slug": "beaches-upper-beaches-coastal-village-2026",
+      "title": "The Beaches & Upper Beaches: Toronto's 2026 Coastal Village Real Estate Analysis",
+      "date": "August 4, 2026",
+      "category": "Vibe Analysis",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An in-depth look at why the Beaches and Upper Beaches corridor continues to be Toronto's premier resort-style family haven, combining boardwalk lifestyle with heritage charm.",
+      "snippet": "The Beaches & Upper Beaches: Toronto's 2026 Coastal Village Real Estate Analysis Target Persona & Micro-Cluster Established Families, Waterfront Lifestyle Enthusiasts, Active Outdoor Professionals, and Remote Executives across Queen St East, Kew Beach, and Upper Beaches corridors. --- The Vibe / Impact Few neighborhoods in Toronto possess an identity as distinct and enduring as The Beaches . In late summer 2026, the neighborhood's coastal, resort-like atmosphere remains unmatched anywhere in Nor"
+    },
+    {
+      "id": 15,
+      "slug": "leslieville-south-riverdale-design-family-2026",
+      "title": "Leslieville & South Riverdale: Toronto's 2026 Epicenter for Creative Design & Family Living",
+      "date": "August 2, 2026",
+      "category": "Vibe Analysis",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "Explore how Leslieville and South Riverdale have solidified their status in summer 2026 as the East End's premier hub for boutique retail, film studio hubs, and family-first urban living.",
+      "snippet": "Leslieville & South Riverdale: Toronto's 2026 Epicenter for Creative Design & Family Living Target Persona & Micro-Cluster Film & Creative Media Executives, Young Urban Families, Vintage Design Collectors, and East End Entrepreneurs across Queen St East, Broadview, and Carlaw corridors. --- The Vibe / Impact Often referred to as the creative engine of the East End, Leslieville and South Riverdale have hit an incredible high point in August 2026. While historic brick row houses and leafy resident"
+    },
+    {
+      "id": 14,
+      "slug": "port-credit-mississauga-waterfront-2026-vibe",
+      "title": "Port Credit & Mississauga Waterfront: The 2026 Suburban-Urban Transit Oasis",
+      "date": "July 30, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "With the Hazel McCallion Hurontario LRT and waterfront redevelopment taking shape, Port Credit is the premier 2026 destination for buyers seeking lakefront charm and rapid GTA connectivity.",
+      "snippet": "Port Credit & Mississauga Waterfront: The 2026 Suburban-Urban Transit Oasis Target Persona & Micro-Cluster Active Professionals, Lakeshore Upsizers, Commuting Tech Executives, and Active Retirees across Port Credit, Lorne Park, and Mineola. --- The Vibe / Impact Known as Mississauga's \"Village on the Lake,\" Port Credit has undergone a remarkable evolution in 2026. The neighborhood seamlessly combines historic marine charm—complete with its iconic lighthouse and marina promenade—with the high-den"
+    },
+    {
+      "id": 13,
+      "slug": "roncesvalles-high-park-eco-luxury-2026",
+      "title": "Roncesvalles & High Park: Toronto's 2026 Eco-Luxury & Family Village Corridor",
+      "date": "July 27, 2026",
+      "category": "Vibe Analysis",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "Discover why Roncesvalles Village and the High Park enclave have become Toronto's 2026 destination for eco-conscious luxury, heritage home restorations, and active family living.",
+      "snippet": "Roncesvalles & High Park: Toronto's 2026 Eco-Luxury & Family Village Corridor Target Persona & Micro-Cluster Eco-Conscious Executives, Established Families, European Design Enthusiasts, and Active Outdoor Lifestyle Seekers across Roncesvalles, High Park, and Swansea. --- The Vibe / Impact Nestled between the 400-acre greenery of High Park and the European-flavored strip of Roncesvalles Avenue, \"Roncy\" has cemented its position in mid-2026 as Toronto's premier eco-luxury village. While other down"
+    },
+    {
+      "id": 12,
+      "slug": "best-toronto-neighborhoods-for-tech-workers-2026",
+      "title": "Best Toronto Neighborhoods for Tech Workers in 2026: Hybrid Work, Transit & Lifestyle Analysis",
+      "date": "July 26, 2026",
+      "category": "Lifestyle & Tech",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "An in-depth 2026 ranking of the best Toronto & GTA neighborhoods for software engineers, tech founders, and remote product managers balancing hybrid commutes with high-vibe living.",
+      "snippet": "Best Toronto Neighborhoods for Tech Workers in 2026: Hybrid Work, Transit & Lifestyle Analysis Target Persona & Micro-Cluster Software Engineers, AI Founders, Remote Product Managers, and Tech Executives across Downtown West, Midtown, and Markham Tech Corridors. --- The Vibe / Impact The tech workforce in Toronto has fundamentally evolved. With the rise of hybrid work models 2-3 days in office , proximity to Union Station or Line 1 subway is no longer the sole criteria. In 2026, tech professiona"
+    },
+    {
+      "id": 11,
+      "slug": "junction-vs-leslieville-2026-vibe-showdown",
+      "title": "Junction vs Leslieville 2026: West End vs East End Real Estate & Vibe Showdown",
+      "date": "July 26, 2026",
+      "category": "Vibe Comparison",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "West End industrial artisan cool meets East End stroller-friendly charm. A comprehensive 2026 comparative analysis of Toronto's two favorite neighborhood enclaves.",
+      "snippet": "Junction vs Leslieville 2026: West End vs East End Real Estate & Vibe Showdown Target Persona & Micro-Cluster First-Time Homebuyers, Creative Professionals, Move-Up Families, and Urban Upsizers choosing between Toronto's West End and East End artisan hubs. --- The Core Showdown It is the ultimate Toronto real estate debate: The Junction West End vs. Leslieville East End . Both neighborhoods transitioned from historic industrial roots into vibrant cultural enclaves. Both feature tree-lined street"
+    },
+    {
+      "id": 10,
+      "slug": "yonge-eglinton-midtown-tech-hub-2026",
+      "title": "The Rise of Mid-Town: Yonge & Eglinton's Transformation into a Family-Friendly Tech Hub",
+      "date": "July 26, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "With the Eglinton Crosstown fully operational and new mixed-use developments opening, Midtown is quickly becoming the destination of choice for millennial tech families seeking space and connectivity.",
+      "snippet": "The Rise of Mid-Town: Yonge & Eglinton's Transformation into a Family-Friendly Tech Hub Target Persona & Micro-Cluster Millennial Tech Families, Established Professionals, and Urban Upsizers across the Yonge-Eglinton, Mount Pleasant, and Davisville corridors. --- The Vibe / Impact For years, Yonge and Eglinton affectionately known as \"Young and Eligible\" was synonymous with recent graduates and endless construction. Fast forward to the summer of 2026, and Midtown has fundamentally matured. The d"
+    },
+    {
+      "id": 9,
+      "slug": "waterfront-sugar-beach-2026-vibe",
+      "title": "The Waterfront & Sugar Beach: Toronto's 2026 Urban Resort Living",
+      "date": "July 25, 2026",
+      "category": "Vibe Analysis",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "From waterfront promenades to tech-hub proximity, the revitalized East Bayfront and Sugar Beach pocket offers an unparalleled resort-style lifestyle in the heart of the city.",
+      "snippet": "The Waterfront & Sugar Beach: Toronto's 2026 Urban Resort Living Target Persona & Micro-Cluster Tech Executives, Empty Nesters, Health & Wellness Devotees, and DINK Double Income No Kids Professionals across the East Bayfront, Sugar Beach, and Queens Quay East corridors. --- The Vibe / Impact If the Junction is Toronto's industrial artisan heart, the East Bayfront & Sugar Beach corridor has truly blossomed in summer 2026 as the city's premier urban resort. Thanks to the completion of multi-year "
+    },
+    {
+      "id": 8,
+      "slug": "junction-dupont-corridor-2026-vibe",
+      "title": "The Junction & Dupont West: Toronto's 2026 Epicenter for Industrial Artisan Loft Living",
+      "date": "July 24, 2026",
+      "category": "Vibe Analysis",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "From indie breweries and Geary Ave arts hubs to the Railpath expansion, the Junction and Dupont West corridor is driving Toronto's 2026 creative migration. Here is how the vibe matches your real estate move.",
+      "snippet": "The Junction & Dupont West: Toronto's 2026 Epicenter for Industrial Artisan Loft Living Target Persona & Micro-Cluster Creative Tech Founders, Remote Work Professionals, Design Enthusiasts, and Young Urban Families across the Junction, Junction Triangle, and Dupont West corridors. --- The Vibe / Impact If King West is Toronto's high-octane runway and Leslieville is its family-first stroller sanctuary, the Junction & Dupont West corridor has solidified itself in summer 2026 as the city's undisput"
+    },
+    {
+      "id": 7,
+      "slug": "bank-of-canada-rate-hold-gta-buyers",
+      "title": "The Rate Hold Effect: What the Bank of Canada's 6th Consecutive Pause Means for GTA Buyers",
+      "date": "July 22, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "The Bank of Canada held at 2.25% for the sixth straight time. With GTA sales up 9.4% and inventory tightening, here is how buyers, renewers, and investors should play it.",
+      "snippet": "The Rate Hold Effect: What the Bank of Canada's 6th Consecutive Pause Means for GTA Buyers Target Persona & Micro-Cluster First-Time Buyers, Mortgage Renewers, and Move-Up Families across the Greater Toronto Area — particularly those watching borrowing costs before making a summer 2026 move. --- The Vibe / Impact Mark the date: July 15, 2026 . For the sixth consecutive announcement, the Bank of Canada held its overnight policy rate steady at 2.25% — unchanged since October 2025. After two years "
+    },
+    {
+      "id": 6,
+      "slug": "toronto-rental-reset-vacancy-highs",
+      "title": "Toronto's Rental Reset: Vacancy Rates Hit 5-Year Highs and Landlords Are Paying You to Move In",
+      "date": "July 22, 2026",
+      "category": "Rental Market",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "Vacancy rates hit 5.4%, 66% of new buildings offer move-in incentives, and Bill 60 just doubled tenant protections. The Toronto rental market has completely flipped.",
+      "snippet": "Toronto's Rental Reset: Vacancy Rates Hit 5-Year Highs and Landlords Are Paying You to Move In Target Persona & Micro-Cluster Renters, Rental Investors, and Newcomers across the Greater Toronto & Hamilton Area — especially those eyeing purpose-built rental buildings in the downtown core, North York, and Etobicoke corridors. --- The Vibe / Impact If you've been renting in Toronto for the past few years, you know the drill: bidding wars for a 500-square-foot bachelor, zero negotiating power, and l"
+    },
+    {
+      "id": 5,
+      "slug": "the-crosstown-effect-line-5",
+      "title": "The Crosstown Effect: How Line 5’s Launch is Reshaping Midtown & Beyond",
+      "date": "July 21, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "Line 5 is officially running and the western extension excavation has begun. Here’s what it means for midtown and western transit-oriented investors.",
+      "snippet": "The Crosstown Effect: How Line 5’s Launch is Reshaping Midtown & Beyond Target Persona & Micro-Cluster Urban Commuters, Transit-Oriented Investors, and Midtown Families focusing on the Yonge/Eglinton corridor out to Mount Dennis . The Vibe/Impact It’s official—the wait is finally over! After opening its doors in February 2026, the Eglinton Crosstown LRT Line 5 is transforming the daily commute. As of July 2026, the TTC is deep into service optimization, using transit signal priority TSP at inter"
+    },
+    {
+      "id": 4,
+      "slug": "the-2026-condo-shakeup",
+      "title": "The 2026 Condo Shakeup: Why 'Move-In Ready' is Defeating Pre-Con",
+      "date": "July 21, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "New condo sales are surging, but the action has completely shifted from pre-construction to completed projects. Here is how you should pivot your strategy.",
+      "snippet": "The 2026 Condo Shakeup: Why 'Move-In Ready' is Defeating Pre-Con Target Persona & Micro-Cluster Turnkey Investors, First-Time Buyers, and GTHA Condo Hunters Downtown Core & Emerging Transit Nodes . The Vibe/Impact The second quarter of 2026 brought a massive plot twist to the GTA condo market. According to recent July data, new condo sales in the Greater Toronto and Hamilton Area GTHA surged by a staggering 52%—marking the first year-over-year gain since 2023. The catalyst? The elimination of th"
+    },
+    {
+      "id": 3,
+      "slug": "leslieville-ontario-line",
+      "title": "Leslieville & The Ontario Line: Future-Proofing Your Family's Lifestyle",
+      "date": "July 18, 2026",
+      "category": "Market Trends",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "The Ontario Line turns Leslieville from a great neighborhood into a globally connected urban village. Here is what it means for young families.",
+      "snippet": "Leslieville & The Ontario Line: Future-Proofing Your Family's Lifestyle Target Persona: Young Families & Move-Up Buyers Micro-Cluster: Queen Broadview Village & South Riverdale The East End has long been the sanctuary for millennials who aged out of their King West condos, had a kid, and bought a stroller. Leslieville offers the holy grail: tree-lined streets, great schools, and a walkable retail strip. But there's a massive catalyst on the horizon that is actively changing the real estate calcu"
+    },
+    {
+      "id": 2,
+      "slug": "ossington-vs-west-queen-west",
+      "title": "Ossington Strip vs. West Queen West: Which Micro-Cluster Fits Your Vibe?",
+      "date": "July 18, 2026",
+      "category": "Vibe Analysis",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "In the Toronto West End, telling someone you live in \"Trinity Bellwoods\" isn't specific enough anymore. We compare two of the most coveted, hyper-local strips.",
+      "snippet": "Ossington Strip vs. West Queen West: Which Micro-Cluster Fits Your Vibe? Target Persona: Creatives & DINKs Dual Income, No Kids Micro-Cluster: Ossington Ave Queen to Dundas & West Queen West Gladstone to Bathurst In the Toronto West End, telling someone you live in \"Trinity Bellwoods\" isn't specific enough anymore. The true lifestyle match comes down to the micro-cluster. Today, we’re comparing two of the most coveted, hyper-local strips in the city: The Ossington Strip and West Queen West. The "
+    },
+    {
+      "id": 1,
+      "slug": "port-credit-transit-vibe",
+      "title": "The Hazel McCallion Line Effect: How Port Credit's Vibe is Evolving",
+      "date": "July 18, 2026",
+      "category": "Transit Impact",
+      "readTime": "5 min read",
+      "author": "HomeVibes Urban Data Team",
+      "excerpt": "The Hazel McCallion Line is transforming Port Credit from a lakeside gem into a hyper-connected transit hub. Discover why it's the premier play for young professionals.",
+      "snippet": "The Hazel McCallion Line Effect: How Port Credit's Vibe is Evolving Target Persona: Young Professionals & Investors Micro-Cluster: Port Credit GO Transit Hub, Mississauga South If you’ve driven down Hurontario Street recently, you know it’s a massive construction zone. But look past the orange cones, and you’ll see the future of Mississauga real estate. The Hazel McCallion Line formerly the Hurontario LRT , pushing toward a 2028 completion, is already transforming Port Credit. The Transit Revolu"
+    }
+  ],
+  "guides": [
+    {
+      "slug": "best-toronto-neighborhoods-for-remote-workers",
+      "title": "Best Toronto Neighborhoods for Remote & Hybrid Workers (2026)",
+      "persona": "Remote Workers & Digital Nomads",
+      "description": "Discover Toronto’s top neighborhoods for remote professionals, featuring high walkability, artisanal coffee shops, quiet green parks, and high-speed fiber internet.",
+      "topNeighborhoodIds": [
+        "ossington-trinity",
+        "roncesvalles",
+        "high-park",
+        "leslieville",
+        "port-credit"
+      ],
+      "highlights": [
+        "High density of laptop-friendly independent coffee shops",
+        "Quiet residential side streets for focused deep work",
+        "Active transit trails (West Toronto Railpath, Martin Goodman Trail)",
+        "Sub-15 minute walkability scores for daily errands"
+      ],
+      "faqs": [
+        {
+          "question": "What makes a neighborhood great for remote workers in Toronto?",
+          "answer": "High walkability, quiet green spaces, quality coffee shops within walking distance, reliable high-speed fiber internet, and access to active transit trails."
+        },
+        {
+          "question": "Which Toronto neighborhood has the best coffee shops for working?",
+          "answer": "The Ossington Strip and Junction/Dupont West corridor feature world-class roasters like Subtext, Ethica, and Pilot Coffee."
+        }
+      ]
+    },
+    {
+      "slug": "best-toronto-neighborhoods-for-families",
+      "title": "Top Toronto & GTA Neighborhoods for Families (2026)",
+      "persona": "Young & Growing Families",
+      "description": "Explore the safest, most family-friendly neighborhoods across Toronto and the GTA with top-ranked public schools, spacious parks, and community centers.",
+      "topNeighborhoodIds": [
+        "unionville",
+        "the-beaches",
+        "high-park",
+        "cornell",
+        "old-oakville"
+      ],
+      "highlights": [
+        "Top 10% Fraser Institute school rankings",
+        "Abundant splash pads, playgrounds, and community centers",
+        "Low crime rates and quiet tree-lined streets",
+        "Active parent networks and youth sports leagues"
+      ],
+      "faqs": [
+        {
+          "question": "Which GTA neighborhood has the highest-rated public schools?",
+          "answer": "Unionville (Markham) and Old Oakville rank consistently at the top of Fraser Institute school ratings in Ontario."
+        },
+        {
+          "question": "What is the best family neighborhood in Toronto proper?",
+          "answer": "The Beaches and High Park / Swansea offer the premier blend of top schools, massive parks, and safe community atmospheres in Toronto core."
+        }
+      ]
+    },
+    {
+      "slug": "toronto-transit-friendly-neighborhoods",
+      "title": "Most Transit-Friendly Neighborhoods in Toronto & GTA",
+      "persona": "Car-Free Commuters",
+      "description": "Live car-free in Toronto. The top neighborhoods with direct access to TTC subway lines, GO train hubs, and new Line 5 Crosstown LRT stations.",
+      "topNeighborhoodIds": [
+        "downtown-toronto",
+        "yorkville",
+        "vaughan-vmc",
+        "etobicoke-centre",
+        "willowdale"
+      ],
+      "highlights": [
+        "Sub-5 minute walk to Line 1 or Line 2 subway stations",
+        "Rapid GO Transit access for regional GTA travel",
+        "100/100 Walk Scores and extensive bike lane networks",
+        "No car ownership required for daily errands"
+      ],
+      "faqs": [
+        {
+          "question": "Can you live without a car in Toronto?",
+          "answer": "Yes! Neighborhoods along Yonge-Bloor, Downtown Core, and Kipling Hub offer 100/100 transit connectivity making car ownership completely unnecessary."
+        }
+      ]
+    },
+    {
+      "slug": "toronto-walkable-artisan-enclaves",
+      "title": "Toronto’s Coolest Walkable Artisan Enclaves",
+      "persona": "Design Enthusiasts & Creatives",
+      "description": "Immerse yourself in Toronto’s artistic pockets: independent boutiques, Michelin-recognized dining, vintage fashion, and historic architecture.",
+      "topNeighborhoodIds": [
+        "ossington-trinity",
+        "roncesvalles",
+        "leslieville",
+        "king-west"
+      ],
+      "highlights": [
+        "Independent retail and vintage clothing boutiques",
+        "Michelin-starred and chef-driven dining",
+        "Historic brick-and-beam architecture",
+        "Vibrant local arts and music culture"
+      ],
+      "faqs": [
+        {
+          "question": "Which Toronto neighborhood is known as the hipster capital?",
+          "answer": "The Ossington Strip and Junction/Dupont West are widely recognized as Toronto’s premier hipster and artisan enclaves."
+        }
+      ]
+    },
+    {
+      "slug": "best-gta-neighborhoods-for-tech-workers",
+      "title": "Best GTA Neighborhoods for Tech Professionals & Founders",
+      "persona": "Tech Engineers & Founders",
+      "description": "The top GTA hubs for software engineers, AI researchers, and startup founders balancing office hybrid commutes with lifestyle amenities.",
+      "topNeighborhoodIds": [
+        "king-west",
+        "liberty-village",
+        "unionville",
+        "waterfront-sugar-beach"
+      ],
+      "highlights": [
+        "Proximity to MaRS Discovery District and King West tech hubs",
+        "Fiber-optic connectivity and modern smart condo towers",
+        "Networking events, rooftop bars, and vibrant nightlife",
+        "Quick transit links to innovation districts"
+      ],
+      "faqs": [
+        {
+          "question": "Where do tech workers live in Toronto?",
+          "answer": "King West, Liberty Village, and Midtown (Yonge & Eglinton) are the top concentrated hubs for tech professionals in Toronto."
+        }
+      ]
+    },
+    {
+      "slug": "best-toronto-neighborhoods-for-young-professionals",
+      "title": "Best Toronto Neighborhoods for Young Professionals (2026)",
+      "persona": "Young Professionals & DINKs",
+      "description": "Find the ideal neighborhood for career growth and active nightlife, from King West lofts to Liberty Village condo hubs.",
+      "topNeighborhoodIds": [
+        "king-west",
+        "liberty-village",
+        "cityplace",
+        "mimico-waterfront"
+      ],
+      "highlights": [
+        "Vibrant social scenes",
+        "Modern gym facilities",
+        "Walk to work convenience",
+        "Dog-friendly communities"
+      ],
+      "faqs": [
+        {
+          "question": "What is the most popular neighborhood for 20-somethings in Toronto?",
+          "answer": "Liberty Village and King West are the most popular choices for young professionals in their 20s and early 30s."
+        }
+      ]
+    },
+    {
+      "slug": "top-gta-neighborhoods-with-best-public-schools",
+      "title": "Top GTA Neighborhoods with Highest-Ranked Public Schools",
+      "persona": "Education-Focused Parents",
+      "description": "A curated guide to GTA school districts with top Fraser Institute scores, international baccalaureate programs, and safe environments.",
+      "topNeighborhoodIds": [
+        "unionville",
+        "richmond-hill-heritage",
+        "old-oakville",
+        "the-beaches"
+      ],
+      "highlights": [
+        "Top 5% provincial standardized test scores",
+        "Renowned IB and French Immersion programs",
+        "Safe walkable school zones"
+      ],
+      "faqs": [
+        {
+          "question": "Which school board in the GTA ranks highest?",
+          "answer": "York Region District School Board (Markham/Richmond Hill) and Halton District School Board (Oakville) consistently lead provincial rankings."
+        }
+      ]
+    },
+    {
+      "slug": "best-waterfront-neighborhoods-in-gta",
+      "title": "Best Waterfront Neighborhoods in Toronto & GTA",
+      "persona": "Lakeside & Active Lifestyle Seekers",
+      "description": "Live by Lake Ontario. Discover waterfront boardwalks, marina harbors, and lakeside condo communities across Toronto, Mississauga, and Oakville.",
+      "topNeighborhoodIds": [
+        "port-credit",
+        "mimico-waterfront",
+        "the-beaches",
+        "bronte-harbour",
+        "cityplace"
+      ],
+      "highlights": [
+        "Direct access to Martin Goodman Trail",
+        "Yacht harbors and paddleboarding beaches",
+        "Unobstructed Lake Ontario vistas"
+      ],
+      "faqs": [
+        {
+          "question": "Which GTA waterfront neighborhood has the best GO train connection?",
+          "answer": "Port Credit and Mimico offer direct GO Train stations connecting to Union Station in under 25 minutes."
+        }
+      ]
+    },
+    {
+      "slug": "most-affordable-gta-neighborhoods-2026",
+      "title": "Most Affordable GTA Neighborhoods to Buy or Rent in 2026",
+      "persona": "Budget-Conscious Buyers & Renters",
+      "description": "Stretch your dollar further. Explore high-value GTA neighborhoods offering affordable rent and buy prices without sacrificing safety or transit.",
+      "topNeighborhoodIds": [
+        "downtown-brampton",
+        "etobicoke-centre",
+        "vaughan-vmc",
+        "square-one"
+      ],
+      "highlights": [
+        "Rent prices under $2,150/month",
+        "Condo buy prices starting in $500k–$700k range",
+        "Rapid transit access to Toronto core"
+      ],
+      "faqs": [
+        {
+          "question": "Where is the cheapest place to rent near Toronto with subway access?",
+          "answer": "Vaughan Metropolitan Centre (Line 1 subway) and Etobicoke Centre (Line 2 subway) offer the best rental value along subway lines."
+        }
+      ]
+    },
+    {
+      "slug": "best-toronto-neighborhoods-for-dog-owners",
+      "title": "Best Toronto & GTA Neighborhoods for Dog Owners",
+      "persona": "Pet Parents",
+      "description": "Find dog-friendly neighborhoods featuring off-leash parks, pet cafes, veterinary clinics, and sprawling ravine trails.",
+      "topNeighborhoodIds": [
+        "ossington-trinity",
+        "liberty-village",
+        "high-park",
+        "the-beaches"
+      ],
+      "highlights": [
+        "Fenced off-leash dog parks",
+        "Dog-friendly patios and coffee shops",
+        "Proximity to sprawling ravine trails"
+      ],
+      "faqs": [
+        {
+          "question": "What is the most dog-friendly park in Toronto?",
+          "answer": "Trinity Bellwoods Dog Bowl and High Park Dog Hill are Toronto’s premier off-leash social hubs for pets."
+        }
+      ]
+    },
+    {
+      "slug": "best-luxury-neighborhoods-in-toronto-and-gta",
+      "title": "Top Luxury Neighborhoods in Toronto & GTA",
+      "persona": "Luxury Buyers & Executives",
+      "description": "Explore the pinnacle of Toronto high-end living, from Yorkville fashion boutiques to Old Oakville lakeside estates.",
+      "topNeighborhoodIds": [
+        "yorkville",
+        "old-oakville",
+        "bronte-harbour",
+        "ossington-trinity"
+      ],
+      "highlights": [
+        "Haute couture retail and Michelin dining",
+        "Historic architectural estates",
+        "5-star hotel service condo residences"
+      ],
+      "faqs": [
+        {
+          "question": "What is the most expensive neighborhood in Toronto?",
+          "answer": "Bloor-Yorkville and Bridal Path / Post Road represent the peak of luxury real estate in Toronto."
+        }
+      ]
+    },
+    {
+      "slug": "best-toronto-neighborhoods-for-foodies",
+      "title": "Best Toronto Neighborhoods for Culinary Lovers & Foodies",
+      "persona": "Culinary Devotees",
+      "description": "Indulge in Toronto’s world-renowned food scene: Michelin-starred restaurants, authentic international eats, and artisanal bakeries.",
+      "topNeighborhoodIds": [
+        "ossington-trinity",
+        "the-danforth",
+        "willowdale",
+        "king-west"
+      ],
+      "highlights": [
+        "Michelin Guide recognized eateries",
+        "Diverse multicultural dining corridors",
+        "Farmers markets and specialty food shops"
+      ],
+      "faqs": [
+        {
+          "question": "Which Toronto street has the best restaurants?",
+          "answer": "Ossington Avenue was named one of the top culinary streets in North America, featuring top-tier dining and cocktail bars."
+        }
+      ]
+    },
+    {
+      "slug": "top-gta-neighborhoods-for-seniors-and-retirees",
+      "title": "Best GTA Neighborhoods for Seniors & Downsizers",
+      "persona": "Retirees & Downsizers",
+      "description": "Peaceful, safe, and accessible neighborhoods with top medical facilities, cultural amenities, and quiet harbors for retirees.",
+      "topNeighborhoodIds": [
+        "old-oakville",
+        "bronte-harbour",
+        "unionville",
+        "richmond-hill-heritage"
+      ],
+      "highlights": [
+        "Walkable harbour boardwalks",
+        "Proximity to top hospitals and healthcare centers",
+        "Serene quiet neighborhoods with low traffic"
+      ],
+      "faqs": [
+        {
+          "question": "Where is the best place to retire in the GTA?",
+          "answer": "Old Oakville and Bronte Harbour offer the ideal coastal, safe, and medical-rich environment for retirees."
+        }
+      ]
+    },
+    {
+      "slug": "best-gta-suburbs-with-fast-go-transit-to-downtown",
+      "title": "Best GTA Suburbs with Sub-30 Minute GO Transit to Union",
+      "persona": "Suburban Commuters",
+      "description": "Enjoy suburban lot sizes while maintaining a lightning-fast train commute to downtown Toronto Union Station.",
+      "topNeighborhoodIds": [
+        "port-credit",
+        "mimico-waterfront",
+        "downtown-brampton",
+        "streetsville"
+      ],
+      "highlights": [
+        "Express GO Train service under 30 minutes to Union",
+        "On-site station parking and bike lockers",
+        "Charming historic main streets"
+      ],
+      "faqs": [
+        {
+          "question": "Which GO Train line is fastest into Toronto?",
+          "answer": "Lakeshore West line (Port Credit / Mimico) provides 15 to 25 minute express service into Union Station."
+        }
+      ]
+    },
+    {
+      "slug": "toronto-missing-middle-housing-neighborhoods",
+      "title": "Best Neighborhoods for \"Missing Middle\" Housing in Toronto",
+      "persona": "Urban Upsizers & Investors",
+      "description": "Discover neighborhoods rich in laneway suites, stacked townhomes, and low-rise multiplexes for flexible urban family living.",
+      "topNeighborhoodIds": [
+        "leslieville",
+        "roncesvalles",
+        "the-danforth",
+        "high-park"
+      ],
+      "highlights": [
+        "Laneway & garden suite development potential",
+        "As-of-right multiplex zoning benefits",
+        "Ground-floor access with urban proximity"
+      ],
+      "faqs": [
+        {
+          "question": "What is missing middle housing?",
+          "answer": "Multi-unit housing types such as duplexes, triplexes, townhomes, and laneway suites that bridge the gap between single-family homes and high-rise condos."
+        }
+      ]
+    },
+    {
+      "slug": "best-toronto-neighborhoods-for-students",
+      "title": "Best Toronto & GTA Neighborhoods for University Students",
+      "persona": "University Students",
+      "description": "The top rental pockets for U of T, TMU, York University, and Sheridan students with budget groceries and fast subway access.",
+      "topNeighborhoodIds": [
+        "downtown-toronto",
+        "willowdale",
+        "vaughan-vmc",
+        "cityplace"
+      ],
+      "highlights": [
+        "Direct subway access to U of T, TMU, and York University",
+        "Budget grocery stores and affordable dining",
+        "High concentration of student rentals"
+      ],
+      "faqs": [
+        {
+          "question": "Where should York University students live?",
+          "answer": "Vaughan Metropolitan Centre and Willowdale (Yonge St) offer direct Line 1 subway access straight into York University campus."
+        }
+      ]
+    },
+    {
+      "slug": "top-walkable-suburban-villages-in-gta",
+      "title": "Top Walkable \"Villages in the City\" across GTA",
+      "persona": "Suburban Village Lovers",
+      "description": "Charming historic main streets nestled inside modern GTA municipalities: stone architecture, river trails, and boutique shops.",
+      "topNeighborhoodIds": [
+        "unionville",
+        "streetsville",
+        "port-credit",
+        "old-oakville"
+      ],
+      "highlights": [
+        "19th-century historic architecture",
+        "Credit River and Toogood Pond natural scenery",
+        "Local farmers markets and festivals"
+      ],
+      "faqs": [
+        {
+          "question": "What is a \"Village in the City\" in the GTA?",
+          "answer": "Historic towns like Streetsville, Unionville, and Port Credit that maintain their independent historic charm while being integrated into GTA transit networks."
+        }
+      ]
+    },
+    {
+      "slug": "gta-neighborhoods-near-ontario-line-and-lrt",
+      "title": "GTA Neighborhoods Next to New Ontario Line & LRT Extensions",
+      "persona": "Transit-Oriented Investors",
+      "description": "Future-proof your real estate move. The neighborhoods benefiting most from the Ontario Line, Eglinton Crosstown, and Hazel McCallion LRT.",
+      "topNeighborhoodIds": [
+        "leslieville",
+        "port-credit",
+        "square-one",
+        "vaughan-vmc"
+      ],
+      "highlights": [
+        "Massive infrastructure capital investment",
+        "High projected capital appreciation curve",
+        "Enhanced future transit accessibility"
+      ],
+      "faqs": [
+        {
+          "question": "When will the Ontario Line open?",
+          "answer": "The Ontario Line is projected for completion around 2031, connecting Exhibition to Science Centre with 15 key stations."
+        }
+      ]
+    },
+    {
+      "slug": "best-toronto-neighborhoods-for-nightlife-and-dining",
+      "title": "Best Toronto Neighborhoods for Nightlife, Bars & Dining",
+      "persona": "Nightlife & Social Seekers",
+      "description": "Experience Toronto after dark: cocktail lounges, rooftop bars, late-night eateries, and live music venues.",
+      "topNeighborhoodIds": [
+        "king-west",
+        "ossington-trinity",
+        "yorkville",
+        "downtown-toronto"
+      ],
+      "highlights": [
+        "Late-night cocktail lounges and rooftop venues",
+        "Live music and comedy clubs",
+        "Walkable late-night food options"
+      ],
+      "faqs": [
+        {
+          "question": "What is Toronto’s main nightlife strip?",
+          "answer": "King Street West and Ossington Avenue are Toronto’s premier nightlife and cocktail corridors."
+        }
+      ]
+    },
+    {
+      "slug": "top-gta-neighborhoods-for-investment-and-resale-value",
+      "title": "Top GTA Neighborhoods for Real Estate Resale Value (2026)",
+      "persona": "Property Investors",
+      "description": "Neighborhoods demonstrating strong historical price retention, low vacancy rates, and high equity appreciation potential.",
+      "topNeighborhoodIds": [
+        "leslieville",
+        "high-park",
+        "unionville",
+        "port-credit"
+      ],
+      "highlights": [
+        "Consistent year-over-year equity growth",
+        "Low inventory turnover and high end-user demand",
+        "Proximity to major employment hubs"
+      ],
+      "faqs": [
+        {
+          "question": "Which Toronto property type holds value best?",
+          "answer": "Freehold semi-detached homes and authentic hard lofts in transit-connected neighborhoods show the highest long-term price resilience."
+        }
+      ]
+    }
+  ],
+  "comparisonPairs": [
+    "junction-vs-leslieville",
+    "king-west-vs-liberty-village",
+    "waterfront-vs-cityplace",
+    "yorkville-vs-annex",
+    "roncesvalles-vs-high-park",
+    "danforth-vs-the-beaches",
+    "yonge-eglinton-vs-davisville",
+    "port-credit-vs-bronte-harbour",
+    "unionville-vs-cornell",
+    "willowdale-vs-vaughan-vmc",
+    "mimico-waterfront-vs-port-credit",
+    "leslieville-vs-the-beaches",
+    "downtown-toronto-vs-yorkville",
+    "liberty-village-vs-ossington-trinity",
+    "streetsville-vs-port-credit",
+    "downtown-brampton-vs-square-one",
+    "old-oakville-vs-bronte-harbour",
+    "richmond-hill-heritage-vs-unionville",
+    "scarborough-bluffs-vs-the-beaches",
+    "vaughan-vmc-vs-square-one",
+    "ossington-trinity-vs-roncesvalles",
+    "king-west-vs-downtown-toronto",
+    "willowdale-vs-richmond-hill-heritage",
+    "cityplace-vs-liberty-village",
+    "high-park-vs-roncesvalles",
+    "leslieville-vs-ossington-trinity",
+    "junction-vs-roncesvalles",
+    "yorkville-vs-king-west",
+    "waterfront-vs-mimico-waterfront",
+    "port-credit-vs-square-one",
+    "unionville-vs-willowdale",
+    "downtown-toronto-vs-liberty-village",
+    "the-beaches-vs-port-credit",
+    "old-oakville-vs-port-credit",
+    "vaughan-vmc-vs-willowdale",
+    "cornell-vs-richmond-hill-heritage",
+    "scarborough-bluffs-vs-leslieville",
+    "downtown-brampton-vs-streetsville",
+    "bronte-harbour-vs-port-credit",
+    "high-park-vs-the-beaches",
+    "king-west-vs-ossington-trinity",
+    "the-danforth-vs-leslieville",
+    "downtown-toronto-vs-willowdale",
+    "port-credit-vs-old-oakville",
+    "yorkville-vs-leslieville",
+    "liberty-village-vs-waterfront",
+    "mimico-waterfront-vs-high-park",
+    "streetsville-vs-square-one",
+    "vaughan-vmc-vs-richmond-hill-heritage",
+    "cornell-vs-unionville",
+    "scarborough-bluffs-vs-port-credit",
+    "bronte-harbour-vs-old-oakville",
+    "high-park-vs-junction",
+    "king-west-vs-yorkville",
+    "the-danforth-vs-the-beaches"
+  ]
+}

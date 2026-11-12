@@ -76,7 +76,18 @@ export default function PrivacyPolicy({ setView, navigateTo }) {
           </section>
 
           <section>
-            <h2>7. Contact Us</h2>
+            <h2>7. HomeVibes AI &amp; MCP Connector (Claude / ChatGPT Integration)</h2>
+            <p>
+              HomeVibes provides an official, read-only Model Context Protocol (MCP) server endpoint (<code>https://homevibes.app/api/mcp</code>) for integration with AI assistants such as Claude and ChatGPT.
+            </p>
+            <ul>
+              <li><strong>Read-Only &amp; Authless:</strong> Our v1 MCP Connector requires no user authentication and exposes strictly read-only neighborhood, market intelligence, and editorial insight queries.</li>
+              <li><strong>No Personal Data Storage:</strong> Search parameters sent by your AI client (such as commute destination, lifestyle amenity weights, or budget range) are processed transiently in memory to compute neighborhood scores and are never stored as personally identifiable profiles or sold to third parties.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>8. Contact Us</h2>
             <p>
               If you have any questions, concerns, or requests regarding this Privacy Policy or the treatment of your data, please contact our Data Privacy Officer at:
             </p>

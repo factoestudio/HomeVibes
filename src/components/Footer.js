@@ -37,6 +37,14 @@ export default function Footer({ setView, navigateTo }) {
           </a>
           <span className="footer-divider">|</span>
           <a 
+            href="/connect"
+            className="footer-link-btn" 
+            onClick={(e) => { e.preventDefault(); handleNav('/connect', 'connect'); }}
+          >
+            AI Connector (MCP)
+          </a>
+          <span className="footer-divider">|</span>
+          <a 
             href="/contact"
             className="footer-link-btn highlight-link" 
             onClick={(e) => { e.preventDefault(); handleNav('/contact', 'contact'); }}

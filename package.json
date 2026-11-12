@@ -21,7 +21,8 @@
     "@vercel/speed-insights": "^1.0.12"
   },
   "scripts": {
-    "prebuild": "node scripts/generate-sitemap.js && node scripts/generate-rss.js",
+    "mcp:bundle": "node scripts/bundle-mcp-data.js",
+    "prebuild": "node scripts/bundle-mcp-data.js && node scripts/generate-sitemap.js && node scripts/generate-rss.js",
     "start": "react-scripts start",
     "build": "CI=false react-scripts build",
     "test": "react-scripts test",

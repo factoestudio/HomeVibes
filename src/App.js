@@ -6,6 +6,7 @@ import NeighborhoodDetails from './components/NeighborhoodDetails';
 import Footer from './components/Footer';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import ContactB2B from './components/ContactB2B';
+import ConnectMCP from './components/ConnectMCP';
 import LandingPage from './components/LandingPage';
 import Blog from './components/Blog';
 import AuthModal from './components/AuthModal';
@@ -196,6 +197,8 @@ export default function App() {
       setView('privacy');
     } else if (parts[0] === 'contact') {
       setView('contact');
+    } else if (parts[0] === 'connect') {
+      setView('connect');
     } else if (parts[0] === 'quiz') {
       setView('quiz');
     } else if (parts[0] === 'results') {
@@ -239,6 +242,8 @@ export default function App() {
       setView('privacy');
     } else if (path === '/contact' || path === '/contact/') {
       setView('contact');
+    } else if (path === '/connect' || path === '/connect/') {
+      setView('connect');
     } else if (path === '/quiz' || path === '/quiz/') {
       setView('quiz');
     } else if (path === '/results' || path === '/results/') {
@@ -605,6 +610,8 @@ export default function App() {
             <PrivacyPolicy setView={setView} navigateTo={navigateTo} />
         ) : view === 'contact' ? (
             <ContactB2B setView={setView} navigateTo={navigateTo} />
+        ) : view === 'connect' ? (
+            <ConnectMCP setView={setView} navigateTo={navigateTo} />
           ) : (
             <div className="results-dashboard-wrapper">
               <div className="results-layout animate-fade-in">
