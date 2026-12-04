@@ -28,10 +28,39 @@
                 "get_neighborhood",
                 "compare_neighborhoods",
                 "get_market_stats",
-                "search_insights"
+                "search_insights",
+                "get_location_vibes"
               ]
             },
             "description": "Which HomeVibes tool to run."
+          },
+          {
+            "name": "lat",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "number" },
+            "description": "WGS84 latitude for get_location_vibes."
+          },
+          {
+            "name": "lng",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "number" },
+            "description": "WGS84 longitude for get_location_vibes."
+          },
+          {
+            "name": "address",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "GTA street address or landmark for get_location_vibes."
+          },
+          {
+            "name": "cellId",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" },
+            "description": "Canonical GTA 500m grid cell ID (e.g. GTA_C126_R081) for get_location_vibes."
           },
           {
             "name": "neighborhood",

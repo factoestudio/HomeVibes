@@ -25,6 +25,47 @@ function stripMarkdownAndHtml(text = '') {
     .trim();
 }
 
+function syncGtaGridBundles(outDir) {
+  const candidateDbDirs = [
+    process.env.GTA_VIBE_DB_DIR,
+    'g:\\My Drive\\_HomeVibes\\gta_vibe_pipeline\\data\\db',
+    path.resolve(__dirname, '../../../_HomeVibes/gta_vibe_pipeline/data/db')
+  ].filter(Boolean);
+
+  const dbDir = candidateDbDirs.find((dir) =>
+    fs.existsSync(path.join(dir, 'gta_grid_compact_export.json'))
+  );
+
+  const gridDest = path.join(outDir, 'gta-vibe-grid.json');
+  const gazDest = path.join(outDir, 'gta-vibe-gazetteer.json');
+
+  if (dbDir) {
+    const gridSrc = path.join(dbDir, 'gta_grid_compact_export.json');
+    const gazSrc = path.join(dbDir, 'gta_gazetteer_compact.json');
+
+    fs.copyFileSync(gridSrc, gridDest);
+    const gridStats = fs.statSync(gridDest);
+    console.log(
+      `✅ Synced GTA 500m grid bundle -> ${gridDest} (${(gridStats.size / (1024 * 1024)).toFixed(2)} MB)`
+    );
+
+    if (fs.existsSync(gazSrc)) {
+      fs.copyFileSync(gazSrc, gazDest);
+      const gazStats = fs.statSync(gazDest);
+      console.log(
+        `✅ Synced GTA compact gazetteer -> ${gazDest} (${(gazStats.size / (1024 * 1024)).toFixed(2)} MB)`
+      );
+    }
+  } else if (fs.existsSync(gridDest)) {
+    const gridStats = fs.statSync(gridDest);
+    console.log(
+      `ℹ️ Using committed GTA 500m grid bundle at ${gridDest} (${(gridStats.size / (1024 * 1024)).toFixed(2)} MB)`
+    );
+  } else {
+    console.warn('⚠️ GTA 500m grid bundle source not found; get_location_vibes will report unavailable.');
+  }
+}
+
 function bundleMcpData() {
   const rootDir = path.resolve(__dirname, '..');
 
@@ -91,8 +132,10 @@ function bundleMcpData() {
   fs.writeFileSync(outPath, JSON.stringify(output, null, 2), 'utf8');
 
   console.log(
-    `✅ HomeVibes MCP data bundle generated at ${outPath} (${neighborhoods.length} neighborhoods, ${ (marketIntelRaw.neighborhoods || []).length } market intel records, ${blogPosts.length} blog posts, ${guides.length} guides)`
+    `✅ HomeVibes MCP data bundle generated at ${outPath} (${neighborhoods.length} neighborhoods, ${(marketIntelRaw.neighborhoods || []).length} market intel records, ${blogPosts.length} blog posts, ${guides.length} guides)`
   );
+
+  syncGtaGridBundles(outDir);
 }
 
 bundleMcpData();

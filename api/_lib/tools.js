@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { getLocationVibes } = require('./gridLookup');
 
 const DOMAIN = 'https://homevibes.app';
 const UTM = '?utm_source=mcp&utm_medium=connector';
@@ -863,6 +864,34 @@ const MCP_TOOLS = [
       },
       required: ['query']
     }
+  },
+  {
+    name: 'get_location_vibes',
+    title: 'Get 500m Grid Square Vibes for Any GTA Address, Coordinates, or Cell ID',
+    description:
+      'Resolves any Greater Toronto Area (GTA) street address, latitude/longitude coordinate pair, or 500m grid cell ID (e.g. GTA_C126_R081) to its pre-computed 500m spatial square with all 12 lifestyle vibe scores (cafes, libraries, grocery_stores, gyms, pubs, dining, parks, transit, schools, shopping, healthcare, arts), POI counts, 8 persona fit scores, local archetype, and nearest HomeVibes neighborhood.',
+    annotations: READ_ONLY_ANNOTATIONS,
+    inputSchema: {
+      type: 'object',
+      properties: {
+        lat: {
+          type: 'number',
+          description: 'WGS84 latitude (e.g., 43.6453). Must be paired with lng.'
+        },
+        lng: {
+          type: 'number',
+          description: 'WGS84 longitude (e.g., -79.3806). Must be paired with lat.'
+        },
+        address: {
+          type: 'string',
+          description: 'GTA street address or landmark (e.g., "Union Station, Toronto", "100 City Centre Dr, Mississauga").'
+        },
+        cellId: {
+          type: 'string',
+          description: 'Canonical 500m GTA grid cell ID (e.g., "GTA_C126_R081").'
+        }
+      }
+    }
   }
 ];
 
@@ -878,6 +907,8 @@ function executeTool(name, args = {}) {
       return getMarketStats(args);
     case 'search_insights':
       return searchInsights(args);
+    case 'get_location_vibes':
+      return getLocationVibes(args, loadBundle().neighborhoods);
     default:
       throw new Error(`Unknown tool: ${name}`);
   }
