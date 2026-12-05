@@ -9,6 +9,7 @@ const staticUrls = [
   { url: '/quiz', priority: '0.9', changefreq: 'weekly' },
   { url: '/results', priority: '0.9', changefreq: 'daily' },
   { url: '/heatmaps', priority: '0.9', changefreq: 'weekly' },
+  { url: '/reports', priority: '0.9', changefreq: 'weekly' },
   { url: '/insights', priority: '0.9', changefreq: 'daily' },
   { url: '/creators-notes', priority: '0.8', changefreq: 'monthly' },
   { url: '/connect', priority: '0.8', changefreq: 'weekly' },

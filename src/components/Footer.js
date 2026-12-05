@@ -35,6 +35,7 @@ export default function Footer({ setView, navigateTo, theme = 'light' }) {
             <li><a href="/quiz" onClick={(e) => handleNav(e, '/quiz', 'quiz')}>Lifestyle Match Quiz</a></li>
             <li><a href="/results" onClick={(e) => handleNav(e, '/results', 'results')}>Interactive Map</a></li>
             <li><a href="/heatmaps" onClick={(e) => handleNav(e, '/heatmaps', 'heatmaps')}>500m Vibe Heatmaps</a></li>
+            <li><a href="/reports" onClick={(e) => handleNav(e, '/reports', 'reports')}>Sample Custom Reports (10)</a></li>
             <li><a href="/compare/junction-vs-leslieville" onClick={(e) => handleNav(e, '/compare/junction-vs-leslieville', 'compare')}>Neighborhood Comparisons</a></li>
           </ul>
         </div>

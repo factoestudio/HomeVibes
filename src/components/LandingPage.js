@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import trinityBellwoods from '../assets/trinity_bellwoods.jpg';
 import { blogPosts } from '../data/blogPosts';
+import { SAMPLE_REPORTS } from '../data/sampleReportsData';
 import HeatmapAtlas from './HeatmapAtlas';
 
 export default function LandingPage({ onStart, onExplore, navigateTo }) {
@@ -193,6 +194,73 @@ export default function LandingPage({ onStart, onExplore, navigateTo }) {
           </button>
         </div>
         <HeatmapAtlas compact navigateTo={navigateTo} />
+      </section>
+
+      {/* Bespoke Client Urban Analysis Dossiers Showcase */}
+      <section className="hv-section hv-section-bordered">
+        <div className="hv-section-head">
+          <div>
+            <span className="hv-eyebrow">Custom Pre-Investment Urban Analysis</span>
+            <h2 className="hv-h2">See real 5-page dossiers delivered to GTA buyers &amp; investors.</h2>
+          </div>
+          <button
+            type="button"
+            className="hv-btn hv-btn-primary"
+            onClick={() => go('/reports')}
+          >
+            Browse All 10 Sample Reports &rarr;
+          </button>
+        </div>
+
+        <div className="hv-reports-grid">
+          {SAMPLE_REPORTS.filter((r) => r.featured).map((report) => (
+            <article key={report.id} className="hv-report-card">
+              <a
+                href={report.pdfUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hv-report-thumb-wrap"
+                aria-label={`Preview ${report.client} PDF report`}
+              >
+                <img
+                  src={report.thumbUrl}
+                  alt={`${report.client} — ${report.archetype} report cover`}
+                  className="hv-report-thumb"
+                  loading="lazy"
+                />
+                <span className="hv-report-ref-badge">{report.ref}</span>
+                <span className="hv-report-pages-badge">{report.pages} pages · PDF</span>
+              </a>
+              <div className="hv-report-body">
+                <div className="hv-report-region">{report.region}</div>
+                <h3 className="hv-report-title">{report.archetype}</h3>
+                <div className="hv-report-match-box">
+                  <span className="hv-report-match-label">#1 Vibe Match</span>
+                  <span className="hv-report-match-name">{report.topMatch}</span>
+                </div>
+                <div className="hv-report-actions">
+                  <a
+                    href={report.pdfUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hv-btn hv-btn-secondary"
+                    style={{ flex: 1, minBlockSize: '2.3rem', fontSize: '0.84rem' }}
+                  >
+                    Preview PDF
+                  </a>
+                  <button
+                    type="button"
+                    className="hv-btn hv-btn-ghost"
+                    style={{ minBlockSize: '2.3rem', fontSize: '0.84rem' }}
+                    onClick={() => go('/reports')}
+                  >
+                    All 10 &rarr;
+                  </button>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
       </section>
 
       {/* 3-Step Methodology */}

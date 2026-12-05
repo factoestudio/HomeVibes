@@ -9,6 +9,7 @@ import ContactB2B from './components/ContactB2B';
 import ConnectMCP from './components/ConnectMCP';
 import HeatmapAtlas from './components/HeatmapAtlas';
 import CreatorsNotes from './components/CreatorsNotes';
+import SampleReports from './components/SampleReports';
 import LandingPage from './components/LandingPage';
 import Blog from './components/Blog';
 import AuthModal from './components/AuthModal';
@@ -226,6 +227,8 @@ export default function App() {
       setActiveHeatmapVibe(parts[1] || 'cafes');
     } else if (parts[0] === 'creators-notes') {
       setView('creators');
+    } else if (parts[0] === 'reports') {
+      setView('reports');
     } else if (parts[0] === 'quiz') {
       setView('quiz');
     } else if (parts[0] === 'results') {
@@ -280,6 +283,8 @@ export default function App() {
       setActiveHeatmapVibe(vibeSlug || 'cafes');
     } else if (path === '/creators-notes' || path === '/creators-notes/') {
       setView('creators');
+    } else if (path === '/reports' || path === '/reports/') {
+      setView('reports');
     } else if (path === '/quiz' || path === '/quiz/') {
       setView('quiz');
     } else if (path === '/results' || path === '/results/') {
@@ -615,6 +620,7 @@ export default function App() {
           <nav className="hv-nav" aria-label="Primary">
             <a href="/results" className={`hv-nav-link ${view === 'results' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/results'); }}>Explore Map</a>
             <a href="/heatmaps" className={`hv-nav-link ${view === 'heatmaps' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/heatmaps'); }}>Vibe Heatmaps</a>
+            <a href="/reports" className={`hv-nav-link ${view === 'reports' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/reports'); }}>Sample Reports</a>
             <a href="/insights" className={`hv-nav-link ${view === 'blog' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/insights'); }}>Insights</a>
             <a href="/creators-notes" className={`hv-nav-link ${view === 'creators' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/creators-notes'); }}>Creators&rsquo; Notes</a>
             <a href="/connect" className={`hv-nav-link ${view === 'connect' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/connect'); }}>AI Connector</a>
@@ -674,6 +680,8 @@ export default function App() {
             <HeatmapAtlas activeVibe={activeHeatmapVibe} navigateTo={navigateTo} />
         ) : view === 'creators' ? (
             <CreatorsNotes navigateTo={navigateTo} />
+        ) : view === 'reports' ? (
+            <SampleReports navigateTo={navigateTo} />
           ) : (
             <div className="results-dashboard-wrapper">
               <div className="results-layout animate-fade-in">
@@ -808,19 +816,28 @@ export default function App() {
               </div>
             </div>
 
-            {/* Premium Insights Banner */}
+            {/* Premium Insights & Custom Dossier Banner */}
             <div className="premium-insights-banner animate-fade-in card-subglass">
               <div className="insights-content">
-                <h3 className="display-font">GTA Market Insights &amp; Data Reports</h3>
-                <p>Explore historical pricing trends, school district ratings, urban planning reports, and 500m neighborhood spatial profiles.</p>
+                <h3 className="display-font">Want a Bespoke Pre-Investment Urban Analysis?</h3>
+                <p>Inspect 10 real client persona dossiers or commission a custom 5-page GTA spatial report before buying or investing.</p>
               </div>
-              <button
-                type="button"
-                className="hv-btn hv-btn-secondary"
-                onClick={() => navigateTo('/insights')}
-              >
-                Explore Insights &rarr;
-              </button>
+              <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap' }}>
+                <button
+                  type="button"
+                  className="hv-btn hv-btn-primary"
+                  onClick={() => navigateTo('/reports')}
+                >
+                  View Sample Reports &rarr;
+                </button>
+                <button
+                  type="button"
+                  className="hv-btn hv-btn-secondary"
+                  onClick={() => navigateTo('/insights')}
+                >
+                  Market Insights
+                </button>
+              </div>
             </div>
           </div>
         )}

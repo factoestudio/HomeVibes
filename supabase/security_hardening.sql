@@ -38,7 +38,7 @@ WITH CHECK (
   AND (full_name IS NULL OR length(full_name) <= 120)
   AND (company IS NULL OR length(company) <= 120)
   AND (neighborhood IS NULL OR length(neighborhood) <= 120)
-  AND source IN ('b2b_contact_form', 'premium_unlock', 'user_signup_register')
+  AND source IN ('b2b_contact_form', 'premium_unlock', 'user_signup_register', 'custom_report_request')
 );
 
 -- NOTE: No SELECT / UPDATE / DELETE policies are granted to anon or authenticated.
