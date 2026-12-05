@@ -8,6 +8,7 @@ export default function ContactB2B({ setView, navigateTo }) {
     company: '',
     email: '',
     interest: 'lead_membership',
+    website: '', // honeypot bot trap
     submitted: false,
     isSubmitting: false,
     errorMessage: null
@@ -21,14 +22,31 @@ export default function ContactB2B({ setView, navigateTo }) {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    // Honeypot bot check — silently succeed without writing to DB
+    if (formState.website) {
+      setFormState(prev => ({ ...prev, submitted: true }));
+      return;
+    }
+
+    const cleanName = formState.name.trim().slice(0, 120);
+    const cleanCompany = formState.company.trim().slice(0, 120);
+    const cleanEmail = formState.email.trim().toLowerCase().slice(0, 254);
+    const allowedInterests = ['lead_membership', 'developer_data', 'custom_partnership'];
+    const safeInterest = allowedInterests.includes(formState.interest) ? formState.interest : 'lead_membership';
+
+    if (!cleanName || !cleanCompany || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(cleanEmail)) {
+      setFormState(prev => ({ ...prev, errorMessage: 'Please enter a valid name, company, and email address.' }));
+      return;
+    }
+
     setFormState(prev => ({ ...prev, isSubmitting: true, errorMessage: null }));
 
     try {
       const { error } = await supabase.from('contact_leads').insert([{
-        full_name: formState.name,
-        company: formState.company,
-        email: formState.email,
-        interest: formState.interest,
+        full_name: cleanName,
+        company: cleanCompany,
+        email: cleanEmail,
+        interest: safeInterest,
         source: 'b2b_contact_form',
         created_at: new Date().toISOString()
       }]);
@@ -81,6 +99,21 @@ export default function ContactB2B({ setView, navigateTo }) {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="b2b-form">
+                <input
+                  type="text"
+                  name="website"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  value={formState.website}
+                  onChange={(e) => setFormState({ ...formState, website: e.target.value })}
+                  style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
+                />
+                {formState.errorMessage && (
+                  <div style={{ color: 'var(--color-danger)', fontSize: '0.88rem', marginBottom: '0.75rem' }}>
+                    {formState.errorMessage}
+                  </div>
+                )}
                 <div className="form-group">
                   <label>Full Name</label>
                   <input 

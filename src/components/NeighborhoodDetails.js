@@ -45,7 +45,7 @@ const formatCurrencyLabel = (val) => {
 
 
 export default function NeighborhoodDetails({ selectedArea, userPreferences, onClose, isPremiumUnlocked, setIsPremiumUnlocked }) {
-  const [formData, setFormData] = useState({ name: '', email: '', timeline: 'Just browsing' });
+  const [formData, setFormData] = useState({ name: '', email: '', timeline: 'Just browsing', website: '' });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState(null);
   const [showDayInLife, setShowDayInLife] = useState(false);
@@ -59,15 +59,28 @@ export default function NeighborhoodDetails({ selectedArea, userPreferences, onC
 
   const handleUnlockSubmit = async (e) => {
     e.preventDefault();
+    if (formData.website) {
+      setIsPremiumUnlocked(true);
+      return;
+    }
+    const cleanName = formData.name.trim().slice(0, 120);
+    const cleanEmail = formData.email.trim().toLowerCase().slice(0, 254);
+    const allowedTimelines = ['Just browsing', '1-3 months', '3-6 months', '6+ months'];
+    const safeTimeline = allowedTimelines.includes(formData.timeline) ? formData.timeline : 'Just browsing';
+    if (!cleanName || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(cleanEmail)) {
+      setSubmitError('Please enter a valid name and email address.');
+      return;
+    }
+
     setIsSubmitting(true);
     setSubmitError(null);
     try {
       const { error } = await supabase.from('contact_leads').insert([{
-        full_name: formData.name,
-        email: formData.email,
-        timeline: formData.timeline,
+        full_name: cleanName,
+        email: cleanEmail,
+        timeline: safeTimeline,
         source: 'premium_unlock',
-        neighborhood: selectedArea?.name,
+        neighborhood: String(selectedArea?.name || '').slice(0, 120),
         created_at: new Date().toISOString()
       }]);
       if (error) throw error;
@@ -578,8 +591,18 @@ export default function NeighborhoodDetails({ selectedArea, userPreferences, onC
           <h3 className="display-font premium-unlock-title">Connect with a Local Specialist</h3>
           <p className="premium-unlock-desc">Unlock deep lifestyle analytics for {selectedArea.name} and let our VIP concierges curate a bespoke list of off-market homes tailored to your vibe.</p>
           <form onSubmit={handleUnlockSubmit} className="lead-form">
-            <input type="text" placeholder="Full Name" required value={formData.name} onChange={e => setFormData({ ...formData, name: e.target.value })} className="luxury-input" />
-            <input type="email" placeholder="Email Address" required value={formData.email} onChange={e => setFormData({ ...formData, email: e.target.value })} className="luxury-input" />
+            <input
+              type="text"
+              name="website"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              value={formData.website}
+              onChange={e => setFormData({ ...formData, website: e.target.value })}
+              style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
+            />
+            <input type="text" placeholder="Full Name" maxLength={120} required value={formData.name} onChange={e => setFormData({ ...formData, name: e.target.value })} className="luxury-input" />
+            <input type="email" placeholder="Email Address" maxLength={254} required value={formData.email} onChange={e => setFormData({ ...formData, email: e.target.value })} className="luxury-input" />
             <select required value={formData.timeline} onChange={e => setFormData({ ...formData, timeline: e.target.value })} className="luxury-select timeline-select">
               <option value="Just browsing">Just browsing</option>
               <option value="1-3 months">Looking to move in 1-3 months</option>

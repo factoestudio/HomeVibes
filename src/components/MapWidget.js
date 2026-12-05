@@ -16,6 +16,14 @@ const LIGHT_REF_TILES = 'https://server.arcgisonline.com/ArcGIS/rest/services/Ca
 const DARK_BASE_TILES = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}';
 const DARK_REF_TILES = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}';
 
+const escapeHtml = (str) =>
+  String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+
 // Helper to generate mathematical Bezier curves (flight paths)
 const generateBezierPoints = (startLat, startLng, endLat, endLng) => {
   const points = [];
@@ -357,7 +365,7 @@ export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelec
         marker.bindTooltip(
           `<div class="luxury-tooltip">
             <strong style="color: var(--accent-primary);">Anchor Location</strong><br/>
-            ${loc.address}
+            ${escapeHtml(loc.address)}
           </div>`,
           { direction: 'top', offset: [0, -12], opacity: 0.95 }
         );
@@ -408,7 +416,7 @@ export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelec
               });
 
               const marker = L.marker([poi.lat, poi.lon], { icon: poiIcon }).addTo(map);
-              marker.bindTooltip(`<div class="luxury-tooltip"><strong>${name}</strong></div>`, { direction: 'top', offset: [0, -10], opacity: 0.95 });
+              marker.bindTooltip(`<div class="luxury-tooltip"><strong>${escapeHtml(name)}</strong></div>`, { direction: 'top', offset: [0, -10], opacity: 0.95 });
               extraMarkersRef.current[`poi-${Date.now()}-${idx}`] = marker;
             });
           }

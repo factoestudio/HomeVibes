@@ -12,12 +12,19 @@ export default function AuthModal({ onClose }) {
 
   const handleAuth = async (e) => {
     e.preventDefault();
-    if (!email || !email.includes('@')) {
+    const cleanEmail = email.trim().toLowerCase();
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if (!emailRegex.test(cleanEmail) || cleanEmail.length > 254) {
       setError('Please enter a valid email address');
       return;
     }
-    if (password.length < 6) {
-      setError('Password must be at least 6 characters');
+    if (!isLogin) {
+      if (password.length < 8 || !/[A-Za-z]/.test(password) || !/[0-9]/.test(password)) {
+        setError('Password must be at least 8 characters and include a letter and a number');
+        return;
+      }
+    } else if (password.length < 6) {
+      setError('Please enter your password');
       return;
     }
 
@@ -25,34 +32,16 @@ export default function AuthModal({ onClose }) {
     setError(null);
     setMessage(null);
 
-    // 🎯 CRITICAL LEAD CAPTURE: Always capture lead email to contact_leads table
-    try {
-      await supabase.from('contact_leads').insert([{
-        email: email.trim(),
-        source: isLogin ? 'user_login_attempt' : 'user_signup_register',
-        created_at: new Date().toISOString()
-      }]);
-    } catch (leadErr) {
-      console.warn('Lead capture fallback:', leadErr);
-    }
-
-    // Backup to LocalStorage so no lead is ever lost
-    try {
-      const existing = JSON.parse(localStorage.getItem('hv_captured_leads') || '[]');
-      existing.push({ email: email.trim(), action: isLogin ? 'login' : 'signup', timestamp: new Date().toISOString() });
-      localStorage.setItem('hv_captured_leads', JSON.stringify(existing));
-    } catch (e) {}
-
     try {
       if (isLogin) {
-        const { data, error: signInError } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
+        const { data, error: signInError } = await supabase.auth.signInWithPassword({ email: cleanEmail, password });
         if (signInError) throw signInError;
         if (data?.session) {
           onClose();
         }
       } else {
-        const { data, error: signUpError } = await supabase.auth.signUp({ 
-          email: email.trim(), 
+        const { data, error: signUpError } = await supabase.auth.signUp({
+          email: cleanEmail,
           password,
           options: {
             emailRedirectTo: window.location.origin

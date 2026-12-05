@@ -13,15 +13,17 @@
 
 # misc
 .DS_Store
+# secrets & environment files
+.env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 .env*.local
-
-
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
+*.pem
+*.key
 client_secret_*.json
+
+# scratch / diagnostic artifacts
+scratch/
+supabase_test_results.json

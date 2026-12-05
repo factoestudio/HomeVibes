@@ -4,11 +4,11 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const handler = require('../api/mcp.js');
 
-function invoke(method, body = null, query = {}) {
+function invoke(method, body = null, query = {}, headers = {}) {
   return new Promise((resolve) => {
     const req = {
       method,
-      headers: { 'content-type': 'application/json', accept: 'application/json' },
+      headers: { 'content-type': 'application/json', accept: 'application/json', ...headers },
       body,
       query
     };
@@ -91,6 +91,16 @@ async function main() {
   });
   assert.equal(oobRes.body.result.structuredContent.inBounds, false);
   assert.equal(oobRes.body.result.structuredContent.cell, null);
+
+  // 4. Verify Streamable HTTP GET SSE returns 405 Method Not Allowed (stateless server)
+  const sseRes = await invoke('GET', null, {}, { accept: 'text/event-stream' });
+  assert.equal(sseRes.statusCode, 405);
+  assert.equal(sseRes.headers.allow, 'POST, OPTIONS, DELETE');
+  assert.equal(sseRes.body.error.code, -32000);
+
+  const discoveryRes = await invoke('GET', null, {}, { accept: 'application/json' });
+  assert.equal(discoveryRes.statusCode, 200);
+  assert.equal(discoveryRes.body.status, 'ok');
 
   console.log('✅ All HomeVibes MCP 500m GTA grid integration checks passed!');
 }
