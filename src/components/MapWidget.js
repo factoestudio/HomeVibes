@@ -11,8 +11,10 @@ const getMarkerColor = (score) => {
   return '#64748B'; // Moderate (Cool Slate)
 };
 
-const LIGHT_TILES = 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
-const DARK_TILES = 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png';
+const LIGHT_BASE_TILES = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}';
+const LIGHT_REF_TILES = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}';
+const DARK_BASE_TILES = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}';
+const DARK_REF_TILES = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}';
 
 // Helper to generate mathematical Bezier curves (flight paths)
 const generateBezierPoints = (startLat, startLng, endLat, endLng) => {
@@ -139,13 +141,18 @@ export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelec
     // Zoom control at top right
     L.control.zoom({ position: 'topright' }).addTo(map);
 
-    // Theme-matched Carto basemap (Positron Light / Dark Matter)
-    const initialUrl = theme === 'dark' ? DARK_TILES : LIGHT_TILES;
-    tileLayerRef.current = L.tileLayer(initialUrl, {
-      maxZoom: 19,
-      subdomains: 'abcd',
-      attribution: '&copy; OpenStreetMap &copy; CARTO'
-    }).addTo(map);
+    // Theme-matched Esri monochrome architectural basemap (Light Gray / Dark Gray + Reference labels)
+    const isDark = theme === 'dark';
+    tileLayerRef.current = L.layerGroup([
+      L.tileLayer(isDark ? DARK_BASE_TILES : LIGHT_BASE_TILES, {
+        maxZoom: 16,
+        attribution: 'Tiles &copy; Esri'
+      }),
+      L.tileLayer(isDark ? DARK_REF_TILES : LIGHT_REF_TILES, {
+        maxZoom: 16,
+        pane: 'overlayPane'
+      })
+    ]).addTo(map);
 
     mapRef.current = map;
 
@@ -175,11 +182,17 @@ export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelec
     if (tileLayerRef.current) {
       map.removeLayer(tileLayerRef.current);
     }
-    tileLayerRef.current = L.tileLayer(theme === 'dark' ? DARK_TILES : LIGHT_TILES, {
-      maxZoom: 19,
-      subdomains: 'abcd',
-      attribution: '&copy; OpenStreetMap &copy; CARTO'
-    }).addTo(map);
+    const isDark = theme === 'dark';
+    tileLayerRef.current = L.layerGroup([
+      L.tileLayer(isDark ? DARK_BASE_TILES : LIGHT_BASE_TILES, {
+        maxZoom: 16,
+        attribution: 'Tiles &copy; Esri'
+      }),
+      L.tileLayer(isDark ? DARK_REF_TILES : LIGHT_REF_TILES, {
+        maxZoom: 16,
+        pane: 'overlayPane'
+      })
+    ]).addTo(map);
   }, [theme]);
 
   // Update Markers when neighborhoods data changes
