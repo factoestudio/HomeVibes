@@ -2,33 +2,48 @@ import React, { useEffect, useRef, useState, useCallback } from 'react';
 import SEOHead from './SEOHead';
 
 const VIBE_LIST = [
-  { id: 'cafes', name: 'Cafes & Coffee Culture' },
-  { id: 'libraries', name: 'Libraries & Civic Study' },
-  { id: 'grocery_stores', name: 'Grocery & Daily Markets' },
-  { id: 'gyms', name: 'Gyms & Fitness Studios' },
-  { id: 'pubs', name: 'Pubs & Neighborhood Bars' },
-  { id: 'dining_restaurants', name: 'Dining & Restaurants' },
-  { id: 'parks_nature', name: 'Parks & Ravine Nature' },
-  { id: 'transit_access', name: 'Transit & Rapid Rail' },
-  { id: 'schools_family', name: 'Schools & Family Life' },
-  { id: 'shopping_retail', name: 'Shopping & Retail Strips' },
-  { id: 'healthcare_wellness', name: 'Healthcare & Wellness' },
-  { id: 'arts_culture', name: 'Arts & Cultural Venues' }
+  { id: 'cafes', short: 'Cafes', name: 'Cafes & Coffee Culture' },
+  { id: 'libraries', short: 'Libraries', name: 'Libraries & Civic Study' },
+  { id: 'grocery_stores', short: 'Groceries', name: 'Grocery & Daily Markets' },
+  { id: 'gyms', short: 'Gyms', name: 'Gyms & Fitness Studios' },
+  { id: 'pubs', short: 'Pubs', name: 'Pubs & Neighborhood Bars' },
+  { id: 'dining_restaurants', short: 'Dining', name: 'Dining & Restaurants' },
+  { id: 'parks_nature', short: 'Parks', name: 'Parks & Ravine Nature' },
+  { id: 'transit_access', short: 'Transit', name: 'Transit & Rapid Rail' },
+  { id: 'schools_family', short: 'Schools', name: 'Schools & Family Life' },
+  { id: 'shopping_retail', short: 'Shopping', name: 'Shopping & Retail Strips' },
+  { id: 'healthcare_wellness', short: 'Healthcare', name: 'Healthcare & Wellness' },
+  { id: 'arts_culture', short: 'Arts', name: 'Arts & Cultural Venues' }
 ];
 
 const JURISDICTIONS = ['All', 'Toronto', 'Halton', 'Peel', 'York', 'Durham'];
 
+// Real GTA geographic anchor labels in canonical 500m (col, row) grid space
+const GTA_CITY_LABELS = [
+  { name: 'TORONTO', col: 126, row: 82, major: true },
+  { name: 'MISSISSAUGA', col: 83, row: 69, major: true },
+  { name: 'OAKVILLE', col: 78, row: 36, major: false },
+  { name: 'BURLINGTON', col: 58, row: 11, major: false },
+  { name: 'BRAMPTON', col: 64, row: 90, major: true },
+  { name: 'VAUGHAN', col: 102, row: 115, major: false },
+  { name: 'MARKHAM', col: 136, row: 131, major: true },
+  { name: 'PICKERING', col: 172, row: 124, major: false },
+  { name: 'OSHAWA', col: 207, row: 139, major: true },
+  { name: 'LAKE ONTARIO', col: 150, row: 38, water: true }
+];
+
+// High-contrast modern cartographic ramp (Slate -> Teal -> Emerald -> Amber -> Coral)
 const COLOR_STOPS = [
   [0, [30, 41, 59]],
-  [25, [47, 79, 102]],
-  [50, [38, 77, 62]],
-  [75, [217, 119, 6]],
-  [100, [184, 74, 57]]
+  [25, [13, 148, 136]],
+  [55, [16, 185, 129]],
+  [80, [245, 158, 11]],
+  [100, [244, 63, 94]]
 ];
 
 function scoreToColor(score) {
   const s = Math.max(0, Math.min(100, Number(score) || 0));
-  if (s <= 0.01) return '#18202C';
+  if (s <= 0.01) return '#151E2E';
   for (let i = 1; i < COLOR_STOPS.length; i++) {
     const [s1, c1] = COLOR_STOPS[i - 1];
     const [s2, c2] = COLOR_STOPS[i];
@@ -40,7 +55,7 @@ function scoreToColor(score) {
       return `rgb(${r},${g},${b})`;
     }
   }
-  return '#B84A39';
+  return '#F43F5E';
 }
 
 export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, compact = false }) {
@@ -109,13 +124,13 @@ export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, comp
     if (!canvas || !data) return;
     const ctx = canvas.getContext('2d');
     const w = canvas.clientWidth || 800;
-    const h = canvas.clientHeight || 560;
+    const h = canvas.clientHeight || 540;
     ctx.clearRect(0, 0, w, h);
 
     const { scale, offsetX, offsetY, maxRow } = viewRef.current;
     const vIdx = Math.max(0, data.vibe_keys.indexOf(activeVibe));
     const jurIdx = activeJur === 'All' ? -1 : data.jurisdictions.indexOf(activeJur);
-    const cellPx = Math.max(1.25, scale);
+    const cellPx = Math.max(1.3, scale);
 
     const list = cellsRef.current;
     for (let i = 0; i < list.length; i++) {
@@ -131,13 +146,36 @@ export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, comp
       ctx.fillRect(x, y, Math.ceil(cellPx), Math.ceil(cellPx));
     }
 
+    // Selected square highlight
     if (selectedCell && data.cells[selectedCell.cellId]) {
       const d = data.cells[selectedCell.cellId].d;
       const x = offsetX + d[0] * scale;
       const y = offsetY + (maxRow - d[1]) * scale;
-      ctx.strokeStyle = '#F6F3EC';
+      ctx.strokeStyle = '#FFFFFF';
       ctx.lineWidth = 2;
       ctx.strokeRect(x - 2, y - 2, Math.max(6, cellPx + 4), Math.max(6, cellPx + 4));
+    }
+
+    // On-canvas GTA geographic city & water reference labels
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    for (let i = 0; i < GTA_CITY_LABELS.length; i++) {
+      const lbl = GTA_CITY_LABELS[i];
+      const lx = offsetX + lbl.col * scale;
+      const ly = offsetY + (maxRow - lbl.row) * scale;
+      if (lx < -40 || ly < -20 || lx > w + 40 || ly > h + 20) continue;
+      if (lbl.water) {
+        ctx.font = '600 11px "IBM Plex Mono", monospace';
+        ctx.fillStyle = 'rgba(148, 163, 184, 0.42)';
+        ctx.fillText(lbl.name, lx, ly);
+      } else {
+        ctx.font = lbl.major ? '700 11px "Plus Jakarta Sans", sans-serif' : '600 10px "Plus Jakarta Sans", sans-serif';
+        ctx.fillStyle = 'rgba(9, 13, 22, 0.85)';
+        const tw = ctx.measureText(lbl.name).width;
+        ctx.fillRect(lx - tw / 2 - 4, ly - 8, tw + 8, 16);
+        ctx.fillStyle = lbl.major ? '#F8FAFC' : '#CBD5E1';
+        ctx.fillText(lbl.name, lx, ly);
+      }
     }
   }, [activeVibe, activeJur, selectedCell]);
 
@@ -145,10 +183,10 @@ export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, comp
     const canvas = canvasRef.current;
     if (!canvas) return;
     const w = canvas.clientWidth || 800;
-    const h = canvas.clientHeight || 560;
+    const h = canvas.clientHeight || 540;
     const { maxCol, maxRow } = viewRef.current;
-    const pad = 20;
-    const scale = Math.max(1.0, Math.min((w - pad * 2) / (maxCol + 1), (h - pad * 2) / (maxRow + 1)));
+    const pad = 18;
+    const scale = Math.max(1.1, Math.min((w - pad * 2) / (maxCol + 1), (h - pad * 2) / (maxRow + 1)));
     viewRef.current.scale = scale;
     viewRef.current.offsetX = (w - (maxCol + 1) * scale) / 2;
     viewRef.current.offsetY = (h - (maxRow + 1) * scale) / 2;
@@ -228,7 +266,7 @@ export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, comp
       if (!canvas || !stage) return;
       const rect = stage.getBoundingClientRect();
       const w = Math.max(300, Math.floor(rect.width));
-      const h = compact ? 420 : 560;
+      const h = compact ? 440 : 540;
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       canvas.width = Math.floor(w * dpr);
       canvas.height = Math.floor(h * dpr);
@@ -259,7 +297,7 @@ export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, comp
     if (!data || !data.cells[cid] || !canvas) return;
     const d = data.cells[cid].d;
     const w = canvas.clientWidth || 800;
-    const h = canvas.clientHeight || 560;
+    const h = canvas.clientHeight || 540;
     const nextScale = Math.max(viewRef.current.scale, 8);
     viewRef.current.scale = nextScale;
     viewRef.current.offsetX = w / 2 - d[0] * nextScale;
@@ -315,6 +353,11 @@ export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, comp
 
   const activeMeta = VIBE_LIST.find((v) => v.id === activeVibe) || VIBE_LIST[0];
 
+  const selectVibe = (nextId) => {
+    setActiveVibe(nextId);
+    if (!compact && navigateTo) navigateTo(`/heatmaps/${nextId}`, true);
+  };
+
   return (
     <div className={compact ? '' : 'hv-heatmap-page'}>
       {!compact && (
@@ -337,23 +380,24 @@ export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, comp
         </div>
       )}
 
+      {/* 1-Click Vibe Pill Bar */}
+      <div className="hv-vibe-pillbar" role="tablist" aria-label="Lifestyle vibe layers">
+        {VIBE_LIST.map((v) => (
+          <button
+            key={v.id}
+            type="button"
+            role="tab"
+            aria-selected={activeVibe === v.id}
+            className={`hv-vibe-pill ${activeVibe === v.id ? 'active' : ''}`}
+            onClick={() => selectVibe(v.id)}
+          >
+            {v.short}
+          </button>
+        ))}
+      </div>
+
       <div className="hv-heatmap-bar">
         <div className="hv-heatmap-controls">
-          <select
-            className="hv-select"
-            aria-label="Select vibe layer"
-            value={activeVibe}
-            onChange={(e) => {
-              const next = e.target.value;
-              setActiveVibe(next);
-              if (!compact && navigateTo) navigateTo(`/heatmaps/${next}`, true);
-            }}
-          >
-            {VIBE_LIST.map((v) => (
-              <option key={v.id} value={v.id}>{v.name}</option>
-            ))}
-          </select>
-
           <select
             className="hv-select"
             aria-label="Filter by GTA region"
@@ -378,81 +422,85 @@ export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, comp
         </form>
       </div>
 
-      {errorMsg && <p style={{ color: 'var(--accent-brick)', marginBottom: '1rem' }}>{errorMsg}</p>}
+      {errorMsg && <p style={{ color: 'var(--color-danger)', marginBottom: '1rem' }}>{errorMsg}</p>}
 
       <div className="hv-heatmap-layout">
-        <div className="hv-map-stage" ref={stageRef} style={{ minHeight: compact ? '420px' : '560px' }}>
-          <div className="hv-map-zoom">
-            <button type="button" onClick={() => { viewRef.current.scale = Math.min(28, viewRef.current.scale * 1.35); renderCanvas(); }}>+</button>
-            <button type="button" onClick={() => { viewRef.current.scale = Math.max(1, viewRef.current.scale / 1.35); renderCanvas(); }}>&minus;</button>
-            <button type="button" onClick={() => { fitView(); renderCanvas(); }}>Reset</button>
+        <div className="hv-map-card">
+          <div className="hv-map-stage" ref={stageRef} style={{ minBlockSize: compact ? '440px' : '540px' }}>
+            <div className="hv-map-zoom">
+              <button type="button" onClick={() => { viewRef.current.scale = Math.min(28, viewRef.current.scale * 1.35); renderCanvas(); }} aria-label="Zoom in">+</button>
+              <button type="button" onClick={() => { viewRef.current.scale = Math.max(1, viewRef.current.scale / 1.35); renderCanvas(); }} aria-label="Zoom out">&minus;</button>
+              <button type="button" onClick={() => { fitView(); renderCanvas(); }}>Reset</button>
+            </div>
+
+            <canvas
+              ref={canvasRef}
+              className="hv-map-canvas"
+              style={{ blockSize: compact ? '440px' : '540px' }}
+              onMouseDown={(e) => {
+                dragRef.current = { dragging: true, startX: e.clientX - viewRef.current.offsetX, startY: e.clientY - viewRef.current.offsetY };
+              }}
+              onMouseUp={() => { dragRef.current.dragging = false; }}
+              onMouseLeave={() => { dragRef.current.dragging = false; setTooltip(null); }}
+              onMouseMove={(e) => {
+                if (dragRef.current.dragging) {
+                  viewRef.current.offsetX = e.clientX - dragRef.current.startX;
+                  viewRef.current.offsetY = e.clientY - dragRef.current.startY;
+                  renderCanvas();
+                  return;
+                }
+                const cid = screenToCell(e.clientX, e.clientY);
+                if (cid) {
+                  const info = decodeCell(cid, activeVibe);
+                  const rect = stageRef.current.getBoundingClientRect();
+                  setTooltip({
+                    info,
+                    x: Math.min(rect.width - 230, Math.max(8, e.clientX - rect.left + 12)),
+                    y: Math.min(rect.height - 80, Math.max(8, e.clientY - rect.top + 12))
+                  });
+                } else {
+                  setTooltip(null);
+                }
+              }}
+              onClick={(e) => {
+                const cid = screenToCell(e.clientX, e.clientY);
+                if (cid) setSelectedCell(decodeCell(cid, activeVibe));
+              }}
+              onWheel={(e) => {
+                e.preventDefault();
+                const rect = canvasRef.current.getBoundingClientRect();
+                const mx = e.clientX - rect.left;
+                const my = e.clientY - rect.top;
+                const next = Math.max(1, Math.min(28, viewRef.current.scale * (e.deltaY < 0 ? 1.25 : 0.8)));
+                viewRef.current.offsetX = mx - (mx - viewRef.current.offsetX) * (next / viewRef.current.scale);
+                viewRef.current.offsetY = my - (my - viewRef.current.offsetY) * (next / viewRef.current.scale);
+                viewRef.current.scale = next;
+                renderCanvas();
+              }}
+            />
+
+            {tooltip && (
+              <div className="hv-map-tooltip" style={{ left: tooltip.x, top: tooltip.y }}>
+                <div><strong>{tooltip.info.cellId}</strong> &middot; {tooltip.info.municipality}</div>
+                <div>{activeMeta.name}: <strong>{tooltip.info.score.toFixed(1)}</strong>/100</div>
+              </div>
+            )}
           </div>
 
-          <canvas
-            ref={canvasRef}
-            className="hv-map-canvas"
-            style={{ height: compact ? '420px' : '560px' }}
-            onMouseDown={(e) => {
-              dragRef.current = { dragging: true, startX: e.clientX - viewRef.current.offsetX, startY: e.clientY - viewRef.current.offsetY };
-            }}
-            onMouseUp={() => { dragRef.current.dragging = false; }}
-            onMouseLeave={() => { dragRef.current.dragging = false; setTooltip(null); }}
-            onMouseMove={(e) => {
-              if (dragRef.current.dragging) {
-                viewRef.current.offsetX = e.clientX - dragRef.current.startX;
-                viewRef.current.offsetY = e.clientY - dragRef.current.startY;
-                renderCanvas();
-                return;
-              }
-              const cid = screenToCell(e.clientX, e.clientY);
-              if (cid) {
-                const info = decodeCell(cid, activeVibe);
-                const rect = stageRef.current.getBoundingClientRect();
-                setTooltip({
-                  info,
-                  x: Math.min(rect.width - 230, Math.max(8, e.clientX - rect.left + 12)),
-                  y: Math.min(rect.height - 80, Math.max(8, e.clientY - rect.top + 12))
-                });
-              } else {
-                setTooltip(null);
-              }
-            }}
-            onClick={(e) => {
-              const cid = screenToCell(e.clientX, e.clientY);
-              if (cid) setSelectedCell(decodeCell(cid, activeVibe));
-            }}
-            onWheel={(e) => {
-              e.preventDefault();
-              const rect = canvasRef.current.getBoundingClientRect();
-              const mx = e.clientX - rect.left;
-              const my = e.clientY - rect.top;
-              const next = Math.max(1, Math.min(28, viewRef.current.scale * (e.deltaY < 0 ? 1.25 : 0.8)));
-              viewRef.current.offsetX = mx - (mx - viewRef.current.offsetX) * (next / viewRef.current.scale);
-              viewRef.current.offsetY = my - (my - viewRef.current.offsetY) * (next / viewRef.current.scale);
-              viewRef.current.scale = next;
-              renderCanvas();
-            }}
-          />
-
-          {tooltip && (
-            <div className="hv-map-tooltip" style={{ left: tooltip.x, top: tooltip.y }}>
-              <div><strong>{tooltip.info.cellId}</strong> &middot; {tooltip.info.municipality}</div>
-              <div>{activeMeta.name}: <strong>{tooltip.info.score.toFixed(1)}</strong>/100</div>
-            </div>
-          )}
-
-          <div className="hv-map-legend">
-            <div>{activeMeta.name} (0&ndash;100)</div>
-            <div className="hv-map-legend-bar" />
-            <div style={{ display: 'flex', justifyContent: 'space-between', opacity: 0.75 }}>
-              <span>0</span><span>25</span><span>50</span><span>75</span><span>100</span>
+          {/* Unclipped Legend Footer */}
+          <div className="hv-map-legend-footer">
+            <span>{activeMeta.name}</span>
+            <div className="hv-map-legend-scale">
+              <span>0</span>
+              <div className="hv-map-legend-bar" aria-hidden="true" />
+              <span>100</span>
             </div>
           </div>
         </div>
 
         <aside className="hv-heatmap-panel">
           {searchStatus && (
-            <div className="mono-font" style={{ fontSize: '0.78rem', color: 'var(--accent-brick)' }}>
+            <div className="mono-font" style={{ fontSize: '0.78rem', color: 'var(--accent-primary)' }}>
               {searchStatus}
             </div>
           )}
@@ -463,10 +511,10 @@ export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, comp
               <div>
                 <div className="hv-kv-row"><span>Cell ID</span><strong className="mono-font">{selectedCell.cellId}</strong></div>
                 <div className="hv-kv-row"><span>Municipality</span><strong>{selectedCell.municipality} ({selectedCell.jurisdiction})</strong></div>
-                <div className="hv-kv-row"><span>{activeMeta.name}</span><strong className="mono-font">{selectedCell.score.toFixed(1)} / 100</strong></div>
+                <div className="hv-kv-row"><span>{activeMeta.short} Score</span><strong className="mono-font">{selectedCell.score.toFixed(1)} / 100</strong></div>
                 <div className="hv-kv-row"><span>Matching POIs</span><strong className="mono-font">{selectedCell.poiCount} (Total {selectedCell.totalPois})</strong></div>
                 <div className="hv-kv-row"><span>Top Persona</span><strong className="mono-font">{selectedCell.topPersona}</strong></div>
-                <div className="hv-kv-row"><span>Archetype</span><strong style={{ textAlign: 'right' }}>{selectedCell.archetype}</strong></div>
+                <div className="hv-kv-row"><span>Archetype</span><strong style={{ textAlign: 'end' }}>{selectedCell.archetype}</strong></div>
               </div>
             ) : (
               <p style={{ fontSize: '0.86rem', color: 'var(--ink-secondary)' }}>
@@ -496,7 +544,7 @@ export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, comp
                   onClick={() => focusCell(item.cid)}
                 >
                   <span><strong className="mono-font">{item.cid}</strong> <span style={{ color: 'var(--ink-secondary)' }}>{item.muni}</span></span>
-                  <strong className="mono-font" style={{ color: 'var(--accent-brick)' }}>{item.score.toFixed(1)}</strong>
+                  <strong className="mono-font" style={{ color: 'var(--accent-primary)' }}>{item.score.toFixed(1)}</strong>
                 </div>
               ))}
             </div>

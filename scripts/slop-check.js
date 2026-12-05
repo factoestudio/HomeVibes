@@ -16,7 +16,7 @@ const FORBIDDEN_PATTERNS = [
   { name: 'Neon AI purple hex', regex: /#B05EF1|#D08DF6|#CAA6FB|#7928CA|#FF0080|#8B5CF6/i },
   { name: 'Floating orb markup', regex: /className=["'][^"']*\borb\b/i },
   { name: 'Pulse or float cliché animation', regex: /pulse-glow|float-animation/i },
-  { name: 'Hardcoded dark text on light theme', regex: /#F8FAFC|#CBD5E1/i },
+  { name: 'Vendor webkit scrollbar', regex: /::-webkit-scrollbar/i },
   { name: 'Buzzword revolution badge', regex: /THE REAL ESTATE REVOLUTION/i }
 ];
 

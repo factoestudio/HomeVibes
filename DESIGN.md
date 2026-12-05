@@ -1,31 +1,13 @@
-# HomeVibes Design System (`DESIGN.md`)
+# HomeVibes Modern Web Design System (`DESIGN.md`)
 
-**One-Line Design Read:** An architectural, map-first editorial real estate atlas for discerning urban movers—combining the warmth of Monocle/Kinfolk print journalism with the spatial precision of a 500m cartographic instrument.
+**Standard:** Engineered with [`GoogleChrome/modern-web-guidance`](https://github.com/GoogleChrome/modern-web-guidance) (Chrome / Edge / Firefox / MDN Baseline).  
+**Design Direction:** Precision Spatial Product — crisp alabaster/obsidian surfaces, emerald-teal cartographic accents, native `light-dark()` theming, container-query fluid scaling, and zero legacy CSS workarounds.
 
-## Core Tokens
+## Platform Primitives Enforced
 
-- **Warm Paper Canvas (`--canvas`):** `#F6F3EC`
-- **Elevated Sheet (`--surface`):** `#FFFFFF`
-- **Recessed Paper (`--surface-subtle`):** `#EFECE4`
-- **Charcoal Ink (`--ink-primary`):** `#161B22`
-- **Muted Architectural Ink (`--ink-secondary`):** `#4E5660`
-- **Hairline Grid Border (`--border-hairline`):** `#DDD7CA`
-- **Primary Accent — Toronto Victorian Brick (`--accent-brick`):** `#B84A39` (hover `#993A2B`)
-- **Secondary Accent — Ravine Forest (`--accent-forest`):** `#264D3E`
-- **Tertiary Accent — Lake Ontario Slate (`--accent-slate`):** `#2F4F66`
-- **Map Instrument Frame (`--map-frame`):** `#11161D` *(reserved strictly for Leaflet & 500m HTML5 Canvas maps)*
-
-## Typography
-
-- **Display / Editorial Headlines (`--font-display`):** `'Fraunces', Georgia, serif`
-- **UI & Body Copy (`--font-body`):** `'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif`
-- **Coordinates, Prices, Cell IDs & Match Scores (`--font-mono`):** `'IBM Plex Mono', monospace` with `font-variant-numeric: tabular-nums`
-
-## Anti-AI-Slop Guardrails (Enforced by `scripts/slop-check.js`)
-
-1. **Zero neon purple/violet gradients** (`#B05EF1`, `#D08DF6`, `#7928CA`, `#FF0080`).
-2. **Zero floating background orbs** (`.orb-1`, `.orb-2`) or ambient radial blobs on `body`.
-3. **Zero synthetic animations** (`pulse-glow`, `float-animation`, `platinum-text-glow`).
-4. **Zero decorative glassmorphism** (`backdrop-filter: blur(...)`) on content cards, legal pages, or footers.
-5. **Zero raw emojis as UI icons** — use crisp `1.5px` stroke SVGs from `src/components/SvgIcons.js`.
-6. **Real data only** — display verified figures (`29,574` 500m squares, `63,440` OSM POIs, `12` lifestyle vibes, `5` GTA regions, `55` urban reports).
+1. **Cascade Layers:** `@layer reset, tokens, base, layout, components, utilities;` — no global `*` margin/padding resets, no `!important` specificity wars.
+2. **Native Color Schemes:** `color-scheme: light dark` with `light-dark()` semantic tokens, user Light/Dark toggle, and `@media (forced-colors: active)` system fallbacks.
+3. **Standard Scrollbars:** `scrollbar-width: thin; scrollbar-color: ...` (`0` findings on `npx modern-web-guidance legacy-scan src/`).
+4. **Fluid Typography & Reflow:** `rem`-based `clamp()` scaling (max `<= 2.5×` min for WCAG 1.4.4 200% zoom), `text-wrap: balance` on headings, `text-wrap: pretty` on prose, unitless `line-height`, and `min-block-size` instead of fixed heights on text containers.
+5. **Container Queries & `:has()`:** Components adapt to their own inline size (`container-type: inline-size`) and style interactive cards with `:has(:focus-visible)` and `:not(:last-child)`.
+6. **Color Interpolation:** `color-mix(in oklab, ...)` strictly in `oklab` for neutral/tint mixes.
