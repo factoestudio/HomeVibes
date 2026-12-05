@@ -7,6 +7,8 @@ import Footer from './components/Footer';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import ContactB2B from './components/ContactB2B';
 import ConnectMCP from './components/ConnectMCP';
+import HeatmapAtlas from './components/HeatmapAtlas';
+import CreatorsNotes from './components/CreatorsNotes';
 import LandingPage from './components/LandingPage';
 import Blog from './components/Blog';
 import AuthModal from './components/AuthModal';
@@ -16,9 +18,8 @@ import GuideView from './components/GuideView';
 import PreferencesPanel from './components/PreferencesPanel';
 import { supabase } from './supabaseClient';
 import { UserPreferencesProvider } from './UserPreferencesContext';
-import logoWhite from './assets/logo-white.png';
-import logoPurple from './assets/logo-purple.png';
 import './App.css';
+import './styles/editorial.css';
 
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import { generateDynamicIsochroneZones } from './utils/isochroneGenerator';
@@ -117,6 +118,7 @@ export default function App() {
   const [activeBlogSlug, setActiveBlogSlug] = useState(null);
   const [activeComparePair, setActiveComparePair] = useState(null);
   const [activeGuideSlug, setActiveGuideSlug] = useState(null);
+  const [activeHeatmapVibe, setActiveHeatmapVibe] = useState('cafes');
   const [userPreferences, setUserPreferences] = useState(null);
   const [isPremiumUnlocked, setIsPremiumUnlocked] = useState(false);
   const [selectedArea, setSelectedArea] = useState(null);
@@ -199,6 +201,11 @@ export default function App() {
       setView('contact');
     } else if (parts[0] === 'connect') {
       setView('connect');
+    } else if (parts[0] === 'heatmaps') {
+      setView('heatmaps');
+      setActiveHeatmapVibe(parts[1] || 'cafes');
+    } else if (parts[0] === 'creators-notes') {
+      setView('creators');
     } else if (parts[0] === 'quiz') {
       setView('quiz');
     } else if (parts[0] === 'results') {
@@ -244,6 +251,15 @@ export default function App() {
       setView('contact');
     } else if (path === '/connect' || path === '/connect/') {
       setView('connect');
+    } else if (path === '/heatmaps' || path === '/heatmaps/') {
+      setView('heatmaps');
+      setActiveHeatmapVibe('cafes');
+    } else if (path.startsWith('/heatmaps/')) {
+      const vibeSlug = path.replace('/heatmaps/', '').replace(/\/$/, '');
+      setView('heatmaps');
+      setActiveHeatmapVibe(vibeSlug || 'cafes');
+    } else if (path === '/creators-notes' || path === '/creators-notes/') {
+      setView('creators');
     } else if (path === '/quiz' || path === '/quiz/') {
       setView('quiz');
     } else if (path === '/results' || path === '/results/') {
@@ -564,38 +580,44 @@ export default function App() {
         description={selectedArea ? `Explore ${selectedArea.name} in Toronto: lifestyle vibe match, average rent/buy prices, commute access, and neighborhood amenities.` : 'Discover Toronto neighborhoods tailored to your unique vibe, commute, budget, and lifestyle preferences.'}
         canonicalUrl={`https://homevibes.app${window.location.pathname}`}
       />
-      {/* Navbar Header */}
-      <header className="app-header-nav luxury-header">
-        <div className="logo-wrap" onClick={handleRetakeQuiz}>
-          <img src={logoWhite} alt="HomeVibes" className="brand-logo logo-dark-mode" />
-          <img src={logoPurple} alt="HomeVibes" className="brand-logo logo-light-mode" />
-        </div>
-        <p className="header-desc">Where Your Vibes Match Home</p>
-        <div className="header-right">
-          <button className="btn-header-action luxury-btn-header" style={{ marginRight: '8px' }} onClick={() => navigateTo('/insights')}>
-            Insights
-          </button>
-          {session ? (
-            <button className="btn-header-action luxury-btn-header" style={{ marginRight: '8px' }} onClick={() => supabase.auth.signOut()}>
-              Sign Out
+      {/* Editorial Header */}
+      <header className="hv-header">
+        <div className="hv-header-inner">
+          <a href="/" className="hv-brand" onClick={(e) => { e.preventDefault(); navigateTo('/'); }}>
+            <span className="hv-brand-mark">H</span>
+            <span className="hv-brand-name">HomeVibes</span>
+            <span className="hv-brand-tag">500m Urban Atlas</span>
+          </a>
+
+          <nav className="hv-nav" aria-label="Primary">
+            <a href="/results" className={`hv-nav-link ${view === 'results' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/results'); }}>Explore Map</a>
+            <a href="/heatmaps" className={`hv-nav-link ${view === 'heatmaps' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/heatmaps'); }}>Vibe Heatmaps</a>
+            <a href="/insights" className={`hv-nav-link ${view === 'blog' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/insights'); }}>Insights</a>
+            <a href="/creators-notes" className={`hv-nav-link ${view === 'creators' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/creators-notes'); }}>Creators&rsquo; Notes</a>
+            <a href="/connect" className={`hv-nav-link ${view === 'connect' ? 'active' : ''}`} onClick={(e) => { e.preventDefault(); navigateTo('/connect'); }}>AI Connector</a>
+          </nav>
+
+          <div className="hv-header-actions">
+            {session ? (
+              <button type="button" className="hv-btn hv-btn-ghost" onClick={() => supabase.auth.signOut()}>
+                Sign Out
+              </button>
+            ) : (
+              <button type="button" className="hv-btn hv-btn-ghost" onClick={() => setShowAuthModal(true)}>
+                Sign In
+              </button>
+            )}
+            <button type="button" className="hv-btn hv-btn-primary" onClick={() => navigateTo('/quiz')}>
+              Match Quiz
             </button>
-          ) : (
-            <button className="btn-header-action luxury-btn-header" style={{ marginRight: '8px' }} onClick={() => setShowAuthModal(true)}>
-              Sign In
-            </button>
-          )}
-          {view === 'results' && (
-            <button className="btn-header-action luxury-btn-header" onClick={handleRetakeQuiz}>
-              Reset & Retake Quiz
-            </button>
-          )}
+          </div>
         </div>
       </header>
 
       {/* Main Content Area */}
       <main className={`app-main-content ${view === 'landing' ? 'landing-view-main' : ''}`}>
         {view === 'landing' ? (
-          <LandingPage onStart={() => navigateTo('/quiz')} onExplore={() => navigateTo('/results')} />
+          <LandingPage onStart={() => navigateTo('/quiz')} onExplore={() => navigateTo('/results')} navigateTo={navigateTo} />
         ) : view === 'quiz' ? (
           <div className="quiz-container animate-fade-in">
             <VibeQuiz onComplete={handleQuizComplete} />
@@ -612,6 +634,10 @@ export default function App() {
             <ContactB2B setView={setView} navigateTo={navigateTo} />
         ) : view === 'connect' ? (
             <ConnectMCP setView={setView} navigateTo={navigateTo} />
+        ) : view === 'heatmaps' ? (
+            <HeatmapAtlas activeVibe={activeHeatmapVibe} navigateTo={navigateTo} />
+        ) : view === 'creators' ? (
+            <CreatorsNotes navigateTo={navigateTo} />
           ) : (
             <div className="results-dashboard-wrapper">
               <div className="results-layout animate-fade-in">
@@ -637,7 +663,7 @@ export default function App() {
                       disabled={isSearchingAnchor || !customSearchAddress.trim()}
                       style={{ padding: '0.5rem 0.85rem', fontSize: '0.8rem', whiteSpace: 'nowrap' }}
                     >
-                      {isSearchingAnchor ? 'Searching...' : '🎯 Evaluate Location'}
+                      {isSearchingAnchor ? 'Searching...' : 'Evaluate Location'}
                     </button>
                     <button
                       type="button"
@@ -646,7 +672,7 @@ export default function App() {
                       style={{ padding: '0.5rem 0.85rem', fontSize: '0.8rem', whiteSpace: 'nowrap' }}
                       title="Refine Preferences"
                     >
-                      ⚙️
+                      Filters
                     </button>
                   </form>
                   

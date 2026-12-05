@@ -1,0 +1,829 @@
+/* editorial.css — HomeVibes Editorial Urban Cartography System */
+
+/* ── Global Overrides to Strip Legacy AI-Slop Chrome ─────────────────────── */
+.card-glass,
+.glass-panel,
+.card-subglass,
+.luxury-border,
+.luxury-subcard,
+.luxury-match-card {
+  background-color: var(--surface) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid var(--border-hairline) !important;
+  box-shadow: var(--shadow-card) !important;
+  color: var(--ink-primary) !important;
+}
+
+.card-subglass,
+.luxury-subcard {
+  background-color: var(--surface-subtle) !important;
+}
+
+.luxury-border:hover,
+.luxury-subcard:hover {
+  border-color: var(--border-strong) !important;
+  box-shadow: var(--shadow-card) !important;
+}
+
+.platinum-text-glow,
+.text-gradient,
+.text-gradient-purple {
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  -webkit-text-fill-color: var(--ink-primary) !important;
+  color: var(--ink-primary) !important;
+  text-shadow: none !important;
+}
+
+/* ── Editorial Header ────────────────────────────────────────────────────── */
+.hv-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--canvas);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.hv-header-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.hv-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--ink-primary);
+  cursor: pointer;
+}
+
+.hv-brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background: var(--accent-brick);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: -0.02em;
+}
+
+.hv-brand-name {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+}
+
+.hv-brand-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-left: 1px solid var(--border-hairline);
+  padding-left: 0.75rem;
+}
+
+.hv-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.hv-nav-link {
+  background: none;
+  border: none;
+  padding: 0.35rem 0;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  text-decoration: none;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  letter-spacing: 0;
+  transition: var(--transition-smooth);
+}
+
+.hv-nav-link:hover,
+.hv-nav-link.active {
+  color: var(--ink-primary);
+  border-bottom-color: var(--accent-brick);
+}
+
+.hv-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.hv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+  letter-spacing: 0;
+  text-transform: none;
+  transition: var(--transition-smooth);
+}
+
+.hv-btn-primary {
+  background-color: var(--accent-brick);
+  color: #FFFFFF;
+}
+
+.hv-btn-primary:hover {
+  background-color: var(--accent-brick-hover);
+  transform: translateY(-1px);
+}
+
+.hv-btn-secondary {
+  background-color: var(--surface);
+  color: var(--ink-primary);
+  border-color: var(--border-strong);
+}
+
+.hv-btn-secondary:hover {
+  border-color: var(--ink-primary);
+  background-color: var(--surface-subtle);
+}
+
+.hv-btn-ghost {
+  background: transparent;
+  color: var(--ink-secondary);
+  padding: 0.5rem 0.75rem;
+}
+
+.hv-btn-ghost:hover {
+  color: var(--ink-primary);
+}
+
+/* ── Editorial Landing Page ──────────────────────────────────────────────── */
+.hv-landing {
+  width: 100%;
+  background: var(--canvas);
+  color: var(--ink-primary);
+}
+
+.hv-section {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem;
+}
+
+.hv-section-bordered {
+  border-top: 1px solid var(--border-hairline);
+}
+
+.hv-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-brick);
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+/* Split Asymmetric Hero */
+.hv-hero {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem 3.5rem;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.hv-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4.8vw, 4.1rem);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  color: var(--ink-primary);
+  margin-bottom: 1.5rem;
+}
+
+.hv-hero-title em {
+  font-style: italic;
+  color: var(--accent-brick);
+}
+
+.hv-hero-lead {
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+  max-width: 56ch;
+  margin-bottom: 2rem;
+}
+
+.hv-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 1.75rem;
+}
+
+.hv-hero-note {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--ink-tertiary);
+}
+
+/* Specimen Card (Right Column of Hero) */
+.hv-specimen {
+  background: var(--surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.hv-specimen-photo-wrap {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.hv-specimen-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hv-specimen-coord {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: rgba(22, 27, 34, 0.88);
+  color: #F6F3EC;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 4px 9px;
+  border-radius: 3px;
+  letter-spacing: 0.04em;
+}
+
+.hv-specimen-body {
+  padding: 1.35rem 1.5rem;
+}
+
+.hv-specimen-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.75rem;
+  gap: 1rem;
+}
+
+.hv-specimen-name {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.hv-specimen-score {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-forest);
+  background: var(--accent-forest-soft);
+  padding: 3px 9px;
+  border-radius: 3px;
+}
+
+.hv-specimen-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  padding: 0.75rem 0;
+  margin: 0.85rem 0;
+  gap: 0.5rem;
+}
+
+.hv-specimen-metric-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  color: var(--ink-tertiary);
+  display: block;
+}
+
+.hv-specimen-metric-val {
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.hv-specimen-caption {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+/* Architectural Proof Strip */
+.hv-proof-strip {
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  background: var(--surface);
+}
+
+.hv-proof-grid {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.hv-proof-cell {
+  padding: 1.75rem 1.5rem;
+  border-right: 1px solid var(--border-hairline);
+}
+
+.hv-proof-cell:last-child {
+  border-right: none;
+}
+
+.hv-proof-num {
+  font-family: var(--font-mono);
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  line-height: 1.1;
+  margin-bottom: 0.3rem;
+}
+
+.hv-proof-label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.hv-proof-sub {
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+  margin-top: 0.2rem;
+}
+
+/* Editorial Feature Split & Atlas Preview */
+.hv-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+  margin-bottom: 2.25rem;
+  flex-wrap: wrap;
+}
+
+.hv-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3vw, 2.6rem);
+  font-weight: 600;
+  line-height: 1.12;
+  color: var(--ink-primary);
+  max-width: 24ch;
+}
+
+.hv-lead-sm {
+  font-size: 0.98rem;
+  color: var(--ink-secondary);
+  max-width: 48ch;
+  line-height: 1.6;
+}
+
+.hv-method-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.hv-method-card {
+  background: var(--surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+}
+
+.hv-method-index {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent-brick);
+  margin-bottom: 0.85rem;
+  display: block;
+}
+
+.hv-method-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.65rem;
+  color: var(--ink-primary);
+}
+
+.hv-method-card p {
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+/* Asymmetric Magazine Insights Strip */
+.hv-insights-asymmetric {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 1.5rem;
+}
+
+.hv-insight-lead {
+  background: var(--surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.hv-insight-lead:hover,
+.hv-insight-item:hover {
+  border-color: var(--ink-primary);
+}
+
+.hv-insight-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hv-insight-item {
+  background: var(--surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.5rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.hv-meta-line {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-tertiary);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+/* ── Interactive 500m Heatmap Atlas Page ─────────────────────────────────── */
+.hv-heatmap-page {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  width: 100%;
+}
+
+.hv-heatmap-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.hv-heatmap-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.hv-input,
+.hv-select {
+  background: var(--surface);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+}
+
+.hv-heatmap-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.hv-map-stage {
+  position: relative;
+  background: var(--map-frame);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  min-height: 560px;
+}
+
+.hv-map-canvas {
+  display: block;
+  width: 100%;
+  height: 560px;
+  cursor: grab;
+  touch-action: none;
+}
+
+.hv-map-canvas:active {
+  cursor: grabbing;
+}
+
+.hv-map-zoom {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  gap: 6px;
+  z-index: 10;
+}
+
+.hv-map-zoom button {
+  background: rgba(17, 22, 29, 0.9);
+  color: #F6F3EC;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  padding: 5px 10px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.hv-map-legend {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: rgba(17, 22, 29, 0.92);
+  color: #F6F3EC;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.74rem;
+  font-family: var(--font-mono);
+}
+
+.hv-map-legend-bar {
+  width: 180px;
+  height: 8px;
+  border-radius: 999px;
+  margin: 5px 0 3px;
+  background: linear-gradient(90deg, #1E293B 0%, #2F4F66 25%, #264D3E 50%, #D97706 75%, #B84A39 100%);
+}
+
+.hv-map-tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: rgba(17, 22, 29, 0.95);
+  color: #F6F3EC;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 0.76rem;
+  font-family: var(--font-mono);
+  z-index: 20;
+  max-width: 260px;
+}
+
+.hv-heatmap-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hv-paper-card {
+  background: var(--surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.hv-paper-card h3 {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-tertiary);
+  margin-bottom: 0.75rem;
+}
+
+.hv-kv-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border-hairline);
+  font-size: 0.85rem;
+}
+
+.hv-kv-row:last-child {
+  border-bottom: none;
+}
+
+/* ── Creators' Notes Manifesto Page ──────────────────────────────────────── */
+.hv-manifesto {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 5rem;
+}
+
+.hv-manifesto-header {
+  border-bottom: 1px solid var(--border-hairline);
+  padding-bottom: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.hv-manifesto-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.08;
+  margin-bottom: 1rem;
+  color: var(--ink-primary);
+}
+
+.hv-manifesto-subtitle {
+  font-size: 1.12rem;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+.hv-manifesto-entry {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.hv-manifesto-entry h2 {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 600;
+  margin-bottom: 0.85rem;
+  color: var(--ink-primary);
+}
+
+.hv-manifesto-entry p {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  margin-bottom: 1rem;
+}
+
+.hv-manifesto-placeholder {
+  margin-top: 2rem;
+  padding: 1.75rem;
+  background: var(--surface-subtle);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+/* ── Editorial 4-Column Footer ───────────────────────────────────────────── */
+.hv-footer {
+  background: var(--surface-subtle);
+  border-top: 1px solid var(--border-hairline);
+  margin-top: auto;
+  color: var(--ink-primary);
+}
+
+.hv-footer-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 2.5rem;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.hv-footer-col h4 {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-tertiary);
+  margin-bottom: 0.9rem;
+}
+
+.hv-footer-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.hv-footer-col a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: var(--transition-smooth);
+}
+
+.hv-footer-col a:hover {
+  color: var(--accent-brick);
+}
+
+.hv-footer-bottom {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+  border-top: 1px solid var(--border-hairline);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-tertiary);
+}
+
+/* ── Responsive Breakpoints ──────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .hv-hero,
+  .hv-heatmap-layout,
+  .hv-insights-asymmetric {
+    grid-template-columns: 1fr;
+  }
+  .hv-proof-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hv-proof-cell:nth-child(2) {
+    border-right: none;
+  }
+  .hv-proof-cell:nth-child(1),
+  .hv-proof-cell:nth-child(2) {
+    border-bottom: 1px solid var(--border-hairline);
+  }
+  .hv-method-grid {
+    grid-template-columns: 1fr;
+  }
+  .hv-footer-inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hv-brand-tag {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .hv-header-inner {
+    height: auto;
+    padding: 0.85rem 1rem;
+    flex-wrap: wrap;
+  }
+  .hv-nav {
+    order: 3;
+    width: 100%;
+    gap: 1rem;
+    overflow-x: auto;
+    padding-bottom: 0.25rem;
+  }
+  .hv-proof-grid,
+  .hv-footer-inner {
+    grid-template-columns: 1fr;
+  }
+  .hv-proof-cell {
+    border-right: none;
+    border-bottom: 1px solid var(--border-hairline);
+  }
+  .hv-map-stage,
+  .hv-map-canvas {
+    min-height: 400px;
+    height: 400px;
+  }
+}

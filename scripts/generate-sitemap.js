@@ -6,11 +6,37 @@ const domain = 'https://homevibes.app';
 // 1. Core Static URLs
 const staticUrls = [
   { url: '/', priority: '1.0', changefreq: 'daily' },
+  { url: '/quiz', priority: '0.9', changefreq: 'weekly' },
+  { url: '/results', priority: '0.9', changefreq: 'daily' },
+  { url: '/heatmaps', priority: '0.9', changefreq: 'weekly' },
   { url: '/insights', priority: '0.9', changefreq: 'daily' },
+  { url: '/creators-notes', priority: '0.8', changefreq: 'monthly' },
   { url: '/connect', priority: '0.8', changefreq: 'weekly' },
   { url: '/privacy', priority: '0.3', changefreq: 'monthly' },
   { url: '/contact', priority: '0.5', changefreq: 'monthly' }
 ];
+
+// 1b. Dedicated 500m GTA Vibe Heat Map URLs (12 Taxonomy Vibes)
+const heatmapVibeIds = [
+  'cafes',
+  'libraries',
+  'grocery_stores',
+  'gyms',
+  'pubs',
+  'dining_restaurants',
+  'parks_nature',
+  'transit_access',
+  'schools_family',
+  'shopping_retail',
+  'healthcare_wellness',
+  'arts_culture'
+];
+
+const heatmapUrls = heatmapVibeIds.map(vid => ({
+  url: `/heatmaps/${vid}`,
+  priority: '0.8',
+  changefreq: 'weekly'
+}));
 
 // 2. Programmatic Neighborhood URLs from neighborhoodsData.js (excluding listing IDs)
 const nDataPath = path.join(__dirname, '../src/data/neighborhoodsData.js');
@@ -132,6 +158,7 @@ while ((bMatch = slugRegex.exec(blogContent)) !== null) {
 
 const allUrls = [
   ...staticUrls,
+  ...heatmapUrls,
   ...neighborhoodUrls,
   ...comparisonUrls,
   ...guideUrls,

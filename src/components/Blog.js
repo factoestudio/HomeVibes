@@ -1,26 +1,37 @@
-import React from 'react';
+import React, { useState, useMemo } from 'react';
 import BlogPost from './BlogPost';
 import { blogPosts } from '../data/blogPosts';
 import MicroMapTile from './MicroMapTile';
 
 export default function Blog({ activeSlug, navigateTo }) {
+  const [selectedCategory, setSelectedCategory] = useState('All');
+
+  const categories = useMemo(() => {
+    const unique = new Set(blogPosts.map((p) => p.category || 'Insights'));
+    return ['All', ...Array.from(unique)];
+  }, []);
+
+  const filteredPosts = useMemo(() => {
+    if (selectedCategory === 'All') return blogPosts;
+    return blogPosts.filter((p) => (p.category || 'Insights') === selectedCategory);
+  }, [selectedCategory]);
+
   const cleanSlug = activeSlug ? decodeURIComponent(activeSlug).replace(/\/$/, '') : null;
-  const selectedPost = cleanSlug 
-    ? blogPosts.find(p => p.slug === cleanSlug || String(p.id) === String(cleanSlug))
+  const selectedPost = cleanSlug
+    ? blogPosts.find((p) => p.slug === cleanSlug || String(p.id) === String(cleanSlug))
     : null;
 
   if (activeSlug && !selectedPost) {
     return (
-      <div className="blog-container fade-in" style={{ padding: '4rem 2rem', maxWidth: '1000px', margin: '0 auto', textAlign: 'center' }}>
-        <h2 className="display-font platinum-text-glow" style={{ fontSize: '2rem', marginBottom: '1rem' }}>Post not found</h2>
-        <a 
-          href="/insights" 
-          className="btn-secondary" 
-          onClick={(e) => { e.preventDefault(); if (navigateTo) navigateTo('/insights'); }}
-          style={{ display: 'inline-block' }}
+      <div className="hv-section" style={{ textAlign: 'center', maxWidth: '720px' }}>
+        <h2 className="display-font" style={{ fontSize: '2rem', marginBottom: '1rem' }}>Article not found</h2>
+        <button
+          type="button"
+          className="hv-btn hv-btn-secondary"
+          onClick={() => navigateTo && navigateTo('/insights')}
         >
-          &larr; Back to Insights
-        </a>
+          &larr; Back to Insights Journal
+        </button>
       </div>
     );
   }
@@ -29,40 +40,69 @@ export default function Blog({ activeSlug, navigateTo }) {
     return (
       <BlogPost
         post={selectedPost}
-        onBack={() => navigateTo ? navigateTo('/insights') : null}
-        onSelectNeighborhood={() => navigateTo ? navigateTo('/quiz') : null}
+        onBack={() => (navigateTo ? navigateTo('/insights') : null)}
+        onSelectNeighborhood={() => (navigateTo ? navigateTo('/quiz') : null)}
       />
     );
   }
 
   return (
-    <div className="blog-container fade-in" style={{ padding: '4rem 2rem', maxWidth: '1000px', margin: '0 auto' }}>
-      <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-        <h1 className="display-font platinum-text-glow" style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>HomeVibes Insights</h1>
-        <p style={{ opacity: 0.8, fontSize: '1.1rem' }}>Urban analysis, market trends, and research from the HomeVibes data team.</p>
-      </div>
+    <div className="hv-section">
+      <header style={{ borderBottom: '1px solid var(--border-hairline)', paddingBottom: '1.75rem', marginBottom: '2rem' }}>
+        <span className="hv-eyebrow">HomeVibes Editorial Journal &middot; {blogPosts.length} Field Reports</span>
+        <h1 className="display-font" style={{ fontSize: 'clamp(2rem, 3.8vw, 3rem)', marginBottom: '0.6rem' }}>
+          Urban Data &amp; Neighborhood Insights
+        </h1>
+        <p className="hv-lead-sm">
+          Long-form market analysis, transit corridor audits, and neighborhood comparisons across the Greater Toronto Area.
+        </p>
 
-      <div className="blog-grid" style={{ display: 'grid', gap: '2rem', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))' }}>
-        {blogPosts.map(post => (
-          <div key={post.id} className="card-glass luxury-border" style={{ overflow: 'hidden', borderRadius: '16px', display: 'flex', flexDirection: 'column', height: '100%' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: '1.25rem' }}>
+          {categories.map((cat) => (
+            <button
+              key={cat}
+              type="button"
+              className={`hv-btn ${selectedCategory === cat ? 'hv-btn-primary' : 'hv-btn-secondary'}`}
+              style={{ padding: '0.4rem 0.9rem', fontSize: '0.82rem' }}
+              onClick={() => setSelectedCategory(cat)}
+            >
+              {cat}
+            </button>
+          ))}
+        </div>
+      </header>
+
+      <div style={{ display: 'grid', gap: '1.5rem', gridTemplateColumns: 'repeat(auto-fill, minmax(310px, 1fr))' }}>
+        {filteredPosts.map((post) => (
+          <article
+            key={post.id}
+            className="hv-paper-card"
+            style={{ padding: 0, overflow: 'hidden', display: 'flex', flexDirection: 'column', cursor: 'pointer' }}
+            onClick={() => navigateTo && navigateTo(`/insights/${post.slug}`)}
+          >
             <MicroMapTile post={post} />
-            <div style={{ padding: '2rem', display: 'flex', flexDirection: 'column', flexGrow: 1 }}>
-              <span className="uppercase letter-spacing" style={{ fontSize: '0.8rem', opacity: 0.7, marginBottom: '1rem', display: 'block', color: 'var(--color-primary)' }}>
-                {post.category} &bull; {post.date}
-              </span>
-              <h2 className="display-font" style={{ fontSize: '1.4rem', marginBottom: '1rem' }}>{post.title}</h2>
-              <p style={{ opacity: 0.8, lineHeight: 1.5, marginBottom: '2rem', flexGrow: 1 }}>{post.excerpt}</p>
-              <a 
+            <div style={{ padding: '1.35rem 1.5rem', display: 'flex', flexDirection: 'column', flexGrow: 1 }}>
+              <span className="hv-meta-line">{post.category} &middot; {post.date}</span>
+              <h2 className="display-font" style={{ fontSize: '1.25rem', lineHeight: 1.25, marginBottom: '0.65rem' }}>
+                {post.title}
+              </h2>
+              <p style={{ color: 'var(--ink-secondary)', fontSize: '0.9rem', lineHeight: 1.55, marginBottom: '1.25rem', flexGrow: 1 }}>
+                {post.excerpt}
+              </p>
+              <a
                 href={`/insights/${post.slug}`}
-                className="btn-luxury" 
-                style={{ alignSelf: 'flex-start', padding: '0.5rem 1.5rem', fontSize: '0.9rem', display: 'inline-block' }}
-                onClick={(e) => { e.preventDefault(); if (navigateTo) navigateTo(`/insights/${post.slug}`); }}
-                aria-label={`Read article: ${post.title}`}
+                className="mono-font"
+                style={{ fontSize: '0.78rem', color: 'var(--accent-brick)', fontWeight: 600, textDecoration: 'none' }}
+                onClick={(e) => {
+                  e.preventDefault();
+                  e.stopPropagation();
+                  if (navigateTo) navigateTo(`/insights/${post.slug}`);
+                }}
               >
-                Read Article
+                Read Article &rarr;
               </a>
             </div>
-          </div>
+          </article>
         ))}
       </div>
     </div>

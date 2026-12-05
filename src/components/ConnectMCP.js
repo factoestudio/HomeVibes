@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import '../App.css';
+import SEOHead from './SEOHead';
 
 const MCP_ENDPOINT = 'https://www.homevibes.app/api/mcp';
 
@@ -13,6 +13,11 @@ const DESKTOP_CONFIG_SNIPPET = `{
 
 const TOOLS_LIST = [
   {
+    name: 'get_location_vibes',
+    badge: 'Read-Only',
+    desc: 'Resolves any GTA street address, lat/lng coordinate pair, or 500m cell ID (e.g., GTA_C126_R081) to its pre-computed 12-vibe profile, POI counts, 8 persona scores, and archetype.'
+  },
+  {
     name: 'match_neighborhoods',
     badge: 'Read-Only',
     desc: 'Ranks neighborhoods by life stage, sigmoidal commute decay, cosine amenity similarity, and monthly rent/buy budget.'
@@ -20,7 +25,7 @@ const TOOLS_LIST = [
   {
     name: 'get_neighborhood',
     badge: 'Read-Only',
-    desc: 'Retrieves full neighborhood profile: average rent/buy prices, $/sq ft, 10 amenity scores, transit & walkability ratings, commute times, pros/cons, and local spots.'
+    desc: 'Retrieves full neighborhood dossier: average rent/buy prices, $/sq ft, 10 amenity scores, transit & walkability ratings, commute times, pros/cons, and local spots.'
   },
   {
     name: 'compare_neighborhoods',
@@ -40,10 +45,10 @@ const TOOLS_LIST = [
 ];
 
 const SAMPLE_PROMPTS = [
+  'Use HomeVibes get_location_vibes for 65 Front St W, Toronto and tell me its top lifestyle vibes and 500m cell ID.',
   'Use HomeVibes to match me with the top 5 neighborhoods for a young professional commuting under 30 minutes under $2,500/mo rent with great coffee shops and parks.',
   'Compare The Junction vs. Leslieville vs. Roncesvalles using HomeVibes — which has the best family suitability, walkability, and $/sq ft value?',
-  'Check HomeVibes market stats: which micro-markets have the highest resident sentiment and fastest days-on-market right now?',
-  'Get the full HomeVibes neighborhood profile for Port Credit and search HomeVibes insights for waterfront transit trends.'
+  'Check HomeVibes market stats: which micro-markets have the highest resident sentiment and fastest days-on-market right now?'
 ];
 
 export default function ConnectMCP({ setView, navigateTo }) {
@@ -73,230 +78,157 @@ export default function ConnectMCP({ setView, navigateTo }) {
   };
 
   return (
-    <div className="legal-page-wrapper">
-      <div className="legal-page-container glass-panel luxury-border" style={{ maxWidth: '940px' }}>
-        <a
-          href="/"
-          className="back-btn"
-          onClick={(e) => {
-            e.preventDefault();
-            handleBack();
-          }}
-          style={{ display: 'inline-block' }}
-        >
-          &larr; Back to HomeVibes
-        </a>
+    <div className="hv-section" style={{ maxWidth: '960px' }}>
+      <SEOHead
+        title="AI Connector (MCP) — Connect HomeVibes to Claude, ChatGPT & Gemini"
+        description="Connect HomeVibes' 500m GTA spatial vibe grid, neighborhood matcher, and market intelligence directly into Claude, ChatGPT, Gemini, or Cursor."
+        canonicalUrl="https://www.homevibes.app/connect"
+      />
 
-        <div style={{ marginTop: '0.5rem', marginBottom: '1.75rem' }}>
-          <span
+      <button
+        type="button"
+        className="hv-btn hv-btn-ghost"
+        onClick={handleBack}
+        style={{ marginBottom: '1.25rem', paddingLeft: 0 }}
+      >
+        &larr; Back to HomeVibes
+      </button>
+
+      <header style={{ marginBottom: '2rem', borderBottom: '1px solid var(--border-hairline)', paddingBottom: '1.5rem' }}>
+        <span className="hv-eyebrow">Official MCP Connector &middot; Authless &amp; Read-Only</span>
+        <h1 className="display-font" style={{ fontSize: 'clamp(2rem, 3.8vw, 3rem)', marginBottom: '0.75rem' }}>
+          Connect HomeVibes to Claude, ChatGPT &amp; Gemini
+        </h1>
+        <p className="hv-lead-sm" style={{ maxWidth: '64ch' }}>
+          Query our 29,574-cell 500m GTA vibe grid, neighborhood lifestyle matching engine, micro-market price benchmarks, and 55+ urban planning reports directly inside your AI assistant.
+        </p>
+      </header>
+
+      <div className="hv-paper-card" style={{ marginBottom: '2rem', background: 'var(--surface-subtle)' }}>
+        <h3>Remote MCP Server Endpoint (Streamable HTTP)</h3>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', alignItems: 'center' }}>
+          <code
             style={{
-              display: 'inline-block',
-              padding: '4px 12px',
-              borderRadius: '999px',
-              fontSize: '0.75rem',
-              fontWeight: 700,
-              letterSpacing: '0.08em',
-              textTransform: 'uppercase',
-              background: 'rgba(139, 92, 246, 0.18)',
-              border: '1px solid rgba(139, 92, 246, 0.45)',
-              color: '#C4B5FD',
-              marginBottom: '0.75rem'
+              flex: 1,
+              minWidth: '240px',
+              padding: '0.75rem 1rem',
+              borderRadius: '4px',
+              background: 'var(--surface)',
+              color: 'var(--ink-primary)',
+              border: '1px solid var(--border-strong)',
+              fontSize: '0.92rem'
             }}
           >
-            Official MCP Connector • Authless &amp; Read-Only
-          </span>
-          <h1 className="legal-title" style={{ marginBottom: '0.5rem' }}>
-            HomeVibes — Where Your Lifestyle Matches Home
-          </h1>
-          <p style={{ color: '#94A3B8', fontSize: '1.02rem', lineHeight: 1.6 }}>
-            Connect HomeVibes&apos; AI lifestyle matching engine, micro-market price benchmarks, and urban planning intelligence directly into Claude, ChatGPT, Cursor, or any Model Context Protocol (MCP) assistant.
-          </p>
+            {MCP_ENDPOINT}
+          </code>
+          <button
+            type="button"
+            className="hv-btn hv-btn-primary"
+            onClick={() => copyText(MCP_ENDPOINT, 'url')}
+          >
+            {copiedUrl ? 'Copied Endpoint' : 'Copy MCP URL'}
+          </button>
+        </div>
+      </div>
+
+      <h2 className="display-font" style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>
+        Setup in 30 Seconds
+      </h2>
+      <div className="hv-method-grid" style={{ marginBottom: '2.5rem' }}>
+        <div className="hv-paper-card">
+          <h3>01 &middot; Claude.ai &amp; Desktop</h3>
+          <ol style={{ paddingLeft: '1.15rem', color: 'var(--ink-secondary)', fontSize: '0.9rem', lineHeight: 1.7 }}>
+            <li>Open <strong>Settings &rarr; Connectors</strong>.</li>
+            <li>Click <strong>Add Custom Connector</strong>.</li>
+            <li>Paste <code>{MCP_ENDPOINT}</code> with <strong>No sign-in</strong>.</li>
+          </ol>
         </div>
 
-        {/* Endpoint Box */}
-        <div
-          className="card-subglass luxury-subcard"
-          style={{
-            padding: '1.25rem 1.5rem',
-            borderRadius: '14px',
-            marginBottom: '2rem',
-            border: '1px solid rgba(139, 92, 246, 0.4)',
-            background: 'rgba(15, 23, 42, 0.75)'
-          }}
-        >
-          <div style={{ fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '0.06em', color: '#94A3B8', marginBottom: '0.5rem', fontWeight: 600 }}>
-            Remote MCP Server Endpoint (Streamable HTTP)
-          </div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', alignItems: 'center' }}>
-            <code
-              style={{
-                flex: 1,
-                minWidth: '240px',
-                padding: '0.75rem 1rem',
-                borderRadius: '8px',
-                background: 'rgba(2, 6, 23, 0.85)',
-                color: '#E2E8F0',
-                fontSize: '0.95rem',
-                fontFamily: 'monospace',
-                border: '1px solid rgba(148, 163, 184, 0.2)'
-              }}
-            >
-              {MCP_ENDPOINT}
-            </code>
+        <div className="hv-paper-card">
+          <h3>02 &middot; ChatGPT (MCP / Actions)</h3>
+          <ol style={{ paddingLeft: '1.15rem', color: 'var(--ink-secondary)', fontSize: '0.9rem', lineHeight: 1.7 }}>
+            <li>Open <strong>Settings &rarr; Connectors</strong>.</li>
+            <li>Create custom MCP connector pointing to <code>{MCP_ENDPOINT}</code>.</li>
+            <li>Or import OpenAPI 3.1 from <code>/openapi.json</code>.</li>
+          </ol>
+        </div>
+
+        <div className="hv-paper-card">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.5rem' }}>
+            <h3 style={{ margin: 0 }}>03 &middot; Gemini / Cursor / JSON</h3>
             <button
               type="button"
-              className="btn-header-action luxury-btn-header"
-              onClick={() => copyText(MCP_ENDPOINT, 'url')}
-              style={{ padding: '0.75rem 1.25rem', fontWeight: 600, cursor: 'pointer' }}
+              className="hv-btn hv-btn-secondary"
+              style={{ padding: '0.25rem 0.65rem', fontSize: '0.75rem' }}
+              onClick={() => copyText(DESKTOP_CONFIG_SNIPPET, 'config')}
             >
-              {copiedUrl ? '✓ Copied Endpoint!' : 'Copy MCP URL'}
+              {copiedConfig ? 'Copied' : 'Copy JSON'}
             </button>
           </div>
+          <pre
+            style={{
+              background: 'var(--map-frame)',
+              color: '#F6F3EC',
+              padding: '0.75rem',
+              borderRadius: '4px',
+              fontSize: '0.76rem',
+              overflowX: 'auto',
+              margin: 0
+            }}
+          >
+            {DESKTOP_CONFIG_SNIPPET}
+          </pre>
         </div>
+      </div>
 
-        {/* Platform Setup Cards */}
-        <h2 style={{ fontSize: '1.25rem', color: '#F8FAFC', marginBottom: '1rem' }}>
-          How to Connect in 30 Seconds
-        </h2>
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
-            gap: '1rem',
-            marginBottom: '2.25rem'
-          }}
-        >
+      <h2 className="display-font" style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>
+        Example Prompts
+      </h2>
+      <div style={{ display: 'grid', gap: '0.75rem', marginBottom: '2.5rem' }}>
+        {SAMPLE_PROMPTS.map((prompt, idx) => (
           <div
-            className="card-subglass luxury-subcard"
-            style={{ padding: '1.25rem', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.08)' }}
+            key={idx}
+            className="hv-paper-card"
+            style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}
           >
-            <h3 style={{ fontSize: '1.05rem', color: '#F8FAFC', marginBottom: '0.5rem' }}>
-              1. Claude.ai &amp; Claude Desktop
-            </h3>
-            <ol style={{ paddingLeft: '1.2rem', color: '#CBD5E1', fontSize: '0.9rem', lineHeight: 1.65 }}>
-              <li>Open <strong>Settings &rarr; Connectors</strong> (or Integrations).</li>
-              <li>Click <strong>Add Custom Connector</strong>.</li>
-              <li>Name it <strong>HomeVibes</strong> and paste <code>{MCP_ENDPOINT}</code>.</li>
-              <li>No authentication key is required — start asking Claude about Toronto neighborhoods!</li>
-            </ol>
+            <span style={{ color: 'var(--ink-primary)', fontSize: '0.93rem', flex: 1 }}>
+              &ldquo;{prompt}&rdquo;
+            </span>
+            <button
+              type="button"
+              className="hv-btn hv-btn-secondary"
+              onClick={() => copyText(prompt, 'prompt', idx)}
+            >
+              {copiedPromptIdx === idx ? 'Copied' : 'Copy Prompt'}
+            </button>
           </div>
+        ))}
+      </div>
 
-          <div
-            className="card-subglass luxury-subcard"
-            style={{ padding: '1.25rem', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.08)' }}
-          >
-            <h3 style={{ fontSize: '1.05rem', color: '#F8FAFC', marginBottom: '0.5rem' }}>
-              2. ChatGPT (Connectors / Apps)
-            </h3>
-            <ol style={{ paddingLeft: '1.2rem', color: '#CBD5E1', fontSize: '0.9rem', lineHeight: 1.65 }}>
-              <li>Open <strong>Settings &rarr; Connectors</strong> in ChatGPT.</li>
-              <li>Select <strong>Create / Add Custom MCP Connector</strong>.</li>
-              <li>Enter URL: <code>{MCP_ENDPOINT}</code> with Authentication set to <strong>None</strong>.</li>
-              <li>Save and enable HomeVibes in your chat composer tools.</li>
-            </ol>
-          </div>
-
-          <div
-            className="card-subglass luxury-subcard"
-            style={{ padding: '1.25rem', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.08)' }}
-          >
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.5rem' }}>
-              <h3 style={{ fontSize: '1.05rem', color: '#F8FAFC', margin: 0 }}>
-                3. Cursor / Windsurf / JSON
-              </h3>
-              <button
-                type="button"
-                className="btn-header-action luxury-btn-header"
-                onClick={() => copyText(DESKTOP_CONFIG_SNIPPET, 'config')}
-                style={{ padding: '0.25rem 0.65rem', fontSize: '0.75rem', cursor: 'pointer' }}
+      <h2 className="display-font" style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>
+        Included Read-Only Tools (6)
+      </h2>
+      <div style={{ display: 'grid', gap: '0.75rem' }}>
+        {TOOLS_LIST.map((tool) => (
+          <div key={tool.name} className="hv-paper-card">
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', marginBottom: '0.35rem' }}>
+              <code style={{ fontWeight: 600, color: 'var(--accent-brick)', fontSize: '0.92rem' }}>{tool.name}</code>
+              <span
+                className="mono-font"
+                style={{
+                  fontSize: '0.7rem',
+                  padding: '2px 8px',
+                  borderRadius: '3px',
+                  background: 'var(--accent-forest-soft)',
+                  color: 'var(--accent-forest)'
+                }}
               >
-                {copiedConfig ? '✓ Copied' : 'Copy JSON'}
-              </button>
-            </div>
-            <pre
-              style={{
-                background: 'rgba(2, 6, 23, 0.85)',
-                padding: '0.75rem',
-                borderRadius: '8px',
-                fontSize: '0.78rem',
-                color: '#A5B4FC',
-                overflowX: 'auto',
-                margin: 0
-              }}
-            >
-              {DESKTOP_CONFIG_SNIPPET}
-            </pre>
-          </div>
-        </div>
-
-        {/* Example Prompts */}
-        <h2 style={{ fontSize: '1.25rem', color: '#F8FAFC', marginBottom: '0.85rem' }}>
-          Try Asking Your AI Assistant
-        </h2>
-        <div style={{ display: 'grid', gap: '0.75rem', marginBottom: '2.25rem' }}>
-          {SAMPLE_PROMPTS.map((prompt, idx) => (
-            <div
-              key={idx}
-              className="card-subglass luxury-subcard"
-              style={{
-                padding: '0.9rem 1.15rem',
-                borderRadius: '10px',
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'center',
-                gap: '12px',
-                border: '1px solid rgba(255,255,255,0.07)'
-              }}
-            >
-              <span style={{ color: '#E2E8F0', fontSize: '0.92rem', lineHeight: 1.5 }}>
-                &ldquo;{prompt}&rdquo;
+                {tool.badge}
               </span>
-              <button
-                type="button"
-                className="btn-header-action luxury-btn-header"
-                onClick={() => copyText(prompt, 'prompt', idx)}
-                style={{ padding: '0.4rem 0.85rem', fontSize: '0.78rem', whiteSpace: 'nowrap', cursor: 'pointer' }}
-              >
-                {copiedPromptIdx === idx ? '✓ Copied' : 'Copy Prompt'}
-              </button>
             </div>
-          ))}
-        </div>
-
-        {/* Available Tools */}
-        <h2 style={{ fontSize: '1.25rem', color: '#F8FAFC', marginBottom: '0.85rem' }}>
-          Included Read-Only Tools (v1.0)
-        </h2>
-        <div style={{ display: 'grid', gap: '0.75rem', marginBottom: '1.5rem' }}>
-          {TOOLS_LIST.map((tool) => (
-            <div
-              key={tool.name}
-              style={{
-                padding: '0.9rem 1.15rem',
-                borderRadius: '10px',
-                background: 'rgba(15, 23, 42, 0.55)',
-                border: '1px solid rgba(148, 163, 184, 0.14)'
-              }}
-            >
-              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '4px' }}>
-                <code style={{ color: '#C4B5FD', fontWeight: 700, fontSize: '0.92rem' }}>{tool.name}</code>
-                <span
-                  style={{
-                    fontSize: '0.7rem',
-                    padding: '2px 8px',
-                    borderRadius: '999px',
-                    background: 'rgba(74, 222, 128, 0.12)',
-                    color: '#4ADE80',
-                    border: '1px solid rgba(74, 222, 128, 0.3)'
-                  }}
-                >
-                  {tool.badge}
-                </span>
-              </div>
-              <p style={{ margin: 0, color: '#94A3B8', fontSize: '0.88rem', lineHeight: 1.5 }}>{tool.desc}</p>
-            </div>
-          ))}
-        </div>
+            <p style={{ margin: 0, color: 'var(--ink-secondary)', fontSize: '0.9rem' }}>{tool.desc}</p>
+          </div>
+        ))}
       </div>
     </div>
   );

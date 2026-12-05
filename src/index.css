@@ -1,72 +1,59 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
 
-:root {
-  /* Dark Mode: Vibrant Purple & Deep Violet-Navy */
-  --font-body: 'Plus Jakarta Sans', sans-serif;
-  --font-primary: 'Outfit', sans-serif;
-  --color-accent: #D08DF6;
-  --bg-dark: #0D0C2E;          /* Deep Violet-Navy */
-  --bg-card: rgba(13, 12, 46, 0.7); /* Navy Tinted Glass */
-  --bg-subcard: rgba(30, 28, 70, 0.6);
-  
-  --border-color: rgba(176, 94, 241, 0.15); /* Ultra-thin Purple Tint */
-  --border-glow: rgba(176, 94, 241, 0.4);   /* Glowing Purple */
-  
-  --text-main: #FAFAFA;        /* Silk White */
-  --text-muted: #CAA6FB;       /* Soft Lavender */
-  --text-dark: #07080B;
-
-  --color-primary: #B05EF1;     /* Vibrant Purple */
-  --color-primary-hover: #D08DF6; /* Bright Purple */
-  --color-secondary: #CAA6FB;   /* Soft Lavender */
-  --color-secondary-hover: #B05EF1;
-  
-  --color-success: #B05EF1;     /* Purple Accent */
-  --color-warning: #CAA6FB;
-  --color-danger: #F15E8E;      /* Bright Pink/Red */
-
-  --font-main: 'Latinka', 'Plus Jakarta Sans', sans-serif;
-  --font-display: 'Kinetika Bold', 'Outfit', sans-serif;
-  --font-serif: 'Playfair Display', serif;
-  
-  --shadow-glow: 0 0 30px rgba(176, 94, 241, 0.2);
-  --shadow-card: 0 16px 40px -12px rgba(0, 0, 0, 0.8);
-  --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  
-  --bg-gradients: 
-    radial-gradient(circle at 5% 15%, rgba(176, 94, 241, 0.15) 0%, transparent 35%),
-    radial-gradient(circle at 95% 85%, rgba(202, 166, 251, 0.1) 0%, transparent 40%),
-    radial-gradient(circle at 50% 50%, rgba(13, 12, 46, 0.8) 0%, transparent 100%);
-}
-
+:root,
 [data-theme="light"] {
-  /* Light Mode: White & Vibrant Purple */
-  --font-body: 'Plus Jakarta Sans', sans-serif;
-  --font-primary: 'Outfit', sans-serif;
-  --color-accent: #D08DF6;
-  --bg-dark: #FAFAFC;          /* Crisp White */
-  --bg-card: rgba(255, 255, 255, 0.85); /* Frost Glass */
-  --bg-subcard: rgba(245, 242, 250, 0.8);
-  
-  --border-color: rgba(176, 94, 241, 0.2); /* Subtle Purple */
-  --border-glow: rgba(176, 94, 241, 0.5);  /* Purple Glow */
-  
-  --text-main: #0D0C2E;        /* Deep Violet-Navy */
-  --text-muted: #6A5CA0;       /* Muted Violet */
-  --text-dark: #FFFFFF;        /* Reversed for buttons */
+  /* Editorial Urban Cartography Palette */
+  --canvas: #F6F3EC;
+  --surface: #FFFFFF;
+  --surface-subtle: #EFECE4;
+  --ink-primary: #161B22;
+  --ink-secondary: #4E5660;
+  --ink-tertiary: #6C747E;
+  --border-hairline: #DDD7CA;
+  --border-strong: #C5BDB0;
 
-  --color-primary: #B05EF1;     /* Vibrant Purple */
-  --color-primary-hover: #9B3DDF; /* Deep Purple */
-  --color-secondary: #CAA6FB;   /* Soft Lavender */
-  --color-secondary-hover: #9B3DDF;
-  
-  --shadow-glow: 0 0 30px rgba(176, 94, 241, 0.2);
-  --shadow-card: 0 16px 40px -12px rgba(13, 12, 46, 0.15);
+  --accent-brick: #B84A39;
+  --accent-brick-hover: #993A2B;
+  --accent-brick-soft: rgba(184, 74, 57, 0.1);
+  --accent-forest: #264D3E;
+  --accent-forest-soft: rgba(38, 77, 62, 0.1);
+  --accent-slate: #2F4F66;
+  --accent-slate-soft: rgba(47, 79, 102, 0.1);
+  --map-frame: #11161D;
 
-  --bg-gradients: 
-    radial-gradient(circle at 5% 15%, rgba(176, 94, 241, 0.08) 0%, transparent 40%),
-    radial-gradient(circle at 90% 80%, rgba(202, 166, 251, 0.1) 0%, transparent 45%),
-    radial-gradient(circle at 50% 50%, rgba(250, 248, 255, 0.8) 0%, transparent 100%);
+  /* Backward-compatible semantic aliases for legacy components */
+  --bg-dark: var(--canvas);
+  --bg-card: var(--surface);
+  --bg-subcard: var(--surface-subtle);
+  --border-color: var(--border-hairline);
+  --border-glow: var(--border-strong);
+  --text-main: var(--ink-primary);
+  --text-muted: var(--ink-secondary);
+  --text-dark: #FFFFFF;
+  --color-primary: var(--accent-brick);
+  --color-primary-hover: var(--accent-brick-hover);
+  --color-secondary: var(--accent-forest);
+  --color-secondary-hover: #1D3B30;
+  --color-accent: var(--accent-slate);
+  --color-success: var(--accent-forest);
+  --color-warning: #B45309;
+  --color-danger: #B91C1C;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-main: var(--font-body);
+  --font-primary: var(--font-display);
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Elevation & Motion */
+  --shadow-card: 0 1px 2px rgba(22, 27, 34, 0.04), 0 8px 24px -12px rgba(22, 27, 34, 0.08);
+  --shadow-glow: none;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --transition-smooth: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
 }
 
 * {
@@ -75,48 +62,49 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
-  background-color: var(--bg-dark);
-  color: var(--text-main);
-  font-family: var(--font-main);
+  background-color: var(--canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
   min-height: 100vh;
-  
-  /* Luxury Ambient Radial Glows */
-  background-image: var(--bg-gradients);
-  background-attachment: fixed;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+code, pre, .mono-font {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
 }
 
-.display-font {
-  font-family: var(--font-display);
-}
-
+.display-font,
 .serif-font {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
 }
 
-/* Scrollbar Customization - Platinum Accent */
+/* Crisp Architectural Scrollbars */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  background: rgba(11, 19, 32, 0.5);
+  background: var(--surface-subtle);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(176, 196, 222, 0.2);
-  border-radius: 3px;
+  background: var(--border-strong);
+  border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(176, 196, 222, 0.4);
+  background: var(--ink-secondary);
 }

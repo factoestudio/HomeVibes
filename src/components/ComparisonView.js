@@ -87,12 +87,12 @@ export default function ComparisonView({ pairSlug, navigateTo, onStartQuiz }) {
       {/* Side by Side Comparison Grid */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1.5rem', marginBottom: '3rem' }}>
         {/* Area 1 Card */}
-        <div className="card-glass luxury-border" style={{ padding: '2rem', borderRadius: '14px' }}>
-          <span className="uppercase" style={{ fontSize: '0.75rem', color: '#B0C4DE', fontWeight: 700 }}>{area1.city}</span>
-          <h2 className="display-font" style={{ fontSize: '1.8rem', marginTop: '0.25rem', marginBottom: '1rem' }}>{area1.name}</h2>
-          <p style={{ fontSize: '0.95rem', opacity: 0.9, lineHeight: 1.6, marginBottom: '1.5rem' }}>{area1.description}</p>
+        <div className="hv-paper-card" style={{ padding: '1.75rem' }}>
+          <span className="hv-meta-line" style={{ color: 'var(--accent-brick)' }}>{area1.city}</span>
+          <h2 className="display-font" style={{ fontSize: '1.65rem', marginTop: '0.2rem', marginBottom: '0.85rem' }}>{area1.name}</h2>
+          <p style={{ fontSize: '0.94rem', color: 'var(--ink-secondary)', lineHeight: 1.6, marginBottom: '1.25rem' }}>{area1.description}</p>
           
-          <div style={{ background: 'rgba(255,255,255,0.03)', padding: '1rem', borderRadius: '10px', marginBottom: '1rem' }}>
+          <div style={{ background: 'var(--surface-subtle)', padding: '1rem', borderRadius: '6px', marginBottom: '1rem', border: '1px solid var(--border-hairline)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
               <span>Avg Rent:</span> <strong>{area1.avgRent}</strong>
             </div>
