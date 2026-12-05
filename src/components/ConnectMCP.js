@@ -168,7 +168,7 @@ export default function ConnectMCP({ setView, navigateTo }) {
           <pre
             style={{
               background: 'var(--map-frame)',
-              color: '#F6F3EC',
+              color: '#F6F4FC',
               padding: '0.75rem',
               borderRadius: '4px',
               fontSize: '0.76rem',

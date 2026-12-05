@@ -28,35 +28,39 @@ export default function BlogMap({ location, neighborhoodName, city, onExplore })
 
     mapInstanceRef.current = map;
 
-    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-      maxZoom: 18,
-      attribution: 'Tiles &copy; Esri'
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    const tileUrl = isDark
+      ? 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
+      : 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
+
+    L.tileLayer(tileUrl, {
+      maxZoom: 19,
+      subdomains: 'abcd',
+      attribution: '&copy; OpenStreetMap &copy; CARTO'
     }).addTo(map);
 
-    // Custom Glowing Purple Marker Icon
+    // Custom Brand Amethyst Marker Icon
     const customIcon = L.divIcon({
       className: 'blog-map-marker',
       html: `
         <div style="
-          width: 32px;
-          height: 32px;
+          width: 28px;
+          height: 28px;
           border-radius: 50%;
-          background: radial-gradient(circle, #D08DF6 0%, #B05EF1 70%, #7B2CBF 100%);
+          background: #B05EF1;
           border: 3px solid #ffffff;
-          box-shadow: 0 0 20px rgba(208, 141, 246, 0.8), 0 4px 12px rgba(0,0,0,0.4);
+          box-shadow: 0 2px 12px rgba(176, 94, 241, 0.55);
           display: flex;
           align-items: center;
           justify-content: center;
           color: white;
-          font-size: 14px;
           cursor: pointer;
-          animation: pulse-glow 2s infinite ease-in-out;
         ">
-          📍
+          <span style="width:8px;height:8px;border-radius:50%;background:#ffffff;"></span>
         </div>
       `,
-      iconSize: [32, 32],
-      iconAnchor: [16, 16],
+      iconSize: [28, 28],
+      iconAnchor: [14, 14],
     });
 
     const marker = L.marker([lat, lng], { icon: customIcon }).addTo(map);

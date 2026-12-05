@@ -3,13 +3,16 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import torontoGeoJSON from '../data/toronto.json';
 
-// Helper to determine marker color based on match percentage - Vibrant Brand Palette
+// Helper to determine marker color based on match percentage — Unified HomeVibes Brand Scale
 const getMarkerColor = (score) => {
-  if (score >= 90) return '#FF0080'; // Hot Pink
-  if (score >= 75) return '#7928CA'; // Deep Purple
-  if (score >= 60) return '#007CF0'; // Bright Blue
-  return '#CBD5E1'; // Subtle Slate
+  if (score >= 90) return '#B05EF1'; // Top Match (Brand Amethyst)
+  if (score >= 75) return '#8B5CF6'; // Strong Match (Brand Violet)
+  if (score >= 60) return '#7C72A0'; // Good Fit (Muted Indigo)
+  return '#64748B'; // Moderate (Cool Slate)
 };
+
+const LIGHT_TILES = 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
+const DARK_TILES = 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png';
 
 // Helper to generate mathematical Bezier curves (flight paths)
 const generateBezierPoints = (startLat, startLng, endLat, endLng) => {
@@ -97,9 +100,10 @@ const getIconForTag = (tags) => {
   return `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>`;
 };
 
-export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelectNeighborhood, userPreferences }) {
+export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelectNeighborhood, userPreferences, theme = 'light' }) {
   const mapContainerRef = useRef(null);
   const mapRef = useRef(null);
+  const tileLayerRef = useRef(null);
   const geoJsonLayerRef = useRef(null);
 
   const extraMarkersRef = useRef({});
@@ -135,10 +139,12 @@ export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelec
     // Zoom control at top right
     L.control.zoom({ position: 'topright' }).addTo(map);
 
-    // Load Esri World Street Map tiles
-    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-      maxZoom: 18,
-      attribution: 'Tiles &copy; Esri'
+    // Theme-matched Carto basemap (Positron Light / Dark Matter)
+    const initialUrl = theme === 'dark' ? DARK_TILES : LIGHT_TILES;
+    tileLayerRef.current = L.tileLayer(initialUrl, {
+      maxZoom: 19,
+      subdomains: 'abcd',
+      attribution: '&copy; OpenStreetMap &copy; CARTO'
     }).addTo(map);
 
     mapRef.current = map;
@@ -156,9 +162,25 @@ export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelec
       if (mapRef.current) {
         mapRef.current.remove();
         mapRef.current = null;
+        tileLayerRef.current = null;
       }
     };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Swap basemap tiles cleanly when Light/Dark theme toggles
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return;
+    if (tileLayerRef.current) {
+      map.removeLayer(tileLayerRef.current);
+    }
+    tileLayerRef.current = L.tileLayer(theme === 'dark' ? DARK_TILES : LIGHT_TILES, {
+      maxZoom: 19,
+      subdomains: 'abcd',
+      attribution: '&copy; OpenStreetMap &copy; CARTO'
+    }).addTo(map);
+  }, [theme]);
 
   // Update Markers when neighborhoods data changes
   useEffect(() => {
@@ -313,15 +335,15 @@ export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelec
         // Render Anchor Marker
         const commuteIcon = L.divIcon({
           className: 'custom-commute-marker',
-          html: `<div style="background: #D08DF6; color: #12131A; border-radius: 50%; padding: 4px; box-shadow: 0 0 14px rgba(208, 141, 246, 0.9); border: 2px solid #FFFFFF; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>`,
+          html: `<div style="background: #B05EF1; color: #FFFFFF; border-radius: 50%; padding: 4px; box-shadow: 0 2px 10px rgba(176, 94, 241, 0.55); border: 2px solid #FFFFFF; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>`,
           iconSize: [32, 32],
           iconAnchor: [16, 16]
         });
 
         const marker = L.marker([loc.lat, loc.lng], { icon: commuteIcon }).addTo(map);
         marker.bindTooltip(
-          `<div class="luxury-tooltip" style="color: #ffffff; font-family:'Outfit', sans-serif;">
-            <strong style="color: var(--color-accent);">🎯 Your Anchor Location:</strong><br/>
+          `<div class="luxury-tooltip">
+            <strong style="color: var(--accent-primary);">Anchor Location</strong><br/>
             ${loc.address}
           </div>`,
           { direction: 'top', offset: [0, -12], opacity: 0.95 }
@@ -367,13 +389,13 @@ export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelec
               
               const poiIcon = L.divIcon({
                 className: 'custom-poi-marker',
-                html: `<div style="background: rgba(212, 175, 55, 0.15); color: var(--color-primary); backdrop-filter: blur(4px); border-radius: 50%; border: 1px solid rgba(212, 175, 55, 0.4); display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; font-size: 14px;">${svgIcon}</div>`,
+                html: `<div style="background: rgba(176, 94, 241, 0.16); color: #B05EF1; backdrop-filter: blur(4px); border-radius: 50%; border: 1px solid rgba(176, 94, 241, 0.5); display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; font-size: 14px;">${svgIcon}</div>`,
                 iconSize: [26, 26],
                 iconAnchor: [13, 13]
               });
 
               const marker = L.marker([poi.lat, poi.lon], { icon: poiIcon }).addTo(map);
-              marker.bindTooltip(`<div class="luxury-tooltip" style="color: #ffffff; font-family:'Outfit', sans-serif;"><strong>${name}</strong></div>`, { direction: 'top', offset: [0, -10], opacity: 0.95 });
+              marker.bindTooltip(`<div class="luxury-tooltip"><strong>${name}</strong></div>`, { direction: 'top', offset: [0, -10], opacity: 0.95 });
               extraMarkersRef.current[`poi-${Date.now()}-${idx}`] = marker;
             });
           }
@@ -407,12 +429,12 @@ export default function MapWidget({ neighborhoods, selectedNeighborhood, onSelec
       )}
       <div className="map-container" ref={mapContainerRef} style={{ height: '100%', width: '100%', borderRadius: '16px' }} />
       <div className="map-legend card-subglass luxury-subcard">
-        <div className="legend-title display-font">Match compatibility</div>
+        <div className="legend-title display-font">Match Compatibility</div>
         <div className="legend-items">
-          <div className="legend-item"><span className="legend-color" style={{ backgroundColor: '#FF0080' }}></span> 90%+ (Hot Pink)</div>
-          <div className="legend-item"><span className="legend-color" style={{ backgroundColor: '#7928CA' }}></span> 75%-89% (Deep Purple)</div>
-          <div className="legend-item"><span className="legend-color" style={{ backgroundColor: '#007CF0' }}></span> 60%-74% (Bright Blue)</div>
-          <div className="legend-item"><span className="legend-color" style={{ backgroundColor: '#CBD5E1' }}></span> &lt; 60% (Slate)</div>
+          <div className="legend-item"><span className="legend-color" style={{ backgroundColor: '#B05EF1' }}></span> 90%+ Top Match</div>
+          <div className="legend-item"><span className="legend-color" style={{ backgroundColor: '#8B5CF6' }}></span> 75%–89% Strong Match</div>
+          <div className="legend-item"><span className="legend-color" style={{ backgroundColor: '#7C72A0' }}></span> 60%–74% Good Fit</div>
+          <div className="legend-item"><span className="legend-color" style={{ backgroundColor: '#64748B' }}></span> &lt; 60% Moderate</div>
         </div>
       </div>
     </div>

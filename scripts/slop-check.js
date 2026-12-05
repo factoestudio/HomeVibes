@@ -6,6 +6,8 @@ const TARGET_FILES = [
   'src/styles/editorial.css',
   'src/components/LandingPage.js',
   'src/components/Footer.js',
+  'src/components/MapWidget.js',
+  'src/components/NeighborhoodDetails.js',
   'src/components/ConnectMCP.js',
   'src/components/CreatorsNotes.js',
   'src/components/HeatmapAtlas.js',
@@ -13,7 +15,7 @@ const TARGET_FILES = [
 ];
 
 const FORBIDDEN_PATTERNS = [
-  { name: 'Neon AI purple hex', regex: /#B05EF1|#D08DF6|#CAA6FB|#7928CA|#FF0080|#8B5CF6/i },
+  { name: 'Off-brand clashing hex (hot pink / neon cyan / gold)', regex: /#FF0080|#00DFD8|#007CF0|#D4AF37|#C5A880/i },
   { name: 'Floating orb markup', regex: /className=["'][^"']*\borb\b/i },
   { name: 'Pulse or float cliché animation', regex: /pulse-glow|float-animation/i },
   { name: 'Vendor webkit scrollbar', regex: /::-webkit-scrollbar/i },

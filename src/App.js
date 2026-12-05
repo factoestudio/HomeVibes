@@ -18,6 +18,8 @@ import GuideView from './components/GuideView';
 import PreferencesPanel from './components/PreferencesPanel';
 import { supabase } from './supabaseClient';
 import { UserPreferencesProvider } from './UserPreferencesContext';
+import logoPurple from './assets/logo-purple.png';
+import logoWhite from './assets/logo-white.png';
 import './App.css';
 import './styles/editorial.css';
 
@@ -602,13 +604,11 @@ export default function App() {
       <header className="hv-header">
         <div className="hv-header-inner">
           <a href="/" className="hv-brand" onClick={(e) => { e.preventDefault(); navigateTo('/'); }}>
-            <span className="hv-brand-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
-                <circle cx="12" cy="9" r="2.5" />
-              </svg>
-            </span>
-            <span className="hv-brand-name">HomeVibes</span>
+            <img
+              src={theme === 'dark' ? logoWhite : logoPurple}
+              alt="HomeVibes"
+              className="hv-brand-logo"
+            />
             <span className="hv-brand-pill">500m Atlas</span>
           </a>
 
@@ -684,32 +684,33 @@ export default function App() {
                   <p className="list-subtitle">Sorted by computed lifestyle compatibility index</p>
 
                   {/* Dynamic Location Isochrone Search Bar */}
-                  <form onSubmit={handleSetCustomAnchor} style={{ margin: '12px 0 6px 0', display: 'flex', gap: '6px' }}>
-                    <input 
-                      type="text" 
-                      placeholder="Search ANY GTA location (e.g. Square One, Unionville, High Park)..." 
+                  <form onSubmit={handleSetCustomAnchor} className="hv-explore-search-form">
+                    <input
+                      type="text"
+                      placeholder="Search any GTA address (e.g. Bayview, Unionville, High Park)..."
                       value={customSearchAddress}
                       onChange={(e) => setCustomSearchAddress(e.target.value)}
-                      className="luxury-input"
-                      style={{ flex: 1, padding: '0.5rem 0.75rem', fontSize: '0.82rem', borderRadius: '8px' }}
+                      className="hv-explore-input"
                     />
-                    <button 
-                      type="submit" 
-                      className="btn-header-action luxury-btn-header"
-                      disabled={isSearchingAnchor || !customSearchAddress.trim()}
-                      style={{ padding: '0.5rem 0.85rem', fontSize: '0.8rem', whiteSpace: 'nowrap' }}
-                    >
-                      {isSearchingAnchor ? 'Searching...' : 'Evaluate Location'}
-                    </button>
-                    <button
-                      type="button"
-                      className="btn-header-action luxury-btn-header"
-                      onClick={() => setShowPreferencesPanel(!showPreferencesPanel)}
-                      style={{ padding: '0.5rem 0.85rem', fontSize: '0.8rem', whiteSpace: 'nowrap' }}
-                      title="Refine Preferences"
-                    >
-                      Filters
-                    </button>
+                    <div className="hv-explore-search-actions">
+                      <button
+                        type="submit"
+                        className="hv-btn hv-btn-primary"
+                        disabled={isSearchingAnchor || !customSearchAddress.trim()}
+                        style={{ flex: 1, minBlockSize: '2.25rem', padding: '0.4rem 0.75rem', fontSize: '0.8rem' }}
+                      >
+                        {isSearchingAnchor ? 'Searching...' : 'Evaluate Location'}
+                      </button>
+                      <button
+                        type="button"
+                        className="hv-btn hv-btn-secondary"
+                        onClick={() => setShowPreferencesPanel(!showPreferencesPanel)}
+                        style={{ minBlockSize: '2.25rem', padding: '0.4rem 0.85rem', fontSize: '0.8rem' }}
+                        title="Refine Preferences"
+                      >
+                        Filters
+                      </button>
+                    </div>
                   </form>
                   
                   {showPreferencesPanel && (
@@ -743,10 +744,10 @@ export default function App() {
                   {filteredAreas.length > 0 ? (
                     filteredAreas.map(area => {
                       const isSelected = selectedArea?.id === area.id;
-                      const scoreColor = 
-                        area.matchScore >= 90 ? '#E6EBF2' : 
-                        area.matchScore >= 75 ? '#B0C4DE' : 
-                        area.matchScore >= 60 ? '#778899' : '#4A5568';
+                      const scoreColor =
+                        area.matchScore >= 90 ? 'var(--accent-primary)' :
+                        area.matchScore >= 75 ? 'var(--ink-primary)' :
+                        'var(--ink-secondary)';
 
                       return (
                         <div
@@ -759,13 +760,13 @@ export default function App() {
                               <span className="match-card-city uppercase">{area.city}</span>
                               <h4 className="match-card-name display-font">{area.name}</h4>
                             </div>
-                            <span className="match-card-score display-font" style={{ color: scoreColor, borderColor: scoreColor }}>
+                            <span className="match-card-score display-font" style={{ color: scoreColor, borderColor: isSelected ? 'var(--accent-primary)' : 'var(--border-strong)' }}>
                               {area.matchScore}%
                             </span>
                           </div>
                           {area.isochroneBufferBadge && (
-                            <div style={{ margin: '6px 0', fontSize: '0.78rem', fontWeight: 600, color: area.isWithinIsochroneBuffer ? '#4ADE80' : '#FBBF24', display: 'inline-flex', alignItems: 'center', gap: '4px', padding: '3px 8px', borderRadius: '12px', background: area.isWithinIsochroneBuffer ? 'rgba(74, 222, 128, 0.12)' : 'rgba(251, 191, 36, 0.12)', border: area.isWithinIsochroneBuffer ? '1px solid rgba(74, 222, 128, 0.3)' : '1px solid rgba(251, 191, 36, 0.3)' }}>
-                              {area.isochroneBufferBadge}
+                            <div className={`hv-commute-badge ${area.isWithinIsochroneBuffer ? 'is-within' : 'is-outside'}`}>
+                              {area.isochroneBufferBadge.replace(/^[^\w]+/, '')}
                             </div>
                           )}
                           <p className="match-card-desc">{area.description.substring(0, 100)}...</p>
@@ -786,11 +787,12 @@ export default function App() {
 
               {/* Middle Column: Leaflet Map */}
               <div className="results-map-column" style={{ position: 'relative' }}>
-                  <MapWidget 
+                  <MapWidget
                     neighborhoods={filteredAreas}
                     selectedNeighborhood={selectedArea}
                     onSelectNeighborhood={(area) => setSelectedArea(area)}
                     userPreferences={userPreferences}
+                    theme={theme}
                   />
               </div>
 
@@ -809,14 +811,13 @@ export default function App() {
             {/* Premium Insights Banner */}
             <div className="premium-insights-banner animate-fade-in card-subglass">
               <div className="insights-content">
-                <h3 className="display-font"><span style={{color: 'var(--color-primary)'}}>✦</span> Premium Market Insights & Data Reports</h3>
-                <p>Explore historical pricing trends, school district ratings, urban planning reports, and predictive neighborhood gentrification models.</p>
+                <h3 className="display-font">GTA Market Insights &amp; Data Reports</h3>
+                <p>Explore historical pricing trends, school district ratings, urban planning reports, and 500m neighborhood spatial profiles.</p>
               </div>
-              <button 
-                type="button" 
-                className="btn-header-action luxury-btn-header" 
+              <button
+                type="button"
+                className="hv-btn hv-btn-secondary"
                 onClick={() => navigateTo('/insights')}
-                style={{ padding: '0.75rem 1.35rem', fontSize: '0.9rem', whiteSpace: 'nowrap', cursor: 'pointer' }}
               >
                 Explore Insights &rarr;
               </button>
@@ -827,7 +828,7 @@ export default function App() {
 
       {showAuthModal && <AuthModal onClose={() => setShowAuthModal(false)} />}
       {/* Footer */}
-      <Footer setView={setView} navigateTo={navigateTo} />
+      <Footer setView={setView} navigateTo={navigateTo} theme={theme} />
       <SpeedInsights />
     </div>
     </UserPreferencesProvider>

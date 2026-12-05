@@ -94,7 +94,7 @@ export default function GuideView({ guideSlug, navigateTo, onStartQuiz }) {
             <div key={area.id} className="card-glass luxury-border" style={{ padding: '2rem', borderRadius: '14px' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
                 <div>
-                  <span className="uppercase" style={{ fontSize: '0.75rem', color: '#B0C4DE', fontWeight: 700 }}>#{idx + 1} {area.city}</span>
+                  <span className="uppercase" style={{ fontSize: '0.75rem', color: 'var(--accent-primary)', fontWeight: 700 }}>#{idx + 1} {area.city}</span>
                   <h3 className="display-font" style={{ fontSize: '1.6rem', margin: '0.2rem 0 0 0' }}>{area.name}</h3>
                 </div>
                 <div style={{ textAlign: 'right' }}>

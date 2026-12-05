@@ -29,12 +29,12 @@ export const RATING_SCALE = {
   SILVER: 60
 };
 
-// Helpers
+// Helpers — Unified HomeVibes Brand Compatibility Scale (matches MapWidget 1:1)
 const getScoreColor = (score) => {
-  if (score >= RATING_SCALE.PLATINUM) return '#D4AF37';
-  if (score >= RATING_SCALE.GOLD) return '#C5A880';
-  if (score >= RATING_SCALE.SILVER) return '#8E7557';
-  return '#4A4B54';
+  if (score >= RATING_SCALE.PLATINUM) return '#B05EF1';
+  if (score >= RATING_SCALE.GOLD) return '#8B5CF6';
+  if (score >= RATING_SCALE.SILVER) return '#7C72A0';
+  return '#64748B';
 };
 
 const formatCurrencyLabel = (val) => {
@@ -268,22 +268,22 @@ export default function NeighborhoodDetails({ selectedArea, userPreferences, onC
           </div>
 
           <div className="key-metrics-grid">
-            <div className="metric-badge luxury-badge">
-              <span className="metric-icon"><DiamondIcon size={14} color="#C5A880" /></span>
+            <div className="metric-badge hv-metric-card">
+              <span className="metric-icon" style={{ color: 'var(--accent-primary)' }}><DiamondIcon size={15} color="currentColor" /></span>
               <div className="metric-info">
                 <span className="metric-title uppercase">Price Class</span>
                 <span className="metric-value">{selectedArea.priceBracket}</span>
               </div>
             </div>
-            <div className="metric-badge luxury-badge">
-              <span className="metric-icon"><BuyIcon size={14} color="#C5A880" /></span>
+            <div className="metric-badge hv-metric-card">
+              <span className="metric-icon" style={{ color: 'var(--accent-primary)' }}><BuyIcon size={15} color="currentColor" /></span>
               <div className="metric-info">
                 <span className="metric-title uppercase">Avg Buy Price</span>
                 <span className="metric-value">{selectedArea.avgBuy}</span>
               </div>
             </div>
-            <div className="metric-badge luxury-badge">
-              <span className="metric-icon"><RentIcon size={14} color="#C5A880" /></span>
+            <div className="metric-badge hv-metric-card">
+              <span className="metric-icon" style={{ color: 'var(--accent-primary)' }}><RentIcon size={15} color="currentColor" /></span>
               <div className="metric-info">
                 <span className="metric-title uppercase">Avg Rent Price</span>
                 <span className="metric-value">{selectedArea.avgRent}</span>
@@ -302,19 +302,19 @@ export default function NeighborhoodDetails({ selectedArea, userPreferences, onC
         {/* Radar Chart — Vibe Alignment */}
         {userPreferences && (
           <div className="details-section card-subglass luxury-subcard" style={{ padding: '1.25rem' }}>
-            <h3 className="display-font" style={{ marginBottom: '0.5rem' }}>⬡ Vibe Alignment Radar</h3>
-            <p style={{ fontSize: '0.78rem', color: 'var(--color-text-muted)', marginBottom: '0.75rem' }}>
-              <span style={{ color: 'var(--color-primary)' }}>■</span> Your Ideal &nbsp;
-              <span style={{ color: '#C5A880' }}>■</span> This Neighbourhood
+            <h3 className="display-font" style={{ marginBottom: '0.5rem' }}>Vibe Alignment Radar</h3>
+            <p style={{ fontSize: '0.78rem', color: 'var(--ink-secondary)', marginBottom: '0.75rem' }}>
+              <span style={{ color: 'var(--accent-primary)' }}>■</span> Your Ideal &nbsp;
+              <span style={{ color: 'var(--brand-lavender)' }}>■</span> This Neighbourhood
             </p>
             <ResponsiveContainer width="100%" height={210}>
               <RadarChart data={buildRadarData()} outerRadius={72}>
-                <PolarGrid stroke="rgba(255,255,255,0.1)" />
-                <PolarAngleAxis dataKey="axis" tick={{ fill: '#a0a0b0', fontSize: 11 }} />
-                <Radar name="Your Ideal" dataKey="user" stroke="var(--color-primary)" fill="var(--color-primary)" fillOpacity={0.25} />
-                <Radar name="Neighbourhood" dataKey="area" stroke="#C5A880" fill="#C5A880" fillOpacity={0.2} />
+                <PolarGrid stroke="var(--border-strong)" />
+                <PolarAngleAxis dataKey="axis" tick={{ fill: 'var(--ink-secondary)', fontSize: 11 }} />
+                <Radar name="Your Ideal" dataKey="user" stroke="#B05EF1" fill="#B05EF1" fillOpacity={0.28} />
+                <Radar name="Neighbourhood" dataKey="area" stroke="#CAA6FB" fill="#CAA6FB" fillOpacity={0.18} />
                 <Tooltip
-                  contentStyle={{ background: 'rgba(20,20,35,0.95)', border: '1px solid rgba(197,168,128,0.3)', borderRadius: '8px', fontSize: '12px' }}
+                  contentStyle={{ background: 'var(--surface)', border: '1px solid var(--border-strong)', borderRadius: '8px', fontSize: '12px', color: 'var(--ink-primary)' }}
                   formatter={(value, name) => [`${Math.round(value)}`, name]}
                 />
               </RadarChart>
@@ -331,11 +331,11 @@ export default function NeighborhoodDetails({ selectedArea, userPreferences, onC
         {/* Why This Match — Score Explainability */}
         {selectedArea.matchReasons && selectedArea.matchReasons.length > 0 && (
           <div className="details-section card-subglass luxury-subcard" style={{ padding: '1.25rem' }}>
-            <h3 className="display-font" style={{ marginBottom: '0.75rem' }}>✦ Why This Match?</h3>
+            <h3 className="display-font" style={{ marginBottom: '0.75rem' }}>Why This Match?</h3>
             <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
               {selectedArea.matchReasons.map((reason, i) => (
-                <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem', fontSize: '0.85rem', color: reason.type === 'positive' ? '#a8c5a0' : '#c5a880' }}>
-                  <span style={{ flexShrink: 0 }}>{reason.type === 'positive' ? '✅' : '⚠️'}</span>
+                <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem', fontSize: '0.85rem', color: reason.type === 'positive' ? 'var(--color-success)' : 'var(--color-warning)' }}>
+                  <span style={{ flexShrink: 0, fontWeight: 700 }}>{reason.type === 'positive' ? '+' : '!'}</span>
                   <span>{reason.text}</span>
                 </li>
               ))}
@@ -366,21 +366,21 @@ export default function NeighborhoodDetails({ selectedArea, userPreferences, onC
           </div>
 
           {/* Interactive Budget Control */}
-          <div style={{ paddingTop: '0.85rem', borderTop: '1px dashed rgba(255,255,255,0.1)' }}>
+          <div style={{ paddingTop: '0.85rem', borderTop: '1px dashed var(--border-hairline)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '6px' }}>
               <label style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>Adjust Target Budget Limit:</label>
               <div style={{ display: 'flex', gap: '4px' }}>
-                <button 
-                  type="button" 
-                  onClick={() => { setLocalTenure('rent'); setLocalMaxPrice(2500); }} 
-                  style={{ padding: '2px 8px', fontSize: '0.72rem', borderRadius: '4px', background: localTenure === 'rent' ? 'var(--color-primary)' : 'rgba(255,255,255,0.1)', color: localTenure === 'rent' ? '#12131A' : '#fff', border: 'none', cursor: 'pointer', fontWeight: 600 }}
+                <button
+                  type="button"
+                  onClick={() => { setLocalTenure('rent'); setLocalMaxPrice(2500); }}
+                  style={{ padding: '4px 10px', fontSize: '0.74rem', borderRadius: '6px', background: localTenure === 'rent' ? 'var(--accent-primary)' : 'var(--surface)', color: localTenure === 'rent' ? 'var(--accent-primary-ink)' : 'var(--ink-secondary)', border: '1px solid var(--border-hairline)', cursor: 'pointer', fontWeight: 600 }}
                 >
                   Rent
                 </button>
-                <button 
-                  type="button" 
-                  onClick={() => { setLocalTenure('buy'); setLocalMaxPrice(900000); }} 
-                  style={{ padding: '2px 8px', fontSize: '0.72rem', borderRadius: '4px', background: localTenure === 'buy' ? 'var(--color-primary)' : 'rgba(255,255,255,0.1)', color: localTenure === 'buy' ? '#12131A' : '#fff', border: 'none', cursor: 'pointer', fontWeight: 600 }}
+                <button
+                  type="button"
+                  onClick={() => { setLocalTenure('buy'); setLocalMaxPrice(900000); }}
+                  style={{ padding: '4px 10px', fontSize: '0.74rem', borderRadius: '6px', background: localTenure === 'buy' ? 'var(--accent-primary)' : 'var(--surface)', color: localTenure === 'buy' ? 'var(--accent-primary-ink)' : 'var(--ink-secondary)', border: '1px solid var(--border-hairline)', cursor: 'pointer', fontWeight: 600 }}
                 >
                   Buy
                 </button>
@@ -418,14 +418,10 @@ export default function NeighborhoodDetails({ selectedArea, userPreferences, onC
             <div style={{ marginTop: '1rem' }}>
               <button
                 onClick={() => setShowDayInLife(v => !v)}
-                style={{
-                  background: 'none', border: '1px solid rgba(197,168,128,0.35)',
-                  color: '#C5A880', borderRadius: '8px', padding: '0.4rem 0.9rem',
-                  fontSize: '0.8rem', cursor: 'pointer', letterSpacing: '0.5px',
-                  display: 'flex', alignItems: 'center', gap: '0.4rem'
-                }}
+                className="hv-btn hv-btn-secondary"
+                style={{ minBlockSize: '2.1rem', padding: '0.35rem 0.85rem', fontSize: '0.8rem' }}
               >
-                {showDayInLife ? '▲ Hide' : '▶ Day-in-the-Life Simulator'}
+                {showDayInLife ? 'Hide Day-in-the-Life' : 'Day-in-the-Life Simulator'}
               </button>
               {showDayInLife && (
                 <div style={{ marginTop: '0.85rem', display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
@@ -501,11 +497,11 @@ export default function NeighborhoodDetails({ selectedArea, userPreferences, onC
                     </div>
                   </div>
                   <div className="meter-bar-bg">
-                    <div 
-                      className="meter-bar-fill" 
-                      style={{ 
+                    <div
+                      className="meter-bar-fill"
+                      style={{
                         width: `${item.score * 10}%`,
-                        backgroundColor: prefVal === 2 ? '#D4AF37' : '#C5A880'
+                        backgroundColor: prefVal === 2 ? 'var(--accent-primary)' : 'var(--accent-secondary)'
                       }}
                     ></div>
                   </div>

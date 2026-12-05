@@ -57,23 +57,18 @@
     cursor: pointer;
   }
 
-  .hv-brand-icon {
-    inline-size: 2rem;
-    block-size: 2rem;
-    border-radius: 0.5rem;
-    background: var(--accent-primary);
-    color: var(--accent-primary-ink);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+  .hv-brand-logo {
+    block-size: 1.75rem;
+    inline-size: auto;
+    object-fit: contain;
     flex-shrink: 0;
   }
 
-  .hv-brand-name {
-    font-family: var(--font-display);
-    font-size: 1.15rem;
-    font-weight: 800;
-    letter-spacing: -0.03em;
+  .hv-brand-logo-footer {
+    block-size: 1.55rem;
+    inline-size: auto;
+    object-fit: contain;
+    flex-shrink: 0;
   }
 
   .hv-brand-pill {
@@ -672,9 +667,9 @@
   }
 
   .hv-map-zoom button {
-    background: rgba(15, 23, 42, 0.9);
-    color: #F8FAFC;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(19, 17, 30, 0.92);
+    color: #F6F4FC;
+    border: 1px solid rgba(202, 166, 251, 0.24);
     border-radius: 0.4rem;
     min-block-size: 2rem;
     padding: 0.25rem 0.65rem;
@@ -683,7 +678,7 @@
     cursor: pointer;
 
     &:hover {
-      border-color: #2DD4BF;
+      border-color: #B05EF1;
     }
   }
 
@@ -694,9 +689,9 @@
     flex-wrap: wrap;
     gap: 0.75rem;
     padding: 0.7rem 1rem;
-    background: #0F172A;
-    border-block-start: 1px solid rgba(255, 255, 255, 0.1);
-    color: #E2E8F0;
+    background: #13111E;
+    border-block-start: 1px solid rgba(202, 166, 251, 0.14);
+    color: #E7E2F3;
     font-family: var(--font-mono);
     font-size: 0.74rem;
   }
@@ -711,15 +706,15 @@
     inline-size: 10rem;
     block-size: 0.5rem;
     border-radius: 999px;
-    background: linear-gradient(to right in oklab, #1E293B 0%, #0D9488 30%, #10B981 55%, #F59E0B 80%, #F43F5E 100%);
+    background: linear-gradient(to right in oklab, #1D192B 0%, #4C1D95 30%, #7C3AED 55%, #B05EF1 80%, #E9D5FF 100%);
   }
 
   .hv-map-tooltip {
     position: absolute;
     pointer-events: none;
-    background: rgba(9, 13, 22, 0.96);
-    color: #F8FAFC;
-    border: 1px solid rgba(45, 212, 191, 0.45);
+    background: rgba(11, 10, 18, 0.96);
+    color: #F6F4FC;
+    border: 1px solid rgba(176, 94, 241, 0.5);
     border-radius: 0.5rem;
     padding: 0.5rem 0.75rem;
     font-size: 0.76rem;
@@ -899,6 +894,70 @@
     .hv-footer-inner {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+  }
+
+  /* ── Explore Map Sidebar Controls & Commute Pills ─────────────────────── */
+  .hv-explore-search-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-block: 0.85rem 0.4rem;
+  }
+
+  .hv-explore-input {
+    inline-size: 100%;
+    min-block-size: 2.4rem;
+    padding: 0.45rem 0.8rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--ink-primary);
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+
+    &:focus {
+      outline: none;
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 3px var(--accent-primary-soft);
+    }
+  }
+
+  .hv-explore-search-actions {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  .hv-commute-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-block: 0.35rem 0.5rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border: 1px solid transparent;
+
+    &.is-within {
+      background: color-mix(in oklab, var(--accent-primary) 12%, transparent);
+      border-color: color-mix(in oklab, var(--accent-primary) 30%, transparent);
+      color: var(--accent-primary);
+    }
+
+    &.is-outside {
+      background: color-mix(in oklab, var(--color-warning) 12%, transparent);
+      border-color: color-mix(in oklab, var(--color-warning) 30%, transparent);
+      color: var(--color-warning);
+    }
+  }
+
+  .leaflet-tooltip {
+    background-color: var(--surface);
+    color: var(--ink-primary);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-card);
   }
 
   @media (max-width: 720px) {

@@ -1,7 +1,7 @@
 # HomeVibes Modern Web Design System (`DESIGN.md`)
 
 **Standard:** Engineered with [`GoogleChrome/modern-web-guidance`](https://github.com/GoogleChrome/modern-web-guidance) (Chrome / Edge / Firefox / MDN Baseline).  
-**Design Direction:** Precision Spatial Product — crisp alabaster/obsidian surfaces, emerald-teal cartographic accents, native `light-dark()` theming, container-query fluid scaling, and zero legacy CSS workarounds.
+**Design Direction:** Unified HomeVibes Brand Spatial System — anchored in the official `logo-purple.png` (`#B05EF1` Amethyst / `#CAA6FB` Lavender) and `logo-white.png` assets, crisp `#F9F8FC` / `#0B0A12` surfaces, theme-matched CARTO Positron & Dark Matter maps, a single brand compatibility scale across maps/rings/heatmaps, native `light-dark()` theming, and zero legacy CSS workarounds.
 
 ## Platform Primitives Enforced
 

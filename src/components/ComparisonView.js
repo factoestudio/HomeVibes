@@ -112,7 +112,7 @@ export default function ComparisonView({ pairSlug, navigateTo, onStartQuiz }) {
             {area1.pros?.map((p, idx) => <li key={idx}>{p}</li>)}
           </ul>
 
-          <h4 style={{ color: '#FBBF24', marginTop: '1rem', marginBottom: '0.5rem' }}>Considerations</h4>
+          <h4 style={{ color: 'var(--color-warning)', marginTop: '1rem', marginBottom: '0.5rem' }}>Considerations</h4>
           <ul style={{ paddingLeft: '1.2rem', margin: 0, fontSize: '0.9rem', opacity: 0.9 }}>
             {area1.cons?.map((c, idx) => <li key={idx}>{c}</li>)}
           </ul>
@@ -120,7 +120,7 @@ export default function ComparisonView({ pairSlug, navigateTo, onStartQuiz }) {
 
         {/* Area 2 Card */}
         <div className="card-glass luxury-border" style={{ padding: '2rem', borderRadius: '14px' }}>
-          <span className="uppercase" style={{ fontSize: '0.75rem', color: '#B0C4DE', fontWeight: 700 }}>{area2.city}</span>
+          <span className="uppercase" style={{ fontSize: '0.75rem', color: 'var(--accent-primary)', fontWeight: 700 }}>{area2.city}</span>
           <h2 className="display-font" style={{ fontSize: '1.8rem', marginTop: '0.25rem', marginBottom: '1rem' }}>{area2.name}</h2>
           <p style={{ fontSize: '0.95rem', opacity: 0.9, lineHeight: 1.6, marginBottom: '1.5rem' }}>{area2.description}</p>
           
@@ -144,7 +144,7 @@ export default function ComparisonView({ pairSlug, navigateTo, onStartQuiz }) {
             {area2.pros?.map((p, idx) => <li key={idx}>{p}</li>)}
           </ul>
 
-          <h4 style={{ color: '#FBBF24', marginTop: '1rem', marginBottom: '0.5rem' }}>Considerations</h4>
+          <h4 style={{ color: 'var(--color-warning)', marginTop: '1rem', marginBottom: '0.5rem' }}>Considerations</h4>
           <ul style={{ paddingLeft: '1.2rem', margin: 0, fontSize: '0.9rem', opacity: 0.9 }}>
             {area2.cons?.map((c, idx) => <li key={idx}>{c}</li>)}
           </ul>

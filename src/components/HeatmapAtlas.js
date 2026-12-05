@@ -32,18 +32,18 @@ const GTA_CITY_LABELS = [
   { name: 'LAKE ONTARIO', col: 150, row: 38, water: true }
 ];
 
-// High-contrast modern cartographic ramp (Slate -> Teal -> Emerald -> Amber -> Coral)
+// High-contrast HomeVibes brand cartographic ramp (Slate Plum -> Deep Violet -> Amethyst -> Official #B05EF1 -> Luminous Lavender)
 const COLOR_STOPS = [
-  [0, [30, 41, 59]],
-  [25, [13, 148, 136]],
-  [55, [16, 185, 129]],
-  [80, [245, 158, 11]],
-  [100, [244, 63, 94]]
+  [0, [29, 25, 43]],
+  [25, [76, 29, 149]],
+  [55, [124, 58, 237]],
+  [80, [176, 94, 241]],
+  [100, [233, 213, 255]]
 ];
 
 function scoreToColor(score) {
   const s = Math.max(0, Math.min(100, Number(score) || 0));
-  if (s <= 0.01) return '#151E2E';
+  if (s <= 0.01) return '#161324';
   for (let i = 1; i < COLOR_STOPS.length; i++) {
     const [s1, c1] = COLOR_STOPS[i - 1];
     const [s2, c2] = COLOR_STOPS[i];
@@ -55,7 +55,7 @@ function scoreToColor(score) {
       return `rgb(${r},${g},${b})`;
     }
   }
-  return '#F43F5E';
+  return '#E9D5FF';
 }
 
 export default function HeatmapAtlas({ activeVibe: initialVibe, navigateTo, compact = false }) {

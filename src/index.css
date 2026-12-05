@@ -27,31 +27,37 @@
   :root {
     color-scheme: light dark;
 
-    /* Modern Web Guidance: light-dark() semantic tokens */
-    --canvas: light-dark(#F8FAFC, #090D16);
-    --surface: light-dark(#FFFFFF, #111827);
-    --surface-subtle: light-dark(#F1F5F9, #1A2333);
-    --surface-elevated: light-dark(#FFFFFF, #162032);
+    /* HomeVibes Official Brand Palette (derived from logo-purple.png #B05EF1 & #CAA6FB) */
+    --brand-amethyst: #B05EF1;
+    --brand-lavender: #CAA6FB;
+    --brand-deep: #7C3AED;
+    --brand-deep-hover: #6D28D9;
 
-    --ink-primary: light-dark(#0F172A, #F8FAFC);
-    --ink-secondary: light-dark(#475569, #94A3B8);
-    --ink-tertiary: light-dark(#64748B, #64748B);
+    /* Modern Web Guidance: light-dark() semantic surfaces with subtle cool violet-slate undertone */
+    --canvas: light-dark(#F9F8FC, #0B0A12);
+    --surface: light-dark(#FFFFFF, #13111E);
+    --surface-subtle: light-dark(#F3F0FA, #1B1829);
+    --surface-elevated: light-dark(#FFFFFF, #201C30);
 
-    --border-hairline: light-dark(#E2E8F0, #1E293B);
-    --border-strong: light-dark(#CBD5E1, #334155);
+    --ink-primary: light-dark(#151126, #F6F4FC);
+    --ink-secondary: light-dark(#564F6E, #A49CB8);
+    --ink-tertiary: light-dark(#787091, #787091);
 
-    /* Spatial Product Accents (WCAG AA compliant >= 4.5:1) */
-    --accent-primary: light-dark(#0F766E, #2DD4BF);
-    --accent-primary-hover: light-dark(#115E59, #5EEAD4);
-    --accent-primary-ink: light-dark(#FFFFFF, #042F2E);
+    --border-hairline: light-dark(#E7E2F3, #272238);
+    --border-strong: light-dark(#CFC6E6, #3B3354);
+
+    /* Primary & Secondary Accents — 100% aligned to official logo & WCAG AA >= 4.5:1 */
+    --accent-primary: light-dark(#7C3AED, #B05EF1);
+    --accent-primary-hover: light-dark(#6D28D9, #CAA6FB);
+    --accent-primary-ink: light-dark(#FFFFFF, #0B0A12);
     --accent-primary-soft: color-mix(in oklab, var(--accent-primary) 12%, transparent);
 
-    --accent-secondary: light-dark(#2563EB, #60A5FA);
-    --accent-secondary-soft: color-mix(in oklab, var(--accent-secondary) 12%, transparent);
+    --accent-secondary: light-dark(#9333EA, #CAA6FB);
+    --accent-secondary-soft: color-mix(in oklab, var(--accent-secondary) 14%, transparent);
 
-    --map-frame: #090D16;
+    --map-frame: light-dark(#13111E, #0B0A12);
 
-    /* Backward-compatible aliases for legacy views */
+    /* Backward-compatible aliases for every route & component */
     --bg-dark: var(--canvas);
     --bg-card: var(--surface);
     --bg-subcard: var(--surface-subtle);
@@ -63,9 +69,9 @@
     --color-primary: var(--accent-primary);
     --color-primary-hover: var(--accent-primary-hover);
     --color-secondary: var(--accent-secondary);
-    --color-secondary-hover: var(--accent-secondary);
+    --color-secondary-hover: var(--accent-primary-hover);
     --color-accent: var(--accent-secondary);
-    --color-success: var(--accent-primary);
+    --color-success: light-dark(#15803D, #4ADE80);
     --color-warning: light-dark(#B45309, #FBBF24);
     --color-danger: light-dark(#B91C1C, #F87171);
 
@@ -77,16 +83,16 @@
     --font-serif: var(--font-display);
     --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-    /* Layered Realistic Depth Shadows (visual-effects guide) */
+    /* Layered Depth Shadows (Modern Web Guidance visual-effects) */
     --shadow-sm: light-dark(
-      0 1px 2px rgba(15, 23, 42, 0.04),
-      0 1px 2px rgba(0, 0, 0, 0.35)
+      0 1px 2px rgba(21, 17, 38, 0.05),
+      0 1px 2px rgba(0, 0, 0, 0.4)
     );
     --shadow-card: light-dark(
-      0 1px 2px rgba(15, 23, 42, 0.04),
-      0 12px 28px -8px rgba(15, 23, 42, 0.08),
-      0 1px 2px rgba(0, 0, 0, 0.4),
-      0 16px 32px -12px rgba(0, 0, 0, 0.55)
+      0 1px 2px rgba(21, 17, 38, 0.04),
+      0 12px 28px -8px rgba(21, 17, 38, 0.08),
+      0 1px 2px rgba(0, 0, 0, 0.45),
+      0 16px 32px -12px rgba(0, 0, 0, 0.6)
     );
     --shadow-glow: none;
 
